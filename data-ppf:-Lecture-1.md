@@ -1,5 +1,4 @@
-% data: ppf
-% first day of class outline
+
 
 - want to encourage "shoppers"
 
