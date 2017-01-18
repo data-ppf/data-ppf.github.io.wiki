@@ -4,3 +4,5 @@
 # Labs
 
 # Resources
+
+- [[syllabus]]
