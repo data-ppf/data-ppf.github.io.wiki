@@ -5,4 +5,4 @@
 
 # Resources
 
-- [[syllabus]]
+- [[Syllabus]]
