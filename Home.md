@@ -6,4 +6,4 @@
 # Resources
 
 - [[Syllabus]]
-- [[Slack]]
+- [Slack](https://data-ppf.slack.com)
