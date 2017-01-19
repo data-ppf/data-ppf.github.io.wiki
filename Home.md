@@ -2,7 +2,7 @@
 - [[Lecture 1]]
 
 # Labs
-- [Lab 1 notebook](http://bit.ly/lab1url1)
+- [Lab 1 notebook](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb)
 
 # Resources
 
