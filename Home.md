@@ -6,3 +6,4 @@
 # Resources
 
 - [[Syllabus]]
+- [[Slack]]
