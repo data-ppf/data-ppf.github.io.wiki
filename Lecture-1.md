@@ -1,6 +1,6 @@
 excerpts to discuss:
 
-- Wallach, Hannah. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. Medium. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
+- Wallach, Hanna. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. Medium. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
     + "uncomfortable": why?
     + types of analyses: 
         - when might we describe vs predict vs explain? 
