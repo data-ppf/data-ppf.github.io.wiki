@@ -8,3 +8,4 @@
 
 - [[Syllabus]]
 - [Slack](https://data-ppf.slack.com)
+- [jupyterhub server](http://104.196.215.242:8000)
