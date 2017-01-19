@@ -18,6 +18,12 @@ excerpts to discuss:
     + think though the sources of subjectivity in the chronology of you relationship with a dataset, e.g.,
         - how the data were generated
         - your mental model of this
+        - choices of what to keep and discard (examples, features)
+        - choice of model
+        - assessment of model
+        - development of model into a technology
+        - anticipated uses of this technology
+        - unanticipated uses of this technology
     + think of a case where data are not "random" or "representative?"
 
 
