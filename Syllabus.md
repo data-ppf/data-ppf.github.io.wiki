@@ -33,7 +33,7 @@ All students will be required to:
 
 - participate in all discussions and laboratory hours (20%)
 
-- respond to readings each week on courseworks (5%)
+- respond to readings each week on Slack (5%)
 
 - write one 750 word op-ed on the ethics and practice of using data by midterm (15%)
 
@@ -85,7 +85,7 @@ Tentative and subject to change
 
 ## "pure" data is an oxymoron
 
-- Desrosi\`eres, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. (book available through courseworks)
+- Desrosi&#232res, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. (book available through Slack)
 
 - Sarah Igo, *The Averaged American* (Harvard, 2007), introduction.
 
