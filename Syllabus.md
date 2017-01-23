@@ -85,7 +85,7 @@ Tentative and subject to change
 
 ## "pure" data is an oxymoron
 
-- Desrosi&#232res, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. (book available through Slack)
+- Desrosieres, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. (book available through Slack)
 
 - Sarah Igo, *The Averaged American* (Harvard, 2007), introduction.
 
@@ -104,7 +104,7 @@ optional:
 
 ## Making sense of data: early cultural and mathematical explorations; Laplace, Gauss, Legendre
 
-- Desrosi\`eres, Alain. "Judges and Astronomers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 2.
+- Desrosieres, Alain. "Judges and Astronomers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 2.
 
 - Legendre, *On Least Squares* (https://www.york.ac.uk/depts/maths/histstat/legendre.pdf)
 
@@ -116,7 +116,7 @@ optional:
 
 ## State statistics, average "men" and social mathematics
 
-- Desrosi\`eres, Alain. "Averages and the Realism of Aggregates" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 3.
+- Desrosieres, Alain. "Averages and the Realism of Aggregates" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 3.
 
 - Adolphe Quetelet, “Preface” and “Introductory,” *A Treatise on Man* (1842), https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf
 
@@ -135,7 +135,7 @@ see also: Theodore M. Porter, *The Rise of Statistical Thinking, 1820-1900* (Pri
 
 - Stephen J. Gould, *Mismeasure of Man*, ch. 3
 
-- Desrosi\`eres, Alain. "Correlation and the Realism of Causes," in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 4. 
+- Desrosieres, Alain. "Correlation and the Realism of Causes," in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 4. 
 
 - Student (W. S. Gosset), "The Probable Error of a Mean," *Biometrika*, 6 (1908), 1-25. (https://www.jstor.org/stable/2331554)
 
@@ -149,7 +149,7 @@ see also: Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann
  
 ## Canonization and "mathematical statistics"; Neyman, Pearson, and sampling
 
-- Desrosi\`eres, Alain. "The Part for the Whole: Monographs or Representative Samplings" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 7.
+- Desrosieres, Alain. "The Part for the Whole: Monographs or Representative Samplings" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 7.
 
 *SAMPLING:*
 
