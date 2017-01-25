@@ -1,5 +1,6 @@
 # Lectures
 - [[Lecture 1]]
+- [[Lecture 2]]
 
 # Labs
 - [Lab 1 notebook](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb)
