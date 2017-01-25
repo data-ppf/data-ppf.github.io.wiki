@@ -10,6 +10,6 @@ Zeynep Tufekci, 2014. Engineering the public: Big data, surveillance and computa
 
 ## discussion:
 
-- vulcans, martians, and domain expertise
+- [vulcans](http://www.nytimes.com/2013/08/18/business/expecting-the-unexpected-from-jeff-bezos.html), [martians](http://articles.latimes.com/2012/nov/13/nation/la-na-obama-analytics-20121113/2), and domain expertise
 - election of 2016: marketing and polling
 - A/B testing and causality
