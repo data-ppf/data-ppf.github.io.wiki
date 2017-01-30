@@ -78,9 +78,9 @@ Tentative and subject to change
 
 **LAB**
 
-  - connecting to our jupyter server
+  - connecting to our jupyter server, intro to Python
 
-  - getting data (wget, pandas with csv, xls)
+  - getting data (wget) & exploring data provenance
 
 
 ## "pure" data is an oxymoron
@@ -97,8 +97,8 @@ optional:
 
 **LAB**
 
-- getting data
-- basic python data manipulation
+- graphing data & data exploration (matplotlib, numpy) 
+- basic python data manipulation (pandas)
 
  
 
