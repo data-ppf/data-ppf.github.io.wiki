@@ -1,9 +1,14 @@
 # Lectures
-- [[Lecture 1]]
-- [[Lecture 2]]
+- [[Lecture 1]], Jan 17
+- [[Lecture 2]], Jan 24
+- [[Lecture 3]], Jan 31
 
-# Labs
-- [Lab 1 notebook](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb)
+
+# Lab notebooks
+- [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb)
+- [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb)
+- [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb)
+    * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
 
 # Resources
 
