@@ -1,3 +1,5 @@
+Jan 17, 2017
+
 excerpts to discuss:
 
 - Wallach, Hanna. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. Medium. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
