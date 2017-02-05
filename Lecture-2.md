@@ -1,3 +1,5 @@
+Jan 24, 2017
+
 # census, statistics, and "computational politics"
 
 ## readings:
