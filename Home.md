@@ -3,6 +3,7 @@
 - [[Lecture 2]], Jan 24
 - [[Lecture 3]], Jan 31
 - [[Lecture 4]], Feb 6
+- [[Lecture 5]], Feb 14
 
 
 # Lab notebooks
@@ -10,6 +11,7 @@
 - [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb)
 - [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb)
     * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
+- Lab 4 was unfortunately cancelled owing to snow
 
 # Resources
 
