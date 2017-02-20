@@ -8,6 +8,7 @@
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
 - 1877 Galton's [](On typical laws of heredity)
+
 ## 1900
 
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
