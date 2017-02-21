@@ -7,13 +7,15 @@
 ## 1800
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
+- 1835 Quetelet's *Treatise on Man*
 - 1857-1936 [Karl Pearson](https://en.wikipedia.org/wiki/Karl_Pearson)
 - 1859 Darwin's [Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
 - 1877 Galton's [On typical laws of heredity](http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm)
-- 1892 Pearson's [Grammar of Science](https://en.wikipedia.org/wiki/The_Grammar_of_Science)
+- 1890-1962 [R A Fisher](https://en.wikipedia.org/wiki/Ronald_Fisher)
 
 ## 1900
 
+- 1911 Pearson's [Grammar of Science](https://en.wikipedia.org/wiki/The_Grammar_of_Science), 3rd edition, discusses correlations
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
 - 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
