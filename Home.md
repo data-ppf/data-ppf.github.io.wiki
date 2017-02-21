@@ -13,8 +13,8 @@
     * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
 - Lab 4 was unfortunately cancelled owing to snow
 - Lab 5
-* [[Lab 5, Part 1]], following Bouk on smoothing
-* [[Lab 5, Part 2]], notebook on regression
+  * [[Lab 5, Part 1]], following Bouk on smoothing
+  * [[Lab 5, Part 2]], notebook on regression
 
 # Resources
 
