@@ -14,7 +14,7 @@
 
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
-- 1981 Gould's Mismeasure of Man (updated 1996)
+- 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
 
 ## 2000
 
