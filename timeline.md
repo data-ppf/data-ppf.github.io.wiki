@@ -15,6 +15,8 @@
 - 1877 Galton's [On typical laws of heredity](http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm)
 - 1885 Galton's *Regression towards Mediocrity in Hereditary Science* presented, September 10
 - 1890-1962 [R A Fisher](https://en.wikipedia.org/wiki/Ronald_Fisher)
+- 1894-1981 [Jerzy Neyman](https://en.wikipedia.org/wiki/Jerzy_Neyman)
+- 1895-1980 [Egon Pearson](https://en.wikipedia.org/wiki/Egon_Pearson)
 
 ## 1900
 
