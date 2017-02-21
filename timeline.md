@@ -19,9 +19,9 @@
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
 - 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
+- 1993 Desrosiers's [Politics of Large Numbers](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691) (In class we're following the 2002 translation)
 
 ## 2000
 
-- 2002 Desrosiers's [Politics of Large Numbers](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691)
 - 2008 Igo's [Averaged american](http://www.hup.harvard.edu/catalog.php?isbn=9780674027428&content=reviews)
 - 2015 Bouk's [How our days became numbered](http://press.uchicago.edu/ucp/books/book/chicago/H/bo20298894.html)
