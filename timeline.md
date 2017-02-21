@@ -1,7 +1,16 @@
 # people and readings
 
+## 1600
+
+
+- 1687 Newton's [Principia](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
+
+
 ## 1700
+- 1749–1827 [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
+- 1766-1834 [Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
 - 1777-1855 [Gauss](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss)
+- 1792-1793 [Condorcet](https://en.wikipedia.org/wiki/Marquis_de_Condorcet)
 - 1796-1874 [Quetelet](https://en.wikipedia.org/wiki/Adolphe_Quetelet)
 
 ## 1800
@@ -22,11 +31,14 @@
 
 - 1911 Pearson's [Grammar of Science](https://en.wikipedia.org/wiki/The_Grammar_of_Science), 3rd edition, discusses correlations
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
+- 1948 [First](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2091872/) [randomized controlled trial](https://en.wikipedia.org/wiki/Randomized_controlled_trial)
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
 - 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
 - 1993 Desrosiers's [Politics of Large Numbers](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691) (In class we're following the 2002 translation)
+
 
 ## 2000
 
 - 2008 Igo's [Averaged american](http://www.hup.harvard.edu/catalog.php?isbn=9780674027428&content=reviews)
 - 2015 Bouk's [How our days became numbered](http://press.uchicago.edu/ucp/books/book/chicago/H/bo20298894.html)
+
