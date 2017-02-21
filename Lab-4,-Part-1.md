@@ -10,7 +10,7 @@
   - using lynx, awk, grep on data set
   - problems of pdfs
   - problems of time zones to be watched for
-  - lots of shellscript fu on web sites
+  - lots of [shellscript fu](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/smoothing/mkdata.sh) on web sites
   - hypothesis of singers vs. poets
 
 - exploratory data analysis
