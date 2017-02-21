@@ -1,4 +1,4 @@
-# Lab 5, part 1: Bouk and 'smoothing' mortality curves
+*Bouk and 'smoothing' mortality curves*
 
 ## context
   - hypothesis of age being the most important activity
