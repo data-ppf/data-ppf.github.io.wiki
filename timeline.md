@@ -7,7 +7,8 @@
 ## 1800
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
-- 1877 Galton's [](On typical laws of heredity)
+- 1877 Galton's [http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm](On typical laws of heredity)
+- 1892 Pearson's [https://en.wikipedia.org/wiki/The_Grammar_of_Science](Grammar of Science)
 
 ## 1900
 
