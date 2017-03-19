@@ -32,6 +32,8 @@
 - 1911 Pearson's [Grammar of Science](https://en.wikipedia.org/wiki/The_Grammar_of_Science), 3rd edition, discusses correlations
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
 - 1948 [First](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2091872/) [randomized controlled trial](https://en.wikipedia.org/wiki/Randomized_controlled_trial)
+- 1952 Claude Shannon's Theseus (machine learning mouse)
+- 1956 Dartmouth Artificial Intelligence meeting
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
 - 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
 - 1993 Desrosiers's [Politics of Large Numbers](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691) (In class we're following the 2002 translation)
