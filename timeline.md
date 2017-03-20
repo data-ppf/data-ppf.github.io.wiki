@@ -44,6 +44,6 @@
 ## 2000
 
 - 2008 Igo's [Averaged american](http://www.hup.harvard.edu/catalog.php?isbn=9780674027428&content=reviews)
-- 2015 [https://www.youtube.com/watch?v=V1eYniJ0Rnk](Deep learning plays Atari)
+- 2015 [Deep plays Atari](https://www.youtube.com/watch?v=V1eYniJ0Rnk)
 - 2015 Bouk's [How our days became numbered](http://press.uchicago.edu/ucp/books/book/chicago/H/bo20298894.html)
 
