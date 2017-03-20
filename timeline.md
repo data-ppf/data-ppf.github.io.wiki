@@ -35,6 +35,8 @@
 - 1952 Claude Shannon's Theseus (machine learning mouse)
 - 1956 Dartmouth Artificial Intelligence meeting
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
+- 1964 [ALPAC](https://en.wikipedia.org/wiki/ALPAC) report in US (cf. AI Winter, US)
+- 1974 [Lighthill Debate](https://www.youtube.com/watch?v=pyU9pm1hmYs) (cf. AI Winter, UK)
 - 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
 - 1993 Desrosiers's [Politics of Large Numbers](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691) (In class we're following the 2002 translation)
 
