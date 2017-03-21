@@ -20,8 +20,7 @@
   * [Lab 4, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4.ipynb), notebook on regression
 - [Lab 5](https://github.com/data-ppf/data-ppf.github.io/tree/master/labs/lab5), Feb 23: PCA
 - Lab 6, Mar 2: Gould + IQ, T-tests, p-value hacking
-- Lab 7, Mar 9:
-- Lab 8, Mar 16: MCMC + decrypting
+- Lab 7, Mar 9: MCMC+decrypting
 
 # Resources
 
