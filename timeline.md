@@ -34,10 +34,12 @@
 - 1936 [Church and Turing](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
 - 1943 [McCulloch-Pitts](http://www.mind.ilstu.edu/curriculum/modOverview.php?modGUI=212)
 - 1948 [First](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2091872/) [randomized controlled trial](https://en.wikipedia.org/wiki/Randomized_controlled_trial)
+- 1950 [Turing Test](https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence)
 - 1952 Claude Shannon's Theseus (machine learning mouse)
 - 1956 Dartmouth Artificial Intelligence meeting
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
 - 1964 [ALPAC](https://en.wikipedia.org/wiki/ALPAC) report in US (cf. AI Winter, US)
+- 1965 [Moore's law](https://drive.google.com/file/d/0By83v5TWkGjvQkpBcXJKT1I1TTA/view)
 - 1974 [Lighthill Debate](https://www.youtube.com/watch?v=pyU9pm1hmYs) (cf. AI Winter, UK)
 - 1981 Gould's [Mismeasure of Man](https://en.wikipedia.org/wiki/The_Mismeasure_of_Man) (updated 1996)
 - 1993 Desrosiers's [Politics of Large Numbers](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691) (In class we're following the 2002 translation)
