@@ -27,6 +27,7 @@
 
 ### Pearson 
 * Was an anti-realist
+* Correlation Coefficient based only on prior observed data, can't perform testable experiment
 
 ### Gould 
 * Potential take away could be that quantification doesn't matter
