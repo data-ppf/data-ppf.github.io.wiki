@@ -74,6 +74,3 @@ Computer
 	• UX - user facing GUI
 
 	• Bayes: data storage & numerical calculation
-
-
-
