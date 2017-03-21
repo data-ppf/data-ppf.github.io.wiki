@@ -12,7 +12,7 @@
 	• Remember Wallach's 3 uses of data: statistics used for prediction, explanation, exploration
 
 After War: 
-	• UK barely had computers, wasn't until after war that general purpose computing was born
+..*UK barely had computers, wasn't until after war that general purpose computing was born
 		• UK economy destroyed at end of war
 			§ Empire lost
 			§ Huge period of retrenchment
