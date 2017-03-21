@@ -11,13 +11,15 @@
 
 
 # Lab notebooks
-- [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb)
-- [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb)
-- [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb)
+- [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 19
+- [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb), Jan 26
+- [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb), Feb 8
     * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
 - Lab 4 postponed owing to snow
   * [[Lab 4, Part 1]], following Bouk on smoothing
   * [Lab 4, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4.ipynb), notebook on regression
+- Lab 5, Mar 2: PCA
+- Lab 6, Mar 9: MCMC + decrypting
 
 # Resources
 
