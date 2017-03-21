@@ -18,7 +18,7 @@
 - Lab 4 postponed owing to snow
   * [[Lab 4, Part 1]], following Bouk on smoothing
   * [Lab 4, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4.ipynb), notebook on regression
-- Lab 5, Mar 2: PCA
+- [Lab 5](https://github.com/data-ppf/data-ppf.github.io/tree/master/labs/lab5), Mar 2: PCA
 - Lab 6, Mar 9: MCMC + decrypting
 
 # Resources
