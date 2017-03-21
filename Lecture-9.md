@@ -19,7 +19,7 @@ Chinese Room Argument (CRA) Caveat:
 
 Was Turing prescient *or* has everyone just been following Turing since 1950?
 
-Lots of modern ideas: Monte Carlo, Chaos Theory, etc.
+Lots of modern ideas: Randomness in Computation, Chaos Theory, etc.
 
 ---
 
@@ -40,10 +40,12 @@ Lighthill is Lucasian Professor of Mathematics (others: Isaac Newton, Stephen Ha
 
 His categorization  is pretty terrible: 
  * A: Advanced Automation
- * Building Robots
- * Computer-based CNS research (Neuroscience) 
+ * B: Building Robots
+ * C: Computer-based CNS research (Neuroscience) 
 
 Lighthill arguing that people only getting results out of machine learning what (human intuition) they're putting into it
 
 Dissecting field by claiming A and C from control theory and psychology whereas B was just bad
 
+McCarthy Response: My field isn't within those! General problem planning and goal seeking
+Michie Response: Come see my robots, they do decently
