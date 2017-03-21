@@ -31,7 +31,7 @@
 
 ### Gould
 * Galton: Studied inheritance of intelligence
-* Broca: Measured heads and used as foundation for scientific racism
+* Broca Craniometry: Measured heads and used as foundation for scientific racism
 
 ### Analysis of Gould
 * Potential take away could be that quantification doesn't matter
