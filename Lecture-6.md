@@ -30,4 +30,8 @@
 
 ### Gould 
 * Potential take away could be that quantification doesn't matter
-* Support for policy
+* Support for policy, engineering statecraft
+* In current time frame wasn't able to run tests such as "What if X people didn't smoke"
+* Only had access to observational data
+* Used Pearson's correlation coefficient
+
