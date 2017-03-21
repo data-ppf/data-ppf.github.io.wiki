@@ -4,6 +4,10 @@
 - [[Lecture 3]], Jan 31
 - [[Lecture 4]], Feb 6
 - [[Lecture 5]], Feb 14
+- [[Lecture 6]], Feb 21
+- [[Lecture 7]], Feb 28
+- [[Lecture 8]], Mar 7
+- [[Lecture 9]], Mar 21
 
 
 # Lab notebooks
