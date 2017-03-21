@@ -20,7 +20,7 @@
 * Move from individually reasoning to aggregate description
 
 ### Social mathematics transition to scientific racism
-* Gould, Galton
+* Gould on Galton
 * States can matter in understanding their people under administrative categories
 * Statistical understanding of social problems
 * Historical context in evolutionary biology
@@ -29,8 +29,17 @@
 * Was an anti-realist
 * Correlation Coefficient based only on prior observed data, can't perform testable experiment
 
-### Gould 
+### Gould
+* Galton: Studied inheritance of intelligence
+* Broca: Measured heads and used as foundation for scientific racism
+
+### Analysis of Gould
 * Potential take away could be that quantification doesn't matter
+
+### Galton
+* Population according to their deviation
+* Variance among the same family
+* Law of Deviation describes variance among a population
 * Support for policy, engineering statecraft
 * In current time frame wasn't able to run tests such as "What if X people didn't smoke"
 * Only had access to observational data
