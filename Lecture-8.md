@@ -1,5 +1,3 @@
-
-
 	• Inside fence: inside information, shared freely within fence
 		○ Crypto community including Proto-NSA, technological community including Bell Labs, Bletchley Park
 		○ Includes those outside gov in US, but not those outside gov in UK
