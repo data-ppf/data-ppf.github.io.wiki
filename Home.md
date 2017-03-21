@@ -2,12 +2,12 @@
 - [[Lecture 1]], Jan 17
 - [[Lecture 2]], Jan 24
 - [[Lecture 3]], Jan 31
-- [[Lecture 4]], Feb 6 
-- [[Lecture 5]], Feb 14
-- [[Lecture 6]], Feb 21, claimed
-- [[Lecture 7]], Feb 28, claimed
-- [[Lecture 8]], Mar 7, claimed
-- [[Lecture 9]], Mar 21, claimed
+- [[Lecture 4]], Feb 6; Desrosiers 2, Herschel, Bouk
+- [[Lecture 5]], Feb 14: Desrosiers 3-4, Quetelet
+- [[Lecture 6]], Feb 21: Broca, Desrosiers, Galton
+- [[Lecture 7]], Feb 28: Fisher, Neyman, Pearson; Gerd
+- [[Lecture 8]], Mar 7: Bayes, Bletchley, "Women at the Dawn"...
+- [[Lecture 9]], Mar 21: Turing '50, Dartmouth '55, Lighthill '73
 
 
 # Lab notebooks
