@@ -2,12 +2,12 @@
 - [[Lecture 1]], Jan 17
 - [[Lecture 2]], Jan 24
 - [[Lecture 3]], Jan 31
-- [[Lecture 4]], Feb 6
+- [[Lecture 4]], Feb 6 
 - [[Lecture 5]], Feb 14
-- [[Lecture 6]], Feb 21
-- [[Lecture 7]], Feb 28
-- [[Lecture 8]], Mar 7
-- [[Lecture 9]], Mar 21
+- [[Lecture 6]], Feb 21, claimed
+- [[Lecture 7]], Feb 28, claimed
+- [[Lecture 8]], Mar 7, claimed
+- [[Lecture 9]], Mar 21, claimed
 
 
 # Lab notebooks
