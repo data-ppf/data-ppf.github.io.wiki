@@ -21,10 +21,10 @@ After War:
       * Bayesian: score is not flat like golf course, but wave of possibilities (sees what looks like German)
 
 Turing: 
-	• Turing trying to build general purpose computers same time as Americans
-		○ Americans could say that computers are important for bomb
-		○ British had 6 years empty on resume
-	• Turing using Bayesian methods without having knowledge of Bayesian thinking or branding
+* Turing trying to build general purpose computers same time as Americans
+     * Americans could say that computers are important for bomb
+	* British had 6 years empty on resume
+	* Turing using Bayesian methods without having knowledge of Bayesian thinking or branding
 	
 	• Post-WWII, everyone thought physicists won war
 		○ Couldn't hide atom bomb they invented
