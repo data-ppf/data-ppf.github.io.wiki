@@ -15,11 +15,10 @@ After War:
 * UK barely had computers, wasn't until after war that general purpose computing was born  
 * UK economy destroyed at end of war (empire lost, huge period of retrenchment, hard to argue for truly staggering costs involved in producing electronic computers, huge resources went to atomic bomb because they know from US example that it works)  
 * Explosion of operations research post-war
-	
-	• Incredibly large-scale simulation using mechanical device
-		○ Monte Carlo now
-		○ Bayesian: score is not flat like golf course, but wave of possibilities
-			§ Sees what looks like German
+
+* Incredibly large-scale simulation using mechanical device
+     * Monte Carlo now
+      * Bayesian: score is not flat like golf course, but wave of possibilities (sees what looks like German)
 
 Turing: 
 	• Turing trying to build general purpose computers same time as Americans
