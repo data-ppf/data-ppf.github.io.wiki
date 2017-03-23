@@ -2,7 +2,7 @@
 - [[Lecture 1]], Jan 17: Boyd, Wallach
 - [[Lecture 2]], Jan 24: Tufecki, Desrosiers, Igo
 - [[Lecture 3]], Jan 31: Tukey's EDA, Chambers' GLS
-- [[Lecture 4]], Feb 6; Desrosiers 2, Herschel, Bouk
+- [[Lecture 4]], Feb 7; Desrosiers 2, Herschel, Bouk
 - [[Lecture 5]], Feb 14: Desrosiers 3-4, Quetelet
 - [[Lecture 6]], Feb 21: Broca, Desrosiers, Galton
 - [[Lecture 7]], Feb 28: Fisher, Neyman, Pearson; Gerd
@@ -13,9 +13,9 @@
 # Lab notebooks
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 19
 - [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb), Jan 26
-- [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb), Feb 8
+- [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb), Feb 2
     * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
-- Lab 4 postponed owing to snow
+- Lab 4 Feb 16 postponed owing to snow on Feb 9
   * [[Lab 4, Part 1]], following Bouk on smoothing
   * [Lab 4, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4.ipynb), notebook on regression
 - [Lab 5](https://github.com/data-ppf/data-ppf.github.io/tree/master/labs/lab5), Feb 23: PCA
