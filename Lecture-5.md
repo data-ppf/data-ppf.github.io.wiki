@@ -1,8 +1,3 @@
-# readings
-
-- ch. 4 of Desrosières
-- chapter 3 of Gould's Mismeasure of Man, 
-- excerpt from Galton's own writings, the "Typical Laws of Heredity" 
 
 # discussion
 
