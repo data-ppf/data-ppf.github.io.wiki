@@ -1,4 +1,6 @@
-# Feb 21 readings
+Feb 21
+
+# readings
 
 - ch. 4 of Desrosières
 - chapter 3 of Gould's Mismeasure of Man, 
