@@ -4,8 +4,7 @@
 ## Tukey's FoDA 1962
 
 - citation: *Tukey, John W. ["The future of data analysis."](http://projecteuclid.org/DPubS?verb=Display&version=1.0&service=UI&handle=euclid.aoms/1177704711&page=record) The Annals of Mathematical Statistics 33.1 (1962): 1-67.*  
-**ONLY SECTIONS  1-11, 33 , 43-END are required**  
-
+- reading: **ONLY SECTIONS  1-11, 33 , 43-END are required**  
 - Questions:
 
   + stats: math vs science
