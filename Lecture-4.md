@@ -1,6 +1,6 @@
 # readings
 
-- Derosiers, Ch 2
+- [Desrosières](http://www.hup.harvard.edu/catalog.php?isbn=9780674009691), Ch 2
 - Hankins, on Herschel's Graphical Methods
 - Ch 4 of Bouk, on how our lives became numbered
 - **optional**: Bersch Ch 2: Bayes, Laplace, and "inverse probability"
