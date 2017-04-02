@@ -3,7 +3,8 @@
 
 ## Tukey's FoDA 1962
 
-"The Future of Data Analysis."  **ONLY SECTIONS  1-11, 33 , 43-END are required**  http://projecteuclid.org/DPubS?verb=Display&version=1.0&service=UI&handle=euclid.aoms/1177704711&page=record.    
+["The Future of Data Analysis."](http://projecteuclid.org/DPubS?verb=Display&version=1.0&service=UI&handle=euclid.aoms/1177704711&page=record.    )  
+**ONLY SECTIONS  1-11, 33 , 43-END are required**  
 
 Questions:
 
