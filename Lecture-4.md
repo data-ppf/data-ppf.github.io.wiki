@@ -1,6 +1,11 @@
-Lecture 4:
+# readings
 
-Smoothing, Bayes' Rule, Least Squares
+- Derosiers, Ch 2
+- Hankins, on Herschel's Graphical Methods
+- Ch 4 of Bouk, on how our lives became numbered
+- **optional**: Bersch Ch 2: Bayes, Laplace, and "inverse probability"
+
+# discussion: Smoothing, Bayes' Rule, Least Squares
 
 In Lecture 4 we covered 
 - the interplay of the "social science", mathematics, and astrophysics communities
