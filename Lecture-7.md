@@ -1,4 +1,16 @@
-# today
+# Readings
+
+
+- Inference Experts: ONLY  3.4 3.6 3.7 are required
+
+- Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". Journal of The Royal Statistical Society (B) 17: 69-78.
+
+- Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294.
+
+- Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," Journal of the Royal Statistical Society, B, 17: 204-207.
+
+
+# Discussion
 
 ## Fisher
 
