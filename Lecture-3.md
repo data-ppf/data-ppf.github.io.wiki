@@ -34,11 +34,9 @@ We will come back to these questions later with Breiman's The Two Cultures and C
 - context: This is Tukey's 1977 textbook written about six years before PCs became widely available.  It's VERY long. Just glance through and look at some of the suggestions he has for work to do with pen and paper--and computer, when they become available. Extremely valuable today!
 
 - readings: please focus on 3 sections:
-
-1. section 1a, pp1-3
-Note:
-- emphasis on subjectivity
-- emphasis on domain expertise (this is a term engineers, particularly
+  1. section 1a, pp1-3. Note: 
+    - emphasis on subjectivity
+    - emphasis on domain expertise (this is a term engineers, particularly
 software engineers, use to mean knowing something about a specific
 application area that makes engineering tools more successful, for example
 the expertise which helped statisticians decide which aspects of a country
@@ -46,27 +44,21 @@ would be more or less useful for a king to know about. The role of domain
 expertise in machine learning is a topic of current debate, with successful
 engineering results in 'deep learning' seeming to illustrate that we need no
 knowledge of the "best features" for some application areas.)
-- early distinction between exploratory (w/o "model") and
+    - early distinction between exploratory (w/o "model") and
 confirmatory (w/model, esp. with p-values)
-
-2. section 2c, pp39-43
-Background:
-- the "5 numbers" JWT mentions are:
-  1. high extreme
-  2. high hinge (usually interpreted as quartile; defined graphically on p33)
-  3. median
-  4. low hinge (usually interpreted as quartile; defined graphically on p33)
-  5. low extreme
-
-Note:
-- the emphasis on the *mechanics* of EDA, even down to the
+  2. section 2c, pp39-43. 
+    - Background: the "5 numbers" JWT mentions are:
+      1. high extreme
+      2. high hinge (usually interpreted as quartile; defined graphically on p33)
+      3. median
+      4. low hinge (usually interpreted as quartile; defined graphically on p33)
+      5. low extreme
+    - Note the emphasis on the *mechanics* of EDA, even down to the
 paper he used, absent of software solutions
-
-3.  sec 19B, pp623-625
-Note:
-- immediately dispels the idea that the Gaussian is a "law to
+  3.  sec 19B, pp623-625. Note:
+    - immediately dispels the idea that the Gaussian is a "law to
 which data must adhere"
-- pp624-625: tables of calculated numbers were more common
+    - pp624-625: tables of calculated numbers were more common
 before personal computers
 
 
