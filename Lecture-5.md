@@ -38,8 +38,7 @@
     - medicine
     - moneyball 
     - politics and politicking
-
-# in history
+- in history
 
 
 # For the future: Desrosières Ch 4
