@@ -15,7 +15,8 @@ We will come back to these questions later with Breiman's The Two Cultures and C
 
 ## Diaconis's "Magical Thinking" 1985
 
-citation: *Diaconis, Persi. "Theories of data analysis: from [magical thinking](http://statweb.stanford.edu/~cgates/PERSI/papers/magicalthinking.pdf) through classical statistics." In Exploring Data Tables, Trends and Shapes. Edited by D. Hoaglin, F. Mosteller, and J. Tukey. 1-36. New York: Wiley, 1985.* **PAGES 1-9 AND 31-END** at 
+- citation: *Diaconis, Persi. "Theories of data analysis: from [magical thinking](http://statweb.stanford.edu/~cgates/PERSI/papers/magicalthinking.pdf) through classical statistics." In Exploring Data Tables, Trends and Shapes. Edited by D. Hoaglin, F. Mosteller, and J. Tukey. 1-36. New York: Wiley, 1985.* 
+- reading: **PAGES 1-9 AND 31-END**  
 
 ## Chambers' GLS 1993
 
