@@ -1,7 +1,7 @@
 # readings
 
 
-## Tukey's FoDA 1962
+- Tukey's FoDA 1962
 
 ["The Future of Data Analysis."](http://projecteuclid.org/DPubS?verb=Display&version=1.0&service=UI&handle=euclid.aoms/1177704711&page=record.    )  
 **ONLY SECTIONS  1-11, 33 , 43-END are required**  
@@ -14,14 +14,14 @@ Questions:
 
 We will come back to these questions later with Breiman's The Two Cultures and Cleveland's "Data Science", both (2001)
 
-## Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics." In Exploring Data Tables, Trends and Shapes. Edited by D. Hoaglin, F. Mosteller, and J. Tukey. 1-36. New York: Wiley, 1985. **PAGES 1-9 AND 31-END** at http://statweb.stanford.edu/~cgates/PERSI/papers/magicalthinking.pdf
+- Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics." In Exploring Data Tables, Trends and Shapes. Edited by D. Hoaglin, F. Mosteller, and J. Tukey. 1-36. New York: Wiley, 1985. **PAGES 1-9 AND 31-END** at http://statweb.stanford.edu/~cgates/PERSI/papers/magicalthinking.pdf
 
-## Chambers "Greater or Lesser Statistics" https://statweb.stanford.edu/~jmc4/papers/greater.ps
+- Chambers "Greater or Lesser Statistics" https://statweb.stanford.edu/~jmc4/papers/greater.ps
 
 Questions:
 
-    + what is CS *not* able to do?
-    + role of universities
+  + what is CS *not* able to do?
+  + role of universities
 
 
 A couple of things to think about as you read these three pieces
