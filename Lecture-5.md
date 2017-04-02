@@ -1,4 +1,10 @@
-# today
+# readings
+
+- ch. 4 of Desrosières
+- chapter 3 of Gould's Mismeasure of Man, 
+- excerpt from Galton's own writings, the "Typical Laws of Heredity" 
+
+# discussion
 
 ## Quetelet
 
@@ -18,7 +24,7 @@
 - statistics as measurements of morality
   + crime rates
 
-## Levels of analysis in Derosiers
+## Levels of analysis in Desrosières
 
 - philosophy of science/epistemology
 - mathematical technique
@@ -36,7 +42,7 @@
 # in history
 
 
-# For the future: Derosiers Ch 4
+# For the future: Desrosières Ch 4
 
 - Galton
   + eugenics
