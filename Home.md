@@ -8,7 +8,9 @@
 - [[Lecture 7]], Feb 28: Fisher, Neyman, Pearson; Gerd
 - [[Lecture 8]], Mar 7: Bayes, Bletchley, "Women at the Dawn"...
 - [[Lecture 9]], Mar 21: Turing '50, Dartmouth '55, Lighthill '73
-
+- [[Lecture 10]], Mar 28: Monte Carlo, scientific computation, and Trading Zones
+- [[Lecture 11]], April 4: Machine learning of the 1990s, Breiman's "two cultures", and "Data Science" 2001
+- [[Lecture 12]], 
 
 # Lab notebooks
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 19
