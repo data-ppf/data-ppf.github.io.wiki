@@ -23,6 +23,8 @@
 - [Lab 5](https://github.com/data-ppf/data-ppf.github.io/tree/master/labs/lab5), Feb 23: PCA
 - [Lab 6](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab6.ipynb), Mar 2: Gould + IQ, T-tests, p-value hacking
 - [Lab 7](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab7.ipynb), Mar 9: MCMC+decrypting
+- Lab 8 (continues Lab 7): decrypting via Bayes factors
+- [Lab 9] MCMC vs models, perceptron and supervised-v-unsupervised learning
 
 # Resources
 
