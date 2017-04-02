@@ -15,6 +15,7 @@ Nilsson is an AI researcher who contributed, among other things, the "A* algorit
 2) Breiman, Leo. “Statistical Modeling: The Two Cultures.” Statistical Science 16 (2001): 199–215. http://www.jstor.org/stable/2676681
 
 Breiman is a New Yorker, Columbia alumnus, former merchant marine, pure mathematician, and, later, an evangelist for machine learning among the statisticians. 
+
 3) Cleveland, William S. “Data Science: An Action Plan for Expanding the Technical Areas of the Field of Statistics.” International Statistical Review / Revue Internationale de Statistique 69, no. 1 (April 2001): 21. http://www.jstor.org/stable/1403527  Cleveland was a statistician at Bell Labs and worked closely with Tukey there.
 
 optional:
