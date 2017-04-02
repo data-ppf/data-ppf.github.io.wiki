@@ -8,11 +8,11 @@
 
 Questions:
 
-    + stats: math vs science
-    + role of universities
-    + world as is vs should be
+  + stats: math vs science
+  + role of universities
+  + world as is vs should be
 
-We will come back to these questions later with Breiman's The Two Cultures (2001)
+We will come back to these questions later with Breiman's The Two Cultures and Cleveland's "Data Science", both (2001)
 
 ## Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics." In Exploring Data Tables, Trends and Shapes. Edited by D. Hoaglin, F. Mosteller, and J. Tukey. 1-36. New York: Wiley, 1985. **PAGES 1-9 AND 31-END** at http://statweb.stanford.edu/~cgates/PERSI/papers/magicalthinking.pdf
 
