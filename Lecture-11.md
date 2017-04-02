@@ -23,5 +23,5 @@ optional:
 Colin Mallows Source: Technometrics, Vol. 48, No. 3 (Aug., 2006), pp. 319-325
 https://www.jstor.org/stable/pdf/25471200.pdf is an assessment of the history of applied computational statistics, with particular attention to the paper "Frontiers of data analysis", Tukey 1962, which we read earlier.
 
-5) For more on Breiman, with plenty of history, see http://projecteuclid.org/download/pdf_1/euclid.ss/1009213290 
+5) For more on Breiman, with plenty of history, see Olshen, Richard. A Conversaton with Leo Breiman. Statist. Sci. 16 (2001), no. 2, 184--198. doi:10.1214/ss/1009213290 , http://projecteuclid.org/euclid.ss/1009213290 
 
