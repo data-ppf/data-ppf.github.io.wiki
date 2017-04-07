@@ -10,8 +10,9 @@
 - [[Lecture 9]], Mar 21: Turing '50, Dartmouth '55, Lighthill '73
 - [[Lecture 10]], Mar 28: Monte Carlo, scientific computation, and Trading Zones
 - [[Lecture 11]], April 4: Machine learning of the 1990s, Breiman's "two cultures", and "Data Science" 2001
-- [[Lecture 12]], April 11: ethics
-- [[Lecture 13]], April 18: (you are the) product
+- [[Lecture 12]], April 11: Technology and data: databases, deep learning
+- [[Lecture 13]], April 18: Ethics
+- [[Lecture 14]], April 25: (you are the) Product
 
 # Lab notebooks
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 19
