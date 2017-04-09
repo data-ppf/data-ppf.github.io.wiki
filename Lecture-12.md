@@ -18,6 +18,7 @@ https://data-ppf.slack.com/files/chris/F4VEQADT6/hammer-chapter.pdf )
 ( https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf )
 
 OPTIONAL: 
+
 4. a very conversational piece on the impact of deep learning
 on translation, from The New York Times Magazine, from December:
 "The Great AI awakening"
