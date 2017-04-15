@@ -28,6 +28,7 @@
 - Lab 8 (continues Lab 7): decrypting via Bayes factors
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) MCMC vs models, perceptron and supervised-v-unsupervised learning
 - Lab 10, Apr 6, Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised; "interpretability" and the history of trees TK
+- Lab 11, April 13, "Privacy" and reidentification
 
 # Resources
 
