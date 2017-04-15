@@ -1,6 +1,6 @@
 # Lectures
 - [[Lecture 1]], Jan 17: boyd, Wallach
-- [[Lecture 2]], Jan 24: Tufecki, Desrosières, Igo
+- [[Lecture 2]], Jan 24: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo
 - [[Lecture 3]], Jan 31: Tukey's EDA, Chambers' GLS
 - [[Lecture 4]], Feb 7; Desrosières 2, Herschel, Bouk
 - [[Lecture 5]], Feb 14: Desrosières 3-4, Quetelet
