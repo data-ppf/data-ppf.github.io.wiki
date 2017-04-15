@@ -1,5 +1,5 @@
 # Lectures
-- [[Lecture 1]], Jan 17: Boyd, Wallach
+- [[Lecture 1]], Jan 17: boyd, Wallach
 - [[Lecture 2]], Jan 24: Tufecki, Desrosiers, Igo
 - [[Lecture 3]], Jan 31: Tukey's EDA, Chambers' GLS
 - [[Lecture 4]], Feb 7; Desrosiers 2, Herschel, Bouk
