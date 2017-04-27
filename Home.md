@@ -29,6 +29,8 @@
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) MCMC vs models, perceptron and supervised-v-unsupervised learning
 - Lab 10, Apr 6, Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised; "interpretability" and the history of trees TK
 - Lab 11, April 13, "Privacy" and reidentification
+- Lab 12, April 20, our own "Database of Ruin", privacy at Columbia, and Exercises 11 & 15 from Salganik Ch 6
+- Lab 13, April 28
 
 # Resources
 
