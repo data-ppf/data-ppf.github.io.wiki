@@ -1,3 +1,8 @@
+# readings
+
+- chs 3-4 of Desrosieres
+- Quetelet 1842. A Treatise on Man and the Development of His Faculties, pp 5-9
+
 
 # discussion
 
