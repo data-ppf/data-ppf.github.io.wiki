@@ -1,3 +1,5 @@
+Feb 14, 2017
+
 # readings
 
 - chs 3-4 of Desrosieres
