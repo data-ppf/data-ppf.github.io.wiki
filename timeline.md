@@ -9,6 +9,7 @@
 ## 1700
 - 1749–1827 [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 - 1766-1834 [Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
+- 1770 first usage of "statistics...the political arrangement of all the modern states of the known world."
 - 1777-1855 [Gauss](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss)
 - 1792-1793 [Condorcet](https://en.wikipedia.org/wiki/Marquis_de_Condorcet)
 - 1796-1874 [Quetelet](https://en.wikipedia.org/wiki/Adolphe_Quetelet)
@@ -17,6 +18,7 @@
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
 - 1835 Quetelet's *Treatise on Man*
+- 1837 Transactions of the Statistical Society of London
 - 1857-1936 [Karl Pearson](https://en.wikipedia.org/wiki/Karl_Pearson)
 - 1858-1917 [Durkheim](https://en.wikipedia.org/wiki/%C3%89mile_Durkheim)
 - 1859 Darwin's [Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
