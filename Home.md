@@ -28,7 +28,8 @@
 - Lab 8 (continues Lab 7): decrypting via Bayes factors
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) MCMC vs models, perceptron and supervised-v-unsupervised learning
 - [Lab 10](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10.ipynb), Apr 6, (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised; "interpretability" and the history of trees TK
-- Lab 11, April 13, "Privacy" and reidentification, including navigating Sweeney's [Identifiability](https://aboutmyinfo.org/) GUI, 2013; and re-identification by composite join key from Sweeney's [Lab 3]() ([data](https://dataprivacylab.org/courses/popd/lab3/deathsample.html) (2015) as HTML; [data](https://docs.google.com/spreadsheets/d/1rkslSBXLpas8N5_lnQZ9XeokvrJOsXjs3HNOLrqW0nw/edit#gid=1329200982) as Google Sheet)
+- Lab 11, April 13, "Privacy" and reidentification, including navigating Sweeney's [Identifiability](https://aboutmyinfo.org/) GUI, 2013; and re-identification by composite join key from Sweeney's Lab 3 (2015)
+ ([data](https://dataprivacylab.org/courses/popd/lab3/deathsample.html)  as HTML; [data](https://docs.google.com/spreadsheets/d/1rkslSBXLpas8N5_lnQZ9XeokvrJOsXjs3HNOLrqW0nw/edit#gid=1329200982) as Google Sheet)
 - Lab 12, April 20, achieving k-anonymity on our own "Database of Ruin" (in [Google Sheets](https://docs.google.com/spreadsheets/d/1U6ElWWZWrjApMDApgFM-KLSTCxjD1Glm6fOrEEkS3bA/edit#gid=883091405)), privacy at Columbia, and Exercises 11 & 15 from Salganik Ch 6
 - Lab 13, April 28, recap and analysis
 
