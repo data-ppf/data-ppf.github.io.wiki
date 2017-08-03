@@ -28,7 +28,8 @@
 - Lab 8 (continues Lab 7): decrypting via Bayes factors
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) MCMC vs models, perceptron and supervised-v-unsupervised learning
 - Lab 10, Apr 6
-    + [Lab 10a](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised; "interpretability" and the history of trees TK
+    + [Lab 10a](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised;
+    + [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_trees.pdf) on "interpretability" and the history of forests and trees
     + [Lab 10b](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10b.ipynb): forests and trees
 - [Lab 11](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11.ipynb), April 13, "Privacy" and reidentification, including navigating Sweeney's [Identifiability](https://aboutmyinfo.org/) GUI, 2013; and re-identification by composite join key from Sweeney's Lab 3 (2015)
  ([data](https://dataprivacylab.org/courses/popd/lab3/deathsample.html)  as HTML; [data](https://docs.google.com/spreadsheets/d/1rkslSBXLpas8N5_lnQZ9XeokvrJOsXjs3HNOLrqW0nw/edit#gid=1329200982) as Google Sheet)
