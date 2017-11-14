@@ -1,18 +1,18 @@
 # Lectures
-- [[Lecture 1]], Jan 17: boyd, Wallach
-- [[Lecture 2]], Jan 24: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo
-- [[Lecture 3]], Jan 31: Tukey's EDA, Chambers' GLS
-- [[Lecture 4]], Feb 7; Desrosières 2, Herschel, Bouk
-- [[Lecture 5]], Feb 14: Desrosières 3-4, Quetelet
-- [[Lecture 6]], Feb 21: Broca, Desrosières, Galton
-- [[Lecture 7]], Feb 28: Fisher, Neyman, Pearson; Gerd
-- [[Lecture 8]], Mar 7: Bayes, Bletchley, "Women at the Dawn"...
-- [[Lecture 9]], Mar 21: Turing '50, Dartmouth '55, Lighthill '73
-- [[Lecture 10]], Mar 28: Monte Carlo, scientific computation, and Trading Zones
-- [[Lecture 11]], April 4: Machine learning of the 1990s, Breiman's "two cultures", and "Data Science" 2001
-- [[Lecture 12]], April 11: Technology and data: databases, deep learning
-- [[Lecture 13]], April 18: Ethics
-- [[Lecture 14]], April 25: (you are the) Product
+- [[Lecture 1]], Jan 17: boyd, Wallach (setting the stakes)
+- [[Lecture 2]], Jan 24: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
+- [[Lecture 3]], Jan 31: Tukey's EDA, Chambers' GLS (anachronistic forward: making sense of real data)
+- [[Lecture 4]], Feb 7; Desrosières 2, Herschel, Bouk (return to 19th c)
+- [[Lecture 5]], Feb 14: Desrosières 3-4, Quetelet (19th c)
+- [[Lecture 6]], Feb 21: Broca, Desrosières, Galton (19th /20th c)
+- [[Lecture 7]], Feb 28: Fisher, Neyman, Pearson; Gerd (20th c)
+- [[Lecture 8]], Mar 7: Bayes, Bletchley, "Women at the Dawn"... (WWII)
+- [[Lecture 9]], Mar 21: Turing '50, Dartmouth '55, Lighthill '73 (post-war)
+- [[Lecture 10]], Mar 28: Monte Carlo, scientific computation, and Trading Zones (50s-70s) (Tukey and Chambers really belong here)
+- [[Lecture 11]], April 4: Machine learning of the 1990s, Breiman's "two cultures", and "Data Science" 2001 (80's-90s)
+- [[Lecture 12]], April 11: Technology and data: databases, deep learning (80s-2000s)
+- [[Lecture 13]], April 18: Ethics (WWII-2010s)
+- [[Lecture 14]], April 25: (you are the) Product (70s-2010s)
 
 # Lab notebooks
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 19
