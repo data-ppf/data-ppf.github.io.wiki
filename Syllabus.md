@@ -7,7 +7,9 @@ Matthew L. Jones (A&S) and Chris Wiggins (SEAS)
 Aaron Plasek (TA)
 
 ## location and time
+
 MW 8:40am-9:55am
+
 203 Mathematics Building
 
 ## Course description
