@@ -109,11 +109,10 @@ optional:
 - Desrosieres, Alain. "Judges and Astronomers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 2.
 
 
-Hankins, Thomas L. “A ‘Large and Graceful Sinuosity’: John Herschel’s Graphical Method.” Isis 97, no. 4 (December 2006): 605–33. https://doi.org/10.1086/509946.
+- Hankins, Thomas L. “A ‘Large and Graceful Sinuosity’: John Herschel’s Graphical Method.” Isis 97, no. 4 (December 2006): 605–33. https://doi.org/10.1086/509946.
 
-Bouk, Daniel B. How Our Days Became Numbered: Risk and the Rise of the Statistical Individual. London: University of Chicago Press, 2015.
+- Bouk, Daniel B. How Our Days Became Numbered: Risk and the Rise of the Statistical Individual. London: University of Chicago Press, 2015.
 
-Dan Bouk, How our days became numbered, ch 4.
 
 
 OPTIONAL:
@@ -130,10 +129,10 @@ OPTIONAL:
 
 - Desrosieres, Alain. "Averages and the Realism of Aggregates" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 3.
 
-- Adolphe Quetelet, “Preface” and “Introductory,” *A Treatise on Man* (1842), https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf
+- Quetelet, Adolphe “Preface” and “Introductory,” *A Treatise on Man* (1842), https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf
 
 OPTIONAL:
- Theodore M. Porter, *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2
+- Porter, Theodore. *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2
  
 
 **LAB**
@@ -141,7 +140,6 @@ OPTIONAL:
   - exploratory data analysis
   - outliers and anomalies
   - design, rhetoric, and interpretation
-
 
 
 ## Data, science and eugenics: "statistics"
@@ -202,6 +200,9 @@ OPTIONAL
 - Zabell, "Statistics at Bletchley Park", in Field, J. V, James A Reeds, and Whitfield Diffie. *Breaking Teleprinter Ciphers at Bletchley Park: An Edition of I. J. Good, D. Michie and G. Timms: General Report on Tunny with Emphasis on Statistical Methods (1945)*. Wiley-Blackwell, 2015, pp lxxv to xci, xcvii-ci 
 
 - Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
+
+** LAB **
+Bayesian Crypto
 
 
 ## Artificial Intelligence
