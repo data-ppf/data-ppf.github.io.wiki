@@ -241,11 +241,11 @@ http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov
 - John Agar, "What Difference Did Computers Make?" *Social Studies of Science*, 36/6, 2006: 869-907.
 
 
-## Bell Labs and 'data exhaust'; Chambers, Gentleman
+## Bell Labs and 'data exhaust'
 
 - Chambers, "Computing With Data" (http://www.stat.ucla.edu/~cocteau/stat202a/resources/docs/Neyman98.pdf)
 
-- Chambers, John M. "Greater or lesser statistics: a choice for future research." Statistics and Computing 3.4 (1993): 182-184.
+- Chambers, John M. "Greater or lesser statistics: a choice for future research." *Statistics and Computing* 3.4 (1993): 182-184.
 
 OPTIONAL:
 
@@ -257,14 +257,10 @@ OPTIONAL:
   - clustering 
 
 
-# Machine Learning > 1990
+## Machine Learning > 1990
 
 
-- Nilsson, Nils J. *The Quest for Artificial Intelligence: A History of Ideas and Achievements*. Cambridge ; New York: Cambridge University Press, 2010, Machine Learning, online version: https://ai.stanford.edu/~nilsson/QAI/qai.pdf ; only read these sections:
-
-29.5 Unsupervised learning pp 513-515
-29.6 Reinforcement learning pp 515-524
-29.7 Enhancements pp 524-527
+- Nilsson, Nils J. *The Quest for Artificial Intelligence: A History of Ideas and Achievements*. Cambridge ; New York: Cambridge University Press, 2010, Machine Learning, online version: https://ai.stanford.edu/~nilsson/QAI/qai.pdf ; only read these sections: 29.5 Unsupervised learning pp 513-515; 29.6 Reinforcement learning pp 515-524; 29.7 Enhancements pp 524-527
 
 - Breiman, Leo. “Statistical Modeling: The Two Cultures.” *Statistical Science* 16 (2001): 199–215. http://www.jstor.org/stable/2676681
 
@@ -272,10 +268,7 @@ OPTIONAL:
 
 optional:
 
-- Tukey’s paper after 40 years, 
-Colin Mallows Source: Technometrics, Vol. 48, No. 3 (Aug., 2006), pp. 319-325
-https://www.jstor.org/stable/pdf/25471200.pdf is an assessment of the history of applied computational statistics, with particular attention to the paper “Frontiers of data analysis”, Tukey 1962, which we read earlier. 
-
+- Mallows, Colin. “Tukey’s Paper after 40 Years.” Technometrics 48, no. 3 (2006): 319–25.
 
 
 
