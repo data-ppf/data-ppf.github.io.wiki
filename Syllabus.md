@@ -69,9 +69,9 @@ Tentative and subject to change
 
 ## Intro: Data Science today	
  
-- Boyd, Danah, and Kate Crawford. 2012. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." Information, Communication & Society 15.5: 662-679. http://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878
+- Boyd, Danah, and Kate Crawford. 2012. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." *Information, Communication & Society* 15.5: 662-679. http://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878
 
-- Wallach, Hannah. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. Medium. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
+- Wallach, Hannah. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. *Medium*. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
 
 *see also (optionally)*
 
@@ -87,11 +87,11 @@ Tentative and subject to change
 
 ## "pure" data is an oxymoron
 
-- Desrosieres, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. (book available through Slack)
+- Desrosieres, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. 
 
 - Sarah Igo, *The Averaged American* (Harvard, 2007), introduction.
 
-- Zeynep Tufekci, 2014. Engineering the public: Big data, surveillance and computational politics, First Monday, Volume 19, Number 7 - 7 July 2014 http://firstmonday.org/ojs/index.php/fm/article/view/4901/4097
+- Zeynep Tufekci, 2014. Engineering the public: Big data, surveillance and computational politics, *First Monday*, Volume 19, Number 7 - 7 July 2014 http://firstmonday.org/ojs/index.php/fm/article/view/4901/4097
 
 optional: 
 
@@ -104,11 +104,21 @@ optional:
 
  
 
-## Making sense of data: early cultural and mathematical explorations; Laplace, Gauss, Legendre
+## Making sense of data: early cultural and mathematical explorations
 
 - Desrosieres, Alain. "Judges and Astronomers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 2.
 
+
+Hankins, Thomas L. “A ‘Large and Graceful Sinuosity’: John Herschel’s Graphical Method.” Isis 97, no. 4 (December 2006): 605–33. https://doi.org/10.1086/509946.
+
+Bouk, Daniel B. How Our Days Became Numbered: Risk and the Rise of the Statistical Individual. London: University of Chicago Press, 2015.
+
+Dan Bouk, How our days became numbered, ch 4.
+
+
+OPTIONAL:
 - Legendre, *On Least Squares* (https://www.york.ac.uk/depts/maths/histstat/legendre.pdf)
+
 
 **LAB**
 
@@ -122,7 +132,8 @@ optional:
 
 - Adolphe Quetelet, “Preface” and “Introductory,” *A Treatise on Man* (1842), https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf
 
-see also: Theodore M. Porter, *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap.2
+OPTIONAL:
+ Theodore M. Porter, *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2
  
 
 **LAB**
@@ -133,15 +144,19 @@ see also: Theodore M. Porter, *The Rise of Statistical Thinking, 1820-1900* (Pri
 
 
 
-## Data, science and eugenics: "statistics" and the birth of p-values
+## Data, science and eugenics: "statistics"
 
 - Stephen J. Gould, *Mismeasure of Man*, ch. 3
 
 - Desrosieres, Alain. "Correlation and the Realism of Causes," in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 4. 
 
+- Galton, Francis. “Typical Laws of Heredity,” *Royal Institution of Great Britain. Notices of the Proceedings at the Meetings of the Members* 8 (February 16, 1877): 282ff.
+
+
+OPTIONAL
 - Student (W. S. Gosset), "The Probable Error of a Mean," *Biometrika*, 6 (1908), 1-25. (https://www.jstor.org/stable/2331554)
 
-see also: Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann. Rev. Genet. 35 (2001): 83-101.
+ Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann. Rev. Genet. 35 (2001): 83-101.
 
 
 **LAB**
@@ -149,21 +164,16 @@ see also: Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann
  - regression
 
  
-## Canonization and "mathematical statistics"; Neyman, Pearson, and sampling
+## Canonization and "mathematical statistics"; Neyman and Pearson
 
-- Desrosieres, Alain. "The Part for the Whole: Monographs or Representative Samplings" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 7.
 
-*SAMPLING:*
+- Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, ch 3, "the inference Experts," 3.4 3.6 3.7 
 
-- Neyman, Jerzy. "On the Two Different Aspects of the Representative Method: The Method of Stratified Sampling and the Method of Purposive Selection." Journal of the Royal Statistical Society 97, no. 4 (1934): 558. doi:10.2307/2342192.
+- Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". *Journal of The Royal Statistical Society* (B) 17: 69-78. 
 
-*MORE PHILOSOPHICAL READING:*
+- Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," *Journal of the Royal Statistical Society*. Series B (Methodological), 18: 288-294. 
 
-- Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". Journal of The Royal Statistical Society (B) 17: 69-78. 
-
-- Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294. 
-
-- Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," Journal of the Royal Statistical Society, B, 17: 204-207. 
+- Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Journal of the Royal Statistical Society*, B, 17: 204-207. 
 
 
 **LAB**
@@ -172,26 +182,41 @@ see also: Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann
   - 'strong' prediction and causality
  
  
-## Computers and Science: some historigraphical models
-
-- Paul Edwards, *A Vast Machine* (MIT Press, 2010), chs. 7 (skim technical parts), 10-13, 15, conclusion.
-
-- Peter Galison, "Computer simulations and the trading zone," in *The disunity of science: Boundaries, contexts, and power*, ed. Peter Galison and David J. Stump (Stanford, CA: Stanford University Press, 1996), 118-157
-
-- John Agar, "What Difference Did Computers Make?" *Social Studies of Science*, 36/6, 2006: 869-907.
-
-
-**LAB**
-
-## Expert systems, the knowledge acquisition bottleneck, and the move to prediction
-
-READINGS TBA
-
 
 **LAB**
 
   - model selection via cross validation
   - statistical significance and p-value hacking
+
+
+**LAB**
+
+  - prescription, reinforcement learning, and causality
+       
+
+
+## Cryptography, statistics and WW2
+
+- McGrayne, S. B."Bayes goes to War", in *The Theory That Would Not Die: How Bayes’ Rule Cracked the Enigma Code, Hunted Down Russian Submarines, & Emerged Triumphant from Two Centuries of Controversy*. Yale University Press, 2011, ch. 4.
+
+- Zabell, "Statistics at Bletchley Park", in Field, J. V, James A Reeds, and Whitfield Diffie. *Breaking Teleprinter Ciphers at Bletchley Park: An Edition of I. J. Good, D. Michie and G. Timms: General Report on Tunny with Emphasis on Statistical Methods (1945)*. Wiley-Blackwell, 2015, pp lxxv to xci, xcvii-ci 
+
+- Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
+
+
+## Artificial Intelligence
+
+- Turing, Alan M. “Computing Machinery and Intelligence.” Mind 59, no. 236 (1950): 433–60.
+
+- McCarthy, John, M. L. Minski, N. Rochester, and Claude E. Shannon. “Proposal for the 1956 Dartmouth Summer Research Project on Artificial Intelligence,” August 31, 1955. http://www-formal.stanford.edu/jmc/history/dartmouth.pdf.
+
+
+1973: The ‘Lighthill Report’ 
+
+OPTION:
+the highly entertaining “movie” version of the lighthill report
+
+http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov
 
 
 ## Computing with data; Tukey, 'exploratory' vs 'confirmatory' modeling with real data
@@ -200,16 +225,28 @@ READINGS TBA
 
 - Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics."  In *Exploring Data Tables, Trends and Shapes*. Edited by D. Hoaglin, F. Mosteller, and J. Tukey.  1"36. New York: Wiley, 1985.
 
+
 **LAB**
 
   - prediction via classification
   - design choices for practitioners       
       
+## Computers and Science: some historigraphical models
+
+- Paul Edwards, *A Vast Machine* (MIT Press, 2010), chs. 5-7. 
+
+- Peter Galison, "Computer simulations and the trading zone," in *The disunity of science: Boundaries, contexts, and power*, ed. Peter Galison and David J. Stump (Stanford, CA: Stanford University Press, 1996), 118-157
+
+- John Agar, "What Difference Did Computers Make?" *Social Studies of Science*, 36/6, 2006: 869-907.
 
 
 ## Bell Labs and 'data exhaust'; Chambers, Gentleman
 
 - Chambers, "Computing With Data" (http://www.stat.ucla.edu/~cocteau/stat202a/resources/docs/Neyman98.pdf)
+
+- Chambers, John M. "Greater or lesser statistics: a choice for future research." Statistics and Computing 3.4 (1993): 182-184.
+
+OPTIONAL:
 
 - Cleveland, William S. "A Model for Studying Display Methods of Statistical Graphics." *Journal of Computational and Graphical Statistics* 2, no. 4 (December 1993): 323. doi:10.2307/1390686.
 
@@ -217,31 +254,52 @@ READINGS TBA
 **LAB**
 
   - clustering 
-            
 
-## Software and data; Data-driven Statistics
 
-- Breiman, Leo. "Statistical Modeling: The Two Cultures." *Statistical Science* 16 (2001): 199-215.
+# Machine Learning > 1990
 
-- Shmueli, Galit. “To Explain or to Predict?” Statistical Science 25, no. 3 (August 2010): 289–310. doi:10.1214/10-STS330.
+
+- Nilsson, Nils J. *The Quest for Artificial Intelligence: A History of Ideas and Achievements*. Cambridge ; New York: Cambridge University Press, 2010, Machine Learning, online version: https://ai.stanford.edu/~nilsson/QAI/qai.pdf ; only read these sections:
+
+29.5 Unsupervised learning pp 513-515
+29.6 Reinforcement learning pp 515-524
+29.7 Enhancements pp 524-527
+
+- Breiman, Leo. “Statistical Modeling: The Two Cultures.” *Statistical Science* 16 (2001): 199–215. http://www.jstor.org/stable/2676681
+
+- Cleveland, William S. “Data Science: An Action Plan for Expanding the Technical Areas of the Field of Statistics.” International Statistical Review / Revue Internationale de Statistique 69, no. 1 (April 2001): 21. http://www.jstor.org/stable/1403527  Cleveland was a statistician at Bell Labs and worked closely with Tukey there.
+
+optional:
+
+- Tukey’s paper after 40 years, 
+Colin Mallows Source: Technometrics, Vol. 48, No. 3 (Aug., 2006), pp. 319-325
+https://www.jstor.org/stable/pdf/25471200.pdf is an assessment of the history of applied computational statistics, with particular attention to the paper “Frontiers of data analysis”, Tukey 1962, which we read earlier. 
+
+
+
 
 **LAB**
 
-  - prescription, reinforcement learning, and causality
-       
+  - contextual bandits
 
-## Statistics and discontents, including reproducibility, p-value hacking and other crises;
 
-- Halsey, Lewis G., Douglas Curran-Everett, Sarah L. Vowler, and Gordon B. Drummond. "The Fickle P Value Generates Irreproducible Results." Nature Methods 12, no. 3 (March 2015): 179-85. doi:10.1038/nmeth.3288.
+**LAB**
 
-- Cleveland, William S. "Data Science: An Action Plan for Expanding the Technical Areas of the Field of Statistics." *International Statistical Review / Revue Internationale de Statistique* 69, no. 1 (April 2001): 21. doi:10.2307/1403527.
+  - ethics and capabilities
+
+
+**LAB**
+
+  - data products and productionalization of algorithms
+  
+
 
 **LAB**
 
   - bandits and optimization
 
 
-## Scale: Database Practitioners and modern incarnations 
+## Scale: Database Practitioners, web scale data and modern incarnations 
 
 - Scaling algorithms and epistemic choices 
 - Distributed computing: Map Reduce/Hadoop 
@@ -250,50 +308,49 @@ READINGS TBA
 
 - Hammerbacher, Jeff. "Information Platforms and the Rise of the Data Scientist." In *Beautiful Data: The Stories Behind Elegant Data Solutions*, 73-84. Sebastopol, Calif.: O'Reilly Media, 2009.
 
-**LAB**
 
-  - contextual bandits
+## Deep learning
 
-## Reinscribing social difference
+- LeCun, Yann, Yoshua Bengio, and Geoffrey Hinton. “Deep Learning.” *Nature* 521, no. 7553 (May 27, 2015): 436–44. https://doi.org/10.1038/nature14539.
 
-- Sweeney, L. Discrimination in Online Ad Delivery. *Communications of the Association of Computing Machinery (CACM)*, Vol. 56 No. 5, Pages 44-54 DOI 10.1145/2447976.2447990
+- Marcus, Gary. “Deep Learning: A Critical Appraisal.” ArXiv:1801.00631 [Cs], January 2, 2018. http://arxiv.org/abs/1801.00631.
 
-**LAB**
+OPTIONAL 
 
-  - ethics and capabilities
+-  a very conversational piece on the impact of deep learning
+on translation, from The New York Times Magazine, from December:
+“The Great AI awakening”
+https://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html
 
-
-## Privacy 1: the example of medical data
-
-- Schadt, Eric E. 2012. "The changing privacy landscape in the era of big data." Molecular Systems Biology 8.1: 612.
-http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3472686/
-
-- Evans, Barbara J, Michael O Dorschner, Wylie Burke, and Gail P Jarvik. 2014. "Regulatory changes raise troubling questions for genomic testing." Genet Med 16:799-803. http://dx.doi.org/10.1038/gim.2014.127
-
-- Roberts, J. Scott, Dana Dolinoy, and Beth A. Tarini. 2014. "Emerging Issues in Public Health Genomics." Annual Review of Genomics and Human Genetics 15.1:461-80. http://www.ncbi.nlm.nih.gov/pubmed/25184533
-
-**LAB**
-
-  - data products and productionalization of algorithms
-  
- ## Privacy 2: surveillance
- 
- TBA
-  
-  
-
-## Algorithms and accountability
-
-- Felten, E. (2012, September 12, 2012). Accountable algorithms. Freedom to tinker. Retrieved May 2, 2013, from https://freedom-to-tinker.com/blog/felten/accountable-algorithms/
-
-- Nick Seaver, "Knowing Algorithms," https://static1.squarespace.com/static/55eb004ee4b0518639d59d9b/t/55ece1bfe4b030b2e8302e1e/1441587647177/seaverMiT8.pdf
-
-## Final presentations
-
-schedule to be announced
+- a very conversational piece on the impact of deep learning
+on the medical profession, particularly radiology, by 
+Columbia’s own Siddhartha Mukherjee: “A.I. VERSUS M.D.”
+in The New Yorker, from Last week:
+http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 
 
-# Additional Secondary Sources
+## Ethics in data research
+
+- Zook, Matthew, Solon Barocas, danah boyd, Kate Crawford, Emily Keller, Seeta Peña Gangadharan, Alyssa Goodman, et al. “Ten Simple Rules for Responsible Big Data Research.” Edited by Fran Lewitter. PLOS Computational Biology 13, no. 3 (March 30, 2017): e1005399. https://doi.org/10.1371/journal.pcbi.1005399.
+
+- Salganik, M. J. *Bit by Bit: Social Research in the Digital Age*. Princeton University Press, 2017. Chapter 6,  6.1-6.8.
+
+
+## Attention Economy
+
+
+- Goldhaber, Michael H.. “The attention economy and the Net.” First Monday [Online], 2.4 (1997): n. pag. Web. 19 Apr. 2017, http://firstmonday.org/ojs/index.php/fm/article/view/519/440
+
+- Frank Pasquale, *Black Box Society*, pp 10-18, 140-167 
+
+- Sweeney, L. Discrimination in Online Ad Delivery. *Communications of the Association of Computing Machinery (CACM)*, Vol. 56 No. 5, Pages 44-54 DOI 10.1145/2447976.2447990 also: https://dataprivacylab.org/projects/onlineads/index.html
+
+- OPTIONAL http://www.vdb.org/titles/television-delivers-people
+
+
+
+
+# Additional Recommended Sources
 
 - David, H. A. and Edwards, A. W. F., eds. Annotated Readings in the History of Statistics /. Edited by. New York: Springer, c2001.
 
@@ -302,8 +359,6 @@ schedule to be announced
 - Daston, Lorraine. Classical Probability in the Enlightenment. Princeton: Princeton University Press, 1988.
 
 - Freedman, David A. "Statistical models and shoe leather." Sociological methodology 21.2 (1991): 291-313.
-
-- Chambers, John M. "Greater or lesser statistics: a choice for future research." Statistics and Computing 3.4 (1993): 182-184.
 
 - Efron, Bradley. "Bootstrap methods: another look at the jackknife." Breakthroughs in Statistics. Springer New York, 1992. 569-593.
 
