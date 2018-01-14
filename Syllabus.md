@@ -264,14 +264,10 @@ optional:
 
 
 
-**LAB**
-
-  - contextual bandits
 
 
 **LAB**
 
-  - bandits and optimization
 
 
 ## Scale: Database Practitioners, web scale data and modern incarnations 
@@ -315,8 +311,8 @@ http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 
 **LAB**
 
-  - ethics and capabilities
-
+- "Privacy" and reidentification
+- k-anonymity  
 
 
 
@@ -330,7 +326,6 @@ http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 - Sweeney, L. Discrimination in Online Ad Delivery. *Communications of the Association of Computing Machinery (CACM)*, Vol. 56 No. 5, Pages 44-54 DOI 10.1145/2447976.2447990 also: https://dataprivacylab.org/projects/onlineads/index.html
 
 - OPTIONAL http://www.vdb.org/titles/television-delivers-people
-
 
 
 **LAB**
