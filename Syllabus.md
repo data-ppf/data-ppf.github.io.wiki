@@ -97,6 +97,9 @@ optional:
 
 - Lerman, J. (2013). Big data and its exclusions. Stanford Law Review, 66, 55-63. 
 
+**LAB** Intro to Python & Data Provenance
+
+
 **LAB**
 
 - graphing data & data exploration (matplotlib, numpy) 
@@ -108,11 +111,9 @@ optional:
 
 - Desrosieres, Alain. "Judges and Astronomers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 2.
 
-
 - Hankins, Thomas L. “A ‘Large and Graceful Sinuosity’: John Herschel’s Graphical Method.” Isis 97, no. 4 (December 2006): 605–33. https://doi.org/10.1086/509946.
 
 - Bouk, Daniel B. How Our Days Became Numbered: Risk and the Rise of the Statistical Individual. London: University of Chicago Press, 2015.
-
 
 
 OPTIONAL:
@@ -120,6 +121,9 @@ OPTIONAL:
 
 
 **LAB**
+
+- Elementary Statistics, Exploratory Data Analysis, & Statistical Entities in Political Discourse
+
 
   - 'cleaning' data: how data were generated, our mental model of these artifact, and resolving this gap
   - exploring data visually
@@ -137,9 +141,8 @@ OPTIONAL:
 
 **LAB**
 
-  - exploratory data analysis
-  - outliers and anomalies
-  - design, rhetoric, and interpretation
+- The Role of Statistical Entities in Society: Least Squares, Linear Regression, and Machine Learning, oh my!
+
 
 
 ## Data, science and eugenics: "statistics"
@@ -202,7 +205,8 @@ OPTIONAL
 - Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
 
 ** LAB **
-Bayesian Crypto
+
+- Bayesian Crypto & MCMC
 
 
 ## Artificial Intelligence
@@ -232,24 +236,12 @@ http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov
   - prediction via classification
   - design choices for practitioners       
       
-## Computers and Science: some historigraphical models
-
-- Paul Edwards, *A Vast Machine* (MIT Press, 2010), chs. 5-7. 
+## Monte Carlo, scientific computation, and Trading Zones  
 
 - Peter Galison, "Computer simulations and the trading zone," in *The disunity of science: Boundaries, contexts, and power*, ed. Peter Galison and David J. Stump (Stanford, CA: Stanford University Press, 1996), 118-157
 
 - John Agar, "What Difference Did Computers Make?" *Social Studies of Science*, 36/6, 2006: 869-907.
 
-
-## Bell Labs and 'data exhaust'
-
-- Chambers, "Computing With Data" (http://www.stat.ucla.edu/~cocteau/stat202a/resources/docs/Neyman98.pdf)
-
-- Chambers, John M. "Greater or lesser statistics: a choice for future research." *Statistics and Computing* 3.4 (1993): 182-184.
-
-OPTIONAL:
-
-- Cleveland, William S. "A Model for Studying Display Methods of Statistical Graphics." *Journal of Computational and Graphical Statistics* 2, no. 4 (December 1993): 323. doi:10.2307/1390686.
 
 
 **LAB**
@@ -275,17 +267,6 @@ optional:
 **LAB**
 
   - contextual bandits
-
-
-**LAB**
-
-  - ethics and capabilities
-
-
-**LAB**
-
-  - data products and productionalization of algorithms
-  
 
 
 **LAB**
@@ -323,11 +304,20 @@ in The New Yorker, from Last week:
 http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 
 
+
+
 ## Ethics in data research
 
 - Zook, Matthew, Solon Barocas, danah boyd, Kate Crawford, Emily Keller, Seeta Peña Gangadharan, Alyssa Goodman, et al. “Ten Simple Rules for Responsible Big Data Research.” Edited by Fran Lewitter. PLOS Computational Biology 13, no. 3 (March 30, 2017): e1005399. https://doi.org/10.1371/journal.pcbi.1005399.
 
 - Salganik, M. J. *Bit by Bit: Social Research in the Digital Age*. Princeton University Press, 2017. Chapter 6,  6.1-6.8.
+
+
+**LAB**
+
+  - ethics and capabilities
+
+
 
 
 ## Attention Economy
@@ -342,6 +332,11 @@ http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 - OPTIONAL http://www.vdb.org/titles/television-delivers-people
 
 
+
+**LAB**
+
+  - data products and productionalization of algorithms
+  
 
 
 # Additional Recommended Sources
