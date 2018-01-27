@@ -15,8 +15,8 @@
 - [[Lecture 14]], April 25: (you are the) Product (70s-2010s)
 
 # Lab notebooks
-- [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 19
-- [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb), Jan 26
+- [Lab 1: introduction to the notebook, critical capability in data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 24
+- [Lab 2: EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb), Jan 31
 - [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb), Feb 2
     * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
 - Lab 4 Feb 16 postponed owing to snow on Feb 9
