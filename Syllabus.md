@@ -99,7 +99,7 @@ optional:
 
 - Quetelet, Adolphe “Preface” and “Introductory,” *A Treatise on Man* (1842), https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf
 
-- Porter, Theodore. *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (70-90) + 100-109. 
+- Porter, Theodore. *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109. 
 
 OPTIONAL
 - Desrosieres, Alain. "Averages and the Realism of Aggregates" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 3.
