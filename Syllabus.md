@@ -78,12 +78,7 @@ Tentative and subject to change
 - Mayer-Schonberger, Viktor, and Kenneth. Cukier. 2013. Big Data: A Revolution That Will Transform How We Live, Work, and Think. Boston: Houghton Mifflin Harcourt. Introduction and Chapter 5 "Datafication" pp. 73-98 (PDF)
 
 
-**LAB**
-
-  - connecting to our jupyter server, intro to Python
-
-  - getting data (wget) & exploring data provenance
-
+**LAB** Intro to Python & Data Provenance
 
 ## "pure" data is an oxymoron
 
@@ -97,37 +92,21 @@ optional:
 
 - Lerman, J. (2013). Big data and its exclusions. Stanford Law Review, 66, 55-63. 
 
-**LAB** Intro to Python & Data Provenance
+
+## State statistics, average "men" and social mathematics
+
+- Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life*. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance")
+
+- Quetelet, Adolphe “Preface” and “Introductory,” *A Treatise on Man* (1842), https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf
+
+- Porter, Theodore. *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (70-90) + 100-109. 
 
 
 **LAB**
 
-- graphing data & data exploration (matplotlib, numpy) 
 - basic python data manipulation (pandas)
+- graphing data & data exploration (matplotlib) 
 
- 
-
-## Making sense of data: early cultural and mathematical explorations
-
-- Desrosieres, Alain. "Judges and Astronomers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 2.
-
-- Hankins, Thomas L. “A ‘Large and Graceful Sinuosity’: John Herschel’s Graphical Method.” Isis 97, no. 4 (December 2006): 605–33. https://doi.org/10.1086/509946.
-
-- Bouk, Daniel B. How Our Days Became Numbered: Risk and the Rise of the Statistical Individual. London: University of Chicago Press, 2015.
-
-
-OPTIONAL:
-- Legendre, *On Least Squares* (https://www.york.ac.uk/depts/maths/histstat/legendre.pdf)
-
-
-**LAB**
-
-- Elementary Statistics, Exploratory Data Analysis, & Statistical Entities in Political Discourse
-
-
-  - 'cleaning' data: how data were generated, our mental model of these artifact, and resolving this gap
-  - exploring data visually
-  
 
 ## State statistics, average "men" and social mathematics
 
@@ -138,12 +117,6 @@ OPTIONAL:
 OPTIONAL:
 - Porter, Theodore. *The Rise of Statistical Thinking, 1820-1900* (Princeton, N.J.: Princeton University Press, 1986), chap. 2
  
-
-**LAB**
-
-- The Role of Statistical Entities in Society: Least Squares, Linear Regression, and Machine Learning, oh my!
-
-
 
 ## Data, science and eugenics: "statistics"
 
@@ -161,12 +134,15 @@ OPTIONAL
 
 
 **LAB**
- - modeling, prediction, and interpretation
- - regression
 
- 
+- Elementary Statistics, Exploratory Data Analysis, & Statistical Entities in Political Discourse
+
+  - 'cleaning' data: how data were generated, our mental model of these artifact, and resolving this gap
+  - exploring data visually
+  
+
+
 ## Canonization and "mathematical statistics"; Neyman and Pearson
-
 
 - Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, ch 3, "the inference Experts," 3.4 3.6 3.7 
 
@@ -176,13 +152,9 @@ OPTIONAL
 
 - Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Journal of the Royal Statistical Society*, B, 17: 204-207. 
 
-
 **LAB**
-
-  - 'weak' prediction and cross validation
-  - 'strong' prediction and causality
- 
- 
+ - modeling, prediction, and interpretation
+ - regression
 
 **LAB**
 
