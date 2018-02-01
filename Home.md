@@ -1,5 +1,5 @@
 # Lectures
-- [[Lecture 1]], Jan 17: boyd, Wallach (setting the stakes)
+- [[Lecture 1]], Jan 17: boyd, Wallach (setting the stakes) (see also: [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lecture-1-spring-2018))
 - [[Lecture 2]], Jan 24: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
 - [[Lecture 3]], Jan 31: Tukey's EDA, Chambers' GLS (anachronistic forward: making sense of real data)
 - [[Lecture 4]], Feb 7; Desrosières 2, Herschel, Bouk (return to 19th c)
