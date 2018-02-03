@@ -3,10 +3,21 @@
 ## 1600
 
 
+- 1623-1662 [Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal)
+- 1620-1674 [Graunt](https://en.wikipedia.org/wiki/John_Graunt)
+- 1629-1695 [Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens)
+- 1657 Huygens's *De radiociniis in ludo aleae*
+- 1663 Graunt's *Natural and Political Observations Made upon the Bills of Mortality*
+- 1671 De Witt's 1st (unimplemented) mathematical annuity scheme, following Huygens
 - 1687 Newton's [Principia](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
+- 1693 Edmund Halley's mortality table
+- TK: Jakob Bernoulli, Nicholas Bernoulli, De Moivre, Fermat
 
 
 ## 1700
+- 1710 Arbuthnot's *An Argument for Divine Providence Taken from the Constant Regularity Observed in the Birth of Both Sexes*
+- 1718 De Moivre's *Doctrine of Chances*
+- 1725 De Moivre's *Treatise of Annuities*
 - 1749–1827 [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 - 1766-1834 [Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
 - 1770 first usage of "statistics...the political arrangement of all the modern states of the known world."
