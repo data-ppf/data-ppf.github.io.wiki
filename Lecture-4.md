@@ -23,3 +23,5 @@ Desrosières, Alain. "Averages and the Realism of Aggregates" in The Politics of
 Desrosières on Galton through Durkheim.
 
 
+# discussion
+
