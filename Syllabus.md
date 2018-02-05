@@ -80,17 +80,23 @@ Tentative and subject to change
 
 **LAB** Intro to Python & Data Provenance
 
+
 ## "pure" data is an oxymoron
 
 - Desrosieres, Alain. "Prefects and Geometers" in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 1. 
 
-- Sarah Igo, *The Averaged American* (Harvard, 2007), introduction.
+- Igo, Sarah *The Averaged American* (Harvard, 2007), introduction.
 
-- Zeynep Tufekci, 2014. Engineering the public: Big data, surveillance and computational politics, *First Monday*, Volume 19, Number 7 - 7 July 2014 http://firstmonday.org/ojs/index.php/fm/article/view/4901/4097
+-  Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics," *First Monday*, Volume 19, Number 7 - 7 July 2014 http://firstmonday.org/ojs/index.php/fm/article/view/4901/4097
 
 optional: 
 
 - Lerman, J. (2013). Big data and its exclusions. Stanford Law Review, 66, 55-63. 
+
+**LAB** [EDA with Found Data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb)
+
+- basic python data manipulation (pandas)
+- graphing data & data exploration (matplotlib) 
 
 
 ## State statistics, average "men" and social mathematics
@@ -106,8 +112,12 @@ OPTIONAL
 
 **LAB**
 
-- basic python data manipulation (pandas)
-- graphing data & data exploration (matplotlib) 
+
+- Elementary Statistics, Exploratory Data Analysis, & Statistical Entities in Political Discourse
+
+  - 'cleaning' data: how data were generated, our mental model of these artifact, and resolving this gap
+  - exploring data visually
+
 
 
  
@@ -128,12 +138,9 @@ OPTIONAL
 
 
 **LAB**
-
-- Elementary Statistics, Exploratory Data Analysis, & Statistical Entities in Political Discourse
-
-  - 'cleaning' data: how data were generated, our mental model of these artifact, and resolving this gap
-  - exploring data visually
-  
+ - modeling, prediction, and interpretation
+ - regression
+       
 
 
 ## Canonization and "mathematical statistics"; Neyman and Pearson
@@ -146,20 +153,12 @@ OPTIONAL
 
 - Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Journal of the Royal Statistical Society*, B, 17: 204-207. 
 
-**LAB**
- - modeling, prediction, and interpretation
- - regression
+
+
 
 **LAB**
 
-  - model selection via cross validation
   - statistical significance and p-value hacking
-
-
-**LAB**
-
-  - prescription, reinforcement learning, and causality
-       
 
 
 ## Cryptography, statistics and WW2
@@ -190,11 +189,23 @@ the highly entertaining “movie” version of the lighthill report
 http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov
 
 
+**LAB**
+  - model selection via cross validation
+
+
+
 ## Computing with data; Tukey, 'exploratory' vs 'confirmatory' modeling with real data
 
 - Tukey, "The Future of Data Analysis." Accessed April 8, 2013. http://projecteuclid.org/DPubS?verb=Display&version=1.0&service=UI&handle=euclid.aoms/1177704711&page=record.
 
 - Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics."  In *Exploring Data Tables, Trends and Shapes*. Edited by D. Hoaglin, F. Mosteller, and J. Tukey.  1"36. New York: Wiley, 1985.
+
+
+
+
+**LAB**
+
+  - prescription, reinforcement learning, and causality
 
 
 **LAB**
