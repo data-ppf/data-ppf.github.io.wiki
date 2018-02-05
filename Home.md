@@ -2,7 +2,7 @@
 - [[Lecture 1]], Jan 17: Course introduction [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lecture-1-spring-2018)
 - [[Lecture 2]], Jan 22: boyd, Wallach (setting the stakes)
 - [[Lecture 3]], Jan 29: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
-- [[Lecture 4]], Feb 5; Desrosières 3, Quetelet (19th c), Gigerenzer 1.6
+- [[Lecture 4]], Feb 5: Desrosières Ch 3, Quetelet (19th c), Porter Ch 2, Gigerenzer 1.6
 - [[Lecture 5]], Feb 12: Desrosières 3-4, Quetelet (19th c)
 - [[Lecture 6]], Feb 19: Broca, Desrosières, Galton (19th /20th c)
 - [[Lecture 7]], Feb 26: Fisher, Neyman, Pearson; Gerd (20th c)
