@@ -22,7 +22,7 @@
 - [[Lecture 11]], April 9: Machine learning of the 1990s, Breiman's "two cultures", and "Data Science" 2001 (80's-90s)
 - [[Lecture 12]], April 16: Technology and data: databases, deep learning (80s-2000s)
 - [[Lecture 13]], April 23: Ethics (WWII-2010s)
-- [[Lecture 14]], April 30: (you are the) Product (70s-2010s)
+- [[Lecture 14]], April 30: (you are the) Product (70s-2010s) (Last day of class)
 
 # Lab Notebooks (Jupyter)
 - [Lab 1: introduction to the notebook, critical capability in data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 24
