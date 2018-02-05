@@ -4,7 +4,10 @@
 - [Slack](https://data-ppf.slack.com)
 - Partial [[timeline]]
 
-# Lecture Notes (see [[Syllabus]] for overview of course)
+# Lecture Notes 
+
+(see [[Syllabus]] for overview of course)
+
 - [[Lecture 1]], Jan 17: Course introduction [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lecture-1-spring-2018)
 - [[Lecture 2]], Jan 22: boyd, Wallach (setting the stakes)
 - [[Lecture 3]], Jan 29: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
