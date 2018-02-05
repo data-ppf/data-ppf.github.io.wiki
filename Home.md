@@ -1,4 +1,10 @@
-# Lectures
+# Resources
+
+- [[Syllabus]]
+- [Slack](https://data-ppf.slack.com)
+- Partial [[timeline]]
+
+# Lecture Notes (see [[Syllabus]] for overview of course)
 - [[Lecture 1]], Jan 17: Course introduction [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lecture-1-spring-2018)
 - [[Lecture 2]], Jan 22: boyd, Wallach (setting the stakes)
 - [[Lecture 3]], Jan 29: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
@@ -15,7 +21,7 @@
 - [[Lecture 13]], April 23: Ethics (WWII-2010s)
 - [[Lecture 14]], April 30: (you are the) Product (70s-2010s)
 
-# Lab notebooks
+# Lab Notebooks (Jupyter)
 - [Lab 1: introduction to the notebook, critical capability in data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 24
 - [Lab 2: EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb), Jan 31
 - [Lab 3](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb), Feb 2
@@ -37,9 +43,3 @@
 - Lab 12, April 20, achieving k-anonymity on our own "Database of Ruin" (in [Google Sheets](https://docs.google.com/spreadsheets/d/1U6ElWWZWrjApMDApgFM-KLSTCxjD1Glm6fOrEEkS3bA/edit#gid=883091405)), privacy at Columbia, and Exercises 11 & 15 from Salganik Ch 6
 - Lab 13, April 28, recap and analysis
 
-# Resources
-
-- [[Syllabus]]
-- [Slack](https://data-ppf.slack.com)
-- [jupyterhub server](http://104.196.215.242:8000)
-- Partial [[timeline]]
