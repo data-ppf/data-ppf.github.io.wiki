@@ -117,8 +117,6 @@ OPTIONAL
   - exploring data visually
   - normal/Gaussian: data reduction and distribution
 
- 
-
 ## Data, science and eugenics: "statistics"
 
 - Stephen J. Gould, *Mismeasure of Man*, ch. 3
@@ -270,7 +268,8 @@ http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 
 **LAB**
 
-
+MCMC
+Perceptrons
 
 ## Ethics in data research
 
