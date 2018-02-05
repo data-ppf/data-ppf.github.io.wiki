@@ -113,12 +113,9 @@ OPTIONAL
 **LAB**
 
 
-- Elementary Statistics, Exploratory Data Analysis, & Statistical Entities in Political Discourse
-
   - 'cleaning' data: how data were generated, our mental model of these artifact, and resolving this gap
   - exploring data visually
-
-
+  - normal/Gaussian: data reduction and distribution
 
  
 
@@ -138,6 +135,7 @@ OPTIONAL
 
 
 **LAB**
+
  - modeling, prediction, and interpretation
  - regression
        
@@ -152,7 +150,6 @@ OPTIONAL
 - Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," *Journal of the Royal Statistical Society*. Series B (Methodological), 18: 288-294. 
 
 - Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Journal of the Royal Statistical Society*, B, 17: 204-207. 
-
 
 
 
@@ -180,8 +177,7 @@ OPTIONAL
 
 - McCarthy, John, M. L. Minski, N. Rochester, and Claude E. Shannon. “Proposal for the 1956 Dartmouth Summer Research Project on Artificial Intelligence,” August 31, 1955. http://www-formal.stanford.edu/jmc/history/dartmouth.pdf.
 
-
-1973: The ‘Lighthill Report’ 
+- The ‘Lighthill Report’ (1973)
 
 OPTION:
 the highly entertaining “movie” version of the lighthill report
@@ -199,13 +195,6 @@ http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov
 - Tukey, "The Future of Data Analysis." Accessed April 8, 2013. http://projecteuclid.org/DPubS?verb=Display&version=1.0&service=UI&handle=euclid.aoms/1177704711&page=record.
 
 - Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics."  In *Exploring Data Tables, Trends and Shapes*. Edited by D. Hoaglin, F. Mosteller, and J. Tukey.  1"36. New York: Wiley, 1985.
-
-
-
-
-**LAB**
-
-  - prescription, reinforcement learning, and causality
 
 
 **LAB**
@@ -239,11 +228,13 @@ optional:
 
 - Mallows, Colin. “Tukey’s Paper after 40 Years.” Technometrics 48, no. 3 (2006): 319–25.
 
-
-
-
-
 **LAB**
+
+  - prescription, reinforcement learning, and causality
+
+
+
+
 
 
 
@@ -256,6 +247,7 @@ optional:
 
 - Hammerbacher, Jeff. "Information Platforms and the Rise of the Data Scientist." In *Beautiful Data: The Stories Behind Elegant Data Solutions*, 73-84. Sebastopol, Calif.: O'Reilly Media, 2009.
 
+** LAB **
 
 ## Deep learning
 
@@ -273,9 +265,10 @@ https://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html
 - a very conversational piece on the impact of deep learning
 on the medical profession, particularly radiology, by 
 Columbia’s own Siddhartha Mukherjee: “A.I. VERSUS M.D.”
-in The New Yorker, from Last week:
+in The New Yorker, from 4/2017:
 http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 
+**LAB**
 
 
 
@@ -292,11 +285,10 @@ http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 - k-anonymity  
 
 
-
 ## Attention Economy
 
 
-- Goldhaber, Michael H.. “The attention economy and the Net.” First Monday [Online], 2.4 (1997): n. pag. Web. 19 Apr. 2017, http://firstmonday.org/ojs/index.php/fm/article/view/519/440
+- Goldhaber, Michael H.. “The attention economy and the Net.” *First Monday*, 2.4 (1997): n. pag. Web. 19 Apr. 2017, http://firstmonday.org/ojs/index.php/fm/article/view/519/440
 
 - Frank Pasquale, *Black Box Society*, pp 10-18, 140-167 
 
@@ -307,7 +299,7 @@ http://www.newyorker.com/magazine/2017/04/03/ai-versus-md
 
 **LAB**
 
-  - data products and productionalization of algorithms
+Recapping and wrapping up
   
 
 
