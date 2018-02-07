@@ -28,6 +28,7 @@
 ## 1800
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
+- 1842 British government abandons Babbage's [Difference Engine](https://en.wikipedia.org/wiki/Difference_engine)
 - 1835 Quetelet's *Treatise on Man*, book: "Essay on Social Physics: Man and the Development of his Faculties,"
 - 1837 Transactions of the Statistical Society of London
 - 1837 Poisson coins the phrase "la loi des grands nombres" ("The law of large numbers")
