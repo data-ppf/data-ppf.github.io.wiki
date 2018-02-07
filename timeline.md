@@ -30,6 +30,7 @@
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
 - 1835 Quetelet's *Treatise on Man*, book: "Essay on Social Physics: Man and the Development of his Faculties,"
 - 1837 Transactions of the Statistical Society of London
+- 1837 Poisson coins the phrase "la loi des grands nombres" ("The law of large numbers")
 - 1857-1936 [Karl Pearson](https://en.wikipedia.org/wiki/Karl_Pearson)
 - 1858-1917 [Durkheim](https://en.wikipedia.org/wiki/%C3%89mile_Durkheim)
 - 1859 Darwin's [Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
@@ -66,4 +67,3 @@
 - 2008 Igo's [Averaged american](http://www.hup.harvard.edu/catalog.php?isbn=9780674027428&content=reviews)
 - 2015 [Deep plays Atari](https://www.youtube.com/watch?v=V1eYniJ0Rnk)
 - 2015 Bouk's [How our days became numbered](http://press.uchicago.edu/ucp/books/book/chicago/H/bo20298894.html)
-
