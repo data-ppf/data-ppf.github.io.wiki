@@ -31,6 +31,7 @@
 - 1835 Quetelet's *Treatise on Man*, book: "Essay on Social Physics: Man and the Development of his Faculties,"
 - 1837 Transactions of the Statistical Society of London
 - 1837 Poisson coins the phrase "la loi des grands nombres" ("The law of large numbers")
+- 1845 Quetelet's "Theory of Probabilities as applied to the Moral and Political Sciences"
 - 1857-1936 [Karl Pearson](https://en.wikipedia.org/wiki/Karl_Pearson)
 - 1858-1917 [Durkheim](https://en.wikipedia.org/wiki/%C3%89mile_Durkheim)
 - 1859 Darwin's [Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
