@@ -1,12 +1,52 @@
-Feb 14, 2017
+Feb 12, 2018
 
 # readings
 
-- chs 3-4 of Desrosieres
-- Quetelet 1842. A Treatise on Man and the Development of His Faculties, pp 5-9
+1) Desrosieres, Alain. "Correlation and the Realism of Causes," in The
+Politics of Large Numbers: A History of Statistical Reasoning.
+Cambridge, Mass.: Harvard University Press, 1998, ch 4.
+
+2) Galton, Francis. “Typical Laws of Heredity,” Royal Institution of Great
+Britain. Notices of the Proceedings at the Meetings of the Members 8
+(February 16, 1877): 282ff.
+
+3) Stephen J. Gould, Mismeasure of Man, ch. 3
+
+OPTIONAL
+
+4) Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
+(1908), 1-25. (https://www.jstor.org/stable/2331554)
+
+5) Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann.
+Rev. Genet. 35 (2001): 83-101.
+
 
 
 # discussion
+
+# broca: bad data practice
+  logical fallacies vs bad stats/bad math
+  - e.g., circularity
+  preview: "ranking" as illposed
+
+# bad blood / obscured+censored origins of statistics of statistics
+  "regression"
+  "co-relation"
+
+# from Quetelet to Galton
+the normal curve (and relations to "the bell curve")
+  - as error
+  - as ranking
+description+prescription (and preview: correlation v. causality)
+  - preview: yule + multivariate regression
+  - link: realism vs effective models
+  - impact OF law (e.g., Yule is modeling Poor law of 1864 (?))
+  - impact ON law 
+  - untouched: *should* society be dictaed science
+  - preview: pearson the mathematizer
+
+
+# not discussed:
 
 ## Quetelet
 
