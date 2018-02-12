@@ -6,6 +6,22 @@ Feb 12, 2018
 Politics of Large Numbers: A History of Statistical Reasoning.
 Cambridge, Mass.: Harvard University Press, 1998, ch 4.
 
+## outline of Desrosières ch 4
+1. (2pp) Intro
+2. (7pp) Pearson
+3. (9pp) Galton
+- Box: "Social Classes and [sic] Genetic Worth"
+- Box: Gould quote
+- Box: Quincunx
+- Box: Galton's regression curve as an elliptical joint distribution
+- Box: 2-stage Quincunx
+4. (6pp) Calculations
+5. (8pp) 5 Englishmen
+6. (9pp) Controversies on realism
+7. (8pp) Yule and realism
+8. (2pp) Spearman on "General Intelligence"
+
+
 2) Galton, Francis. “Typical Laws of Heredity,” Royal Institution of Great
 Britain. Notices of the Proceedings at the Meetings of the Members 8
 (February 16, 1877): 282ff.
