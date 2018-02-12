@@ -25,25 +25,25 @@ Rev. Genet. 35 (2001): 83-101.
 # discussion
 
 ## broca: bad data practice
-  logical fallacies vs bad stats/bad math
-  - e.g., circularity
-  preview: "ranking" as illposed
+  - logical fallacies vs bad stats/bad math
+     + e.g., circularity
+  -preview: "ranking" as illposed
 
 ## bad blood / obscured+censored origins of statistics of statistics
-  "regression"
-  "co-relation"
+  - "regression"
+  - "co-relation"
 
 ## from Quetelet to Galton
-the normal curve (and relations to "the bell curve")
-  - as error
-  - as ranking
-description+prescription (and preview: correlation v. causality)
-  - preview: yule + multivariate regression
-  - link: realism vs effective models
-  - impact OF law (e.g., Yule is modeling Poor law of 1864 (?))
-  - impact ON law 
-  - untouched: *should* society be dictaed science
-  - preview: pearson the mathematizer
+- the normal curve (and relations to "the bell curve")
+   - as error
+   - as ranking
+- description+prescription (and preview: correlation v. causality)
+   - preview: yule + multivariate regression
+   - link: realism vs effective models
+   - impact OF law (e.g., Yule is modeling Poor law of 1864 (?))
+   - impact ON law 
+   - untouched: *should* society be dictaed science
+   - preview: pearson the mathematizer
 
 
 # not discussed:
