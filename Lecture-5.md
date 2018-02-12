@@ -2,7 +2,7 @@ Feb 12, 2018
 
 # readings
 
-1) Desrosieres, Alain. "Correlation and the Realism of Causes," in The
+1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
 Politics of Large Numbers: A History of Statistical Reasoning.
 Cambridge, Mass.: Harvard University Press, 1998, ch 4.
 
@@ -53,7 +53,7 @@ Rev. Genet. 35 (2001): 83-101.
 - science envy
 - "policy" and "social physics"
 
-## Derosiers
+## Desrosières
 
 - reality of society
 - what we talk about when we talk about averages
