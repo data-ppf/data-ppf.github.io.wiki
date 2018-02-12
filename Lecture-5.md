@@ -24,16 +24,16 @@ Rev. Genet. 35 (2001): 83-101.
 
 # discussion
 
-# broca: bad data practice
+## broca: bad data practice
   logical fallacies vs bad stats/bad math
   - e.g., circularity
   preview: "ranking" as illposed
 
-# bad blood / obscured+censored origins of statistics of statistics
+## bad blood / obscured+censored origins of statistics of statistics
   "regression"
   "co-relation"
 
-# from Quetelet to Galton
+## from Quetelet to Galton
 the normal curve (and relations to "the bell curve")
   - as error
   - as ranking
@@ -83,13 +83,4 @@ description+prescription (and preview: correlation v. causality)
 - in history
 
 
-# For the future: Desrosières Ch 4
 
-- Galton
-  + eugenics
-  + regression
-  + correlation
-
-- Probability
-  + Bayesian probability as belief
-  + Frequentist probability over realizations (or individuals)
