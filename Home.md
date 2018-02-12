@@ -13,7 +13,7 @@
 - [[Lecture 3]], Jan 29: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
 - [[Lecture 4]], Feb 5: Desrosières Ch 3, Quetelet (19th c), Porter Ch 2, Gigerenzer 1.6
 - [[Lecture 5]], Feb 12: Desrosières 3-4, Quetelet (19th c)
-- [[Lecture 6]], Feb 19: Broca, Desrosières, Galton (19th /20th c)
+- [[Lecture 6]], Feb 19: Gould on Spearman; Spearman; Freedman on Yule (19th /20th c)
 - [[Lecture 7]], Feb 26: Fisher, Neyman, Pearson; Gerd (20th c)
 - [[Lecture 8]], Mar 5: Bayes, Bletchley, "Women at the Dawn"... (WWII)
 - [[Lecture 9]], Mar 19: Turing '50, Dartmouth '55, Lighthill '73 (post-war)
