@@ -42,10 +42,12 @@
 - 1871-1951 [Udny Yule](https://en.wikipedia.org/wiki/Udny_Yule), Scottish statistician (multivariate regression: 1985)
 - 1877 Galton's [On typical laws of heredity](http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm)
 - 1885 Galton's *Regression towards Mediocrity in Hereditary Science* presented, September 10
+- 1888 Galton's “Co-relations and their Measurement, chiefly from Anthropometric Data.” December 5
 - 1890-1962 [R A Fisher](https://en.wikipedia.org/wiki/Ronald_Fisher)
 - 1894-1981 [Jerzy Neyman](https://en.wikipedia.org/wiki/Jerzy_Neyman)
 - 1895-1980 [Egon Pearson](https://en.wikipedia.org/wiki/Egon_Pearson)
 - 1895 Yule's "On the Correlation of Total Pauperism with Proportion of Out-relief"
+- 1899 Yule's "An investigation into the causes of changes in pauperism in England, chiefly during the last two intercensal decades (Part I.)."
 
 ## 1900
 
