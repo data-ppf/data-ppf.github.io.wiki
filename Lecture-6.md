@@ -16,13 +16,33 @@ Spearman, Charles. "" General Intelligence," objectively determined and measured
 
 # Discussion
 
-## Causation and Correlation
+## Causation and "Co-relation" (Galton 1888-12-05)
 
 Examples:
 - [Hereditarians v environmentalists](https://en.wikipedia.org/wiki/Nature_versus_nurture)
+- The [Freedman](https://en.wikipedia.org/wiki/David_A._Freedman) examples
 
 ## Reification
 
 ## Science, Engineering, and "effective models"
 
+- ranking and circularity
+  + intelligence
+  + higher ed
+- prediction
+  + and causality
+- significance
+  + and causality
+- (later: decision making)
+
+
 ## Capability + Politics
+
+- Eugenics
+  + e.g., Spearman, Terman (senior), Galton, Goddard (xlator of Binet to English)
+
+- Career 
+  + e.g., Spearman vs IQ testers
+
+- Who might be motivated to reify $g$ for their ends?
+
