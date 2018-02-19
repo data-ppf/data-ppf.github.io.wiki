@@ -33,10 +33,13 @@
 - 1837 Poisson coins the phrase "la loi des grands nombres" ("The law of large numbers")
 - 1842 British government abandons Babbage's [Difference Engine](https://en.wikipedia.org/wiki/Difference_engine)
 - 1845 Quetelet's "Theory of Probabilities as applied to the Moral and Political Sciences"
+
 - 1857-1936 [Karl Pearson](https://en.wikipedia.org/wiki/Karl_Pearson)
 - 1858-1917 [Durkheim](https://en.wikipedia.org/wiki/%C3%89mile_Durkheim)
+- 1858-1869 Florence Nightingale's data visualizations 
 - 1859 Darwin's [Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
 - 1863-1945 [Charles Spearman](https://en.wikipedia.org/wiki/Charles_Spearman) (Rank correlation: 1904)
+- 1869 Minard's Napoleon graph (Paris, November 20, 1869)
 - 1871-1951 [Udny Yule](https://en.wikipedia.org/wiki/Udny_Yule), Scottish statistician (multivariate regression: 1985)
 - 1877 Galton's [On typical laws of heredity](http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm)
 - 1885 Galton's *Regression towards Mediocrity in Hereditary Science* presented, September 10
