@@ -33,7 +33,6 @@
 - 1837 Poisson coins the phrase "la loi des grands nombres" ("The law of large numbers")
 - 1842 British government abandons Babbage's [Difference Engine](https://en.wikipedia.org/wiki/Difference_engine)
 - 1845 Quetelet's "Theory of Probabilities as applied to the Moral and Political Sciences"
-
 - 1857-1936 [Karl Pearson](https://en.wikipedia.org/wiki/Karl_Pearson)
 - 1858-1917 [Durkheim](https://en.wikipedia.org/wiki/%C3%89mile_Durkheim)
 - 1858-1869 Florence Nightingale's data visualizations 
