@@ -35,6 +35,9 @@ Examples:
   + and causality
 - (later: decision making)
 
+## the audacity of applied mathematics
+- confusing excellent math for excellent modeling
+
 
 ## Capability + Politics
 
