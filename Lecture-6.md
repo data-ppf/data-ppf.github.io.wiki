@@ -16,3 +16,13 @@ Spearman, Charles. "" General Intelligence," objectively determined and measured
 
 # Discussion
 
+## Causation and Correlation
+
+Examples:
+- [Hereditarians v environmentalists](https://en.wikipedia.org/wiki/Nature_versus_nurture)
+
+## Reification
+
+## Science, Engineering, and "effective models"
+
+## Capability + Politics
