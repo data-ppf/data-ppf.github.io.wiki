@@ -40,6 +40,7 @@
 - 1863-1945 [Charles Spearman](https://en.wikipedia.org/wiki/Charles_Spearman) (Rank correlation: 1904)
 - 1869 Minard's Napoleon graph (Paris, November 20, 1869)
 - 1871-1951 [Udny Yule](https://en.wikipedia.org/wiki/Udny_Yule), Scottish statistician (multivariate regression: 1985)
+- 1876-1937 Student, aka William Sealy Gosset
 - 1877 Galton's [On typical laws of heredity](http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm)
 - 1885 Galton's *Regression towards Mediocrity in Hereditary Science* presented, September 10
 - 1888 Galton's “Co-relations and their Measurement, chiefly from Anthropometric Data.” December 5
