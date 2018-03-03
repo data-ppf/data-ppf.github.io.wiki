@@ -57,6 +57,8 @@
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
 - 1932-1972 [Tuskegee](https://en.wikipedia.org/wiki/Tuskegee_syphilis_experiment), led to research ethics standardizations
 - 1936 [Church and Turing](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
+- 1939-07-25 Polish cryptologists disclose the bombe to French and British
+- 1939-09-01 Outbreak of WWII 
 - 1943 [McCulloch-Pitts](http://www.mind.ilstu.edu/curriculum/modOverview.php?modGUI=212)
 - 1948 [First](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2091872/) [randomized controlled trial](https://en.wikipedia.org/wiki/Randomized_controlled_trial)
 - 1950 [Turing Test](https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence)
