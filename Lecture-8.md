@@ -73,18 +73,18 @@
 # Readings
 
 
-1. recall how we ended: gerd on stats goes to war in US
+1. Recall how we ended: Gigerenzer on stats goes to war in US
   p119-120
 
-2. z opens with
-  - bayes before WWII (stuff sharon covered in ch 1,2)
+2. Zabell opens with
+  - bayes before WWII (stuff McGrayne covered in ch 1,2)
   - digression on bayes
     + hypotheses require priors
     + sequential updating natural in bayesian framework
   - turing goes to bletchley
   - side note: role of monte carlo
 
-3. sharon opens with 
+3. McGrayne opens with 
   - death of bayes
   - u boats
   - poles
