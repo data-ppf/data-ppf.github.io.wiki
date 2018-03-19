@@ -1,3 +1,63 @@
+# readings
+
+As promised, this week we go somewhat back in time,
+from this week’s “bratty” mathfights of 1955-1956 in the academy
+to the actual behind-the-fence birth of computational
+statistics at bletchley park during WWII
+
+1)
+We closed last week with the section ‘Statistics goes to war’ 
+(Sec. 3.7 of “The Empire of Chance” (1990)), 
+so we’ll open this week with
+ “Bayes goes to War”, Ch 4 of “The Theory That Would Not Die” (2011), 
+a popular book written by the science writer Sharon Bertsch McGrayne. 
+(please also read the 2-page dessert, ch 5)
+
+McGrayne opens with 
+  - death of Bayes
+  - u-boats
+  - Poles
+  - note: behind the fence knowledge, leaking to industry not academia
+  - side note: role of Monte Carlo
+
+2)
+A more technical secondary source is commentary “Statistics at Bletchley Park”, 
+written by Sandy Zabell, a statistics professor at Northwestern. This chapter appears as part of the Wiley edition (2015) of the “General Report on Tunny” (written in 1945 but only declassified in 2000) written by the Bletchley Park researchers I.J. Good, D. Michie, and G. Timms.
+
+Of this, please focus on 
+- the beginning:
+ + pp lxxv to xci
+ + (read through “The Bayesian Approach” but not “The vulnerability of the SZ 40 prototype revisited”)
+ + (that’s pp 75-91)
+- the end:
+ + pp xcvii-ci
+ + (read “Aftermath” through the end)
+ + (that’s pp 97-101)
+
+Zabell opens with
+  - Bayes before WWII (topics McGrayne covered in ch 1,2)
+  - digression on Bayes
+    + hypotheses require priors
+    + sequential updating natural in Bayesian framework
+  - turing goes to Bletchley
+  - side note: role of Monte Carlo
+
+3)
+The third excerpt is “Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age”, Ch 1 of “Recoding Gender: Women’s Changing Participation in Computing” (2012) By Janet Abbate, a professor at Virgina Tech.
+
+Of this, please focus on
+- pp. 14-16,
+- pp. 21-22,
+- bottom of 26-29, and
+- pp. 33-35.
+
+Abbate brings this across the atlantic and after the war. observe:
+  - role of physical labor
+  - role of engineering
+  - role of military funding leading to new corporate success: tech startups
+  - note: behind the fence knowledge, leaking to industry not academia
+  - side note: role of Monte Carlo
+
 # discussion
 
 ## Inside fence: inside information, shared freely within fence
@@ -70,34 +130,11 @@
 - UX - user facing GUI
 - Bayes: data storage & numerical calculation
 
-# Readings
 
 
-1. Recall how we ended: Gigerenzer on stats goes to war in US
-  p119-120
 
-2. Zabell opens with
-  - bayes before WWII (stuff McGrayne covered in ch 1,2)
-  - digression on bayes
-    + hypotheses require priors
-    + sequential updating natural in bayesian framework
-  - turing goes to bletchley
-  - side note: role of monte carlo
 
-3. McGrayne opens with 
-  - death of bayes
-  - u boats
-  - poles
-  - note: behind the fence knowledge, leaking to industry not academia
-  - side note: role of monte carlo
 
-4. Abbate brings this across the atlantic and after the war. observe:
-  - role of physical labor
-  - role of engineering
-  - role of military funding leading to new corporate success: 
-    tech startups
-  - note: behind the fence knowledge, leaking to industry not academia
-  - side note: role of monte carlo
 
 ## NOTA BENE: FISHER+NEYMAN+PEARSON FIGHT WAS 1955 AFTER ALL OF THIS!!
   - speaks to how fully OUT OF IT academic stats was from revolution
