@@ -13,16 +13,16 @@
 - [[Lecture 3]], Jan 29: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
 - [[Lecture 4]], Feb 5: Desrosières Ch 3, Quetelet (19th c), Porter Ch 2, Gigerenzer 1.6
 - [[Lecture 5]], Feb 12: Desrosières 3-4, Quetelet (19th c)
-- [[Lecture 6]], Feb 19: Gould on Spearman; Spearman; Freedman on Yule (19th /20th c)
-- [[Lecture 7]], Feb 26: Fisher, Neyman, Pearson; Gerd (20th c)
-- [[Lecture 8]], Mar 5: Bayes, Bletchley, "Women at the Dawn"... (WWII)
-- [[Lecture 9]], Mar 19: Turing '50, Dartmouth '55, Lighthill '73 (post-war)
-- [[Lecture 10]], Mar 26: Monte Carlo, scientific computation, and Trading Zones (50s-70s) (Tukey and Chambers really belong here)
-- [[Lecture 3]], April 2: Tukey's EDA, Chambers' GLS (anachronistic forward: making sense of real data)
-- [[Lecture 11]], April 9: Machine learning of the 1990s, Breiman's "two cultures", and "Data Science" 2001 (80's-90s)
-- [[Lecture 12]], April 16: Technology and data: databases, deep learning (80s-2000s)
-- [[Lecture 13]], April 23: Ethics (WWII-2010s)
-- [[Lecture 14]], April 30: (you are the) Product (70s-2010s) (Last day of class)
+- [[Lecture 6]], Feb 19: IQ/quantitative racism: Gould on Spearman; Spearman; Freedman on Yule (19th /20th c)
+- [[Lecture 7]], Feb 26: high church mathematical statistics: Fisher, Neyman, Pearson; Gerd (20th c)
+- [[Lecture 8]], Mar 5: WWII as birth of computing w/data: Bayes, Bletchley, "Women at the Dawn"... (WWII)
+- [[Lecture 9]], Mar 19: birth+death of AI: Turing '50, Dartmouth '55, Lighthill '73 (post-war)
+- [[Lecture 10]], Mar 26: Data at "The Labs": Tukey and EDA; Chambers
+- [[Lecture 11]], April 2: Machine Learning as a Trading Zone, Breiman's "two cultures", AI2.0
+- [[Lecture 12]], April 9: 50 years of Data Science (and data engineering)
+- [[Lecture 13]], April 16: Ethics: defining & enforcing; research & industry
+- [[Lecture 14]], April 23: Persuasion architectures; surveillance capitalism; you are the product
+- [[Lecture 15]], April 30: what did we learn? (Last day of class)
 
 # Lab Notebooks (Jupyter)
 - [Lab 1: introduction to the notebook, critical capability in data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb), Jan 24
