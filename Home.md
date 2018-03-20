@@ -10,11 +10,11 @@
 
 - Lecture 1, Jan 17: Course introduction [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lecture-1-spring-2018)
 - [[Lecture 2]], Jan 22: boyd, Wallach (setting the stakes)
-- [[Lecture 3]], Jan 29: Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.)
-- [[Lecture 4]], Feb 5: Desrosières Ch 3, Quetelet (19th c), Porter Ch 2, Gigerenzer 1.6
-- [[Lecture 5]], Feb 12: Desrosières 3-4, Quetelet (19th c)
-- [[Lecture 6]], Feb 19: IQ/quantitative racism: Gould on Spearman; Spearman; Freedman on Yule (19th /20th c)
-- [[Lecture 7]], Feb 26: high church mathematical statistics: Fisher, Neyman, Pearson; Gerd (20th c)
+- [[Lecture 3]], Jan 29: data: it's made of people (Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.))
+- [[Lecture 4]], Feb 5: societal risk, social physics (Desrosières Ch 3, Quetelet (19th c), Porter Ch 2, Gigerenzer 1.6)
+- [[Lecture 5]], Feb 12: quantitative racism (Desrosières Ch 4, Galton, Gould)
+- [[Lecture 6]], Feb 19: IQ, regression-v-causation (Gould on Spearman; Spearman; Freedman on Yule (19th /20th c))
+- [[Lecture 7]], Feb 26: high church mathematical statistics/hypothesis testing (Fisher, Neyman, Pearson; Gerd (20th c))
 - [[Lecture 8]], Mar 5: WWII as birth of computing w/data: Bayes, Bletchley, "Women at the Dawn"... (WWII)
 - [[Lecture 9]], Mar 19: birth+death of AI: Turing '50, Dartmouth '55, Lighthill '73 (post-war)
 - [[Lecture 10]], Mar 26: Data at "The Labs": Tukey and EDA; Chambers
