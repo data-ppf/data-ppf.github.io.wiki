@@ -34,8 +34,8 @@ explosion of interest in "deep learning." An enjoyable nontechnical
 introduction is from New York Times Magazine last year. The
 piece is long (though readable and enjoyable!). Please for
 this class make sure you read
-  - "Preface", and
-  - "a deep explanation of deep learning"
+  - "Prologue", and
+  - "A Deep Explanation of Deep Learning".
 
 Lewis-Kraus, Gideon. "The great AI awakening." The New York Times Magazine (2016): 1-37. available online via
 http://publicservicesalliance.org/wp-content/uploads/2016/12/The-Great-A.I.-Awakening-The-New-York-Times.pdf
@@ -77,6 +77,7 @@ prior references to "learning machines" and
 [5] https://en.wikipedia.org/wiki/Michael_I._Jordan
 
 [6] https://en.wikipedia.org/wiki/Tom_M._Mitchell
+
 
 
 ===
