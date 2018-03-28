@@ -1,3 +1,85 @@
+This week we turn from "data analytics" 1962->2006
+to "machine learning" itself [1].
+
+1) First we'll look at a paper evidencing the
+split in the AI community between "heuristics" and
+"learning" as two major approaches from Simon [2]:
+
+Simon, Herbert A. "Why should machines learn?." In Machine Learning, Volume I, pp. 25-37. 1983.
+
+2) Next will look at a paper emphasizing the 
+split in the ML community from the statistics community,
+written by Leo Breiman [3], whose peripatetic trajectory [4]
+contributed to his role as culture broker (and tribal critic).
+
+Breiman, Leo. "Statistical modeling: The two cultures (with comments and a rejoinder by the author)." Statistical science 16, no. 3 (2001): 199-231.
+
+3) Fast forward to (near) present day, we'll look at a 2015
+review article by two of the most famous living names in
+machine learning -- Michael Jordan [5] and Tom Mitchell [6],
+who founded the 1st department of machine learning and
+has been writing definitive books defining the field since the
+early 1980s (the Simon lecture appears in print in an edited
+volume of which Simon is editor). This article lays out the
+"modern" partitioning of machine learning into 
+  - unsupervised (descriptive)
+  - supervised (predictive)
+  - reinforcement (prescriptive)
+learnings.
+
+Jordan, Michael I., and Tom M. Mitchell. "Machine learning: Trends, perspectives, and prospects." Science 349, no. 6245 (2015): 255-260.
+
+4) Missing from the above documents is the contemporary
+explosion of interest in "deep learning." An enjoyable nontechnical
+introduction is from New York Times Magazine last year. The
+piece is long (though readable and enjoyable!). Please for
+this class make sure you read
+  - "Preface", and
+  - "a deep explanation of deep learning"
+
+Lewis-Kraus, Gideon. "The great AI awakening." The New York Times Magazine (2016): 1-37. available online via
+http://publicservicesalliance.org/wp-content/uploads/2016/12/The-Great-A.I.-Awakening-The-New-York-Times.pdf
+
+OPTIONAL OTHER READINGS
+
+There's plenty more to be said about machine learning. Those of
+you who wish to know more are encouraged to read some of the following:
+
+5) Tom Mitchell's founding document for the department of machine 
+learning at CMU:
+
+Mitchell, Tom Michael. The discipline of machine learning. Vol. 9. Carnegie Mellon University, School of Computer Science, Machine Learning Department, 2006.
+
+https://www.cs.cmu.edu/~tom/pubs/MachineLearning.pdf
+
+6) An essay by your professors on the subject, available via Slack:
+
+7) Consider reading the rest of "The Great AI Awakening!"
+
+8) A deeper --- and highly selective --- dive by a practitioner of ML:
+
+Nilsson, Nils J. The quest for artificial intelligence. Cambridge University Press, 2009.
+
+[1] Although usually attributed to IBM researcher
+Arthur Samuel for a 1959 publication, the phrase
+also appears that year in two conference proceedings,
+one of which is from NSA mathematician-cryptanalyst
+Howard Campaigne. In the 1950's there are several
+prior references to "learning machines" and
+"mechanized learning", including one from Claude Shannon.
+
+[2] https://en.wikipedia.org/wiki/Herbert_A._Simon
+
+[3] https://en.wikipedia.org/wiki/Leo_Breiman
+
+[4] https://projecteuclid.org/download/pdf_1/euclid.ss/1009213290
+
+[5] https://en.wikipedia.org/wiki/Michael_I._Jordan
+
+[6] https://en.wikipedia.org/wiki/Tom_M._Mitchell
+
+
+===
 
 focus on some of
 the professional history of computing literature that's on our syllabus.
