@@ -80,7 +80,7 @@ prior references to "learning machines" and
 
 
 
-===
+# 2017:
 
 focus on some of
 the professional history of computing literature that's on our syllabus.
