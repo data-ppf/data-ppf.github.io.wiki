@@ -1,3 +1,31 @@
+Lecutre 12: Data Science as a Trading Zone
+
+1. (excerpt from)
+Galison, Peter. "Computer simulations and the trading zone." The disunity of science: Boundaries, contexts, and power (1996): 118-157.
+
+This article by [Galison](https://en.wikipedia.org/wiki/Peter_Galison)
+establish the [Trading Zone](https://en.wikipedia.org/wiki/Trading_zones) metaphor in understanding how new fields are constructed from different communities, each with their own languages and values. Please read *only*:
+  - introduction and "Simulations" (pp118-121)
+  - "The Pidgin of Monte Carlo"(pp151-157)
+
+2. Cleveland, William S. "Data science: an action plan for expanding the technical areas of the field of statistics." International statistical review 69, no. 1 (2001): 21-26. 
+
+In the line of heretical statiscticians from Bell; here Cleveland proposes a new field
+
+3. Jones, Matthew L. "Querying the Archive: Data Mining from Apriori to PageRank." Science in the Archives: Pasts, Presents, Futures (2017): 311.
+
+4. [Hammerbacher, Jeff](https://en.wikipedia.org/wiki/Jeff_Hammerbacher). "Information platforms and the rise of the data scientist." Beautiful Data (2009): 73-84.
+
+Optional readings
+
+5. Donoho, David. "50 Years of Data Science." Journal of Computational and Graphical Statistics 26, no. 4 (2017): 745-766.
+
+6. Luhn, Hans Peter. "A business intelligence system." IBM Journal of Research and Development 2, no. 4 (1958): 314-319.
+
+
+
+# 2017:
+
 Readings for April 11
 
 (cf., https://data-ppf.slack.com/archives/C3SJQ5FH9/p1491620769670344 ).
