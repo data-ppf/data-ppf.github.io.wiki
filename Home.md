@@ -44,5 +44,5 @@
 - [Lab 11](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11.ipynb), April 13, "Privacy" and reidentification, including navigating Sweeney's [Identifiability](https://aboutmyinfo.org/) GUI, 2013; and re-identification by composite join key from Sweeney's Lab 3 (2015)
  ([data](https://dataprivacylab.org/courses/popd/lab3/deathsample.html)  as HTML; [data](https://docs.google.com/spreadsheets/d/1rkslSBXLpas8N5_lnQZ9XeokvrJOsXjs3HNOLrqW0nw/edit#gid=1329200982) as Google Sheet)
 - Lab 12, April 20, achieving k-anonymity on our own "Database of Ruin" (in [Google Sheets](https://docs.google.com/spreadsheets/d/1U6ElWWZWrjApMDApgFM-KLSTCxjD1Glm6fOrEEkS3bA/edit#gid=883091405)), privacy at Columbia, and Exercises 11 & 15 from Salganik Ch 6
-- [Lab 13], April 25, readings on autonomy and identity
+- [[Lab 13]], April 25, readings on autonomy and identity
 
