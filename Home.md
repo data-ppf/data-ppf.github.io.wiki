@@ -38,7 +38,7 @@
 - Lab 8 (continues Lab 7): decrypting via Bayes factors
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) MCMC vs models, perceptron and supervised-v-unsupervised learning
 - Lab 10, Apr 6
-    + [Lab 10a](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised;
+    + [Lab 10a](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised;
     + [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_trees.pdf) on "interpretability" and the history of forests and trees
     + [Lab 10b](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10b.ipynb): forests and trees
 - [Lab 11](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab%2011%20database%20and%20recommendation.ipynb) Databases and recommendation engines
