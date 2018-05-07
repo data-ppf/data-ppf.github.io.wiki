@@ -6,7 +6,7 @@ Jan 22, 2018
 
 - boyd, danah, and Kate Crawford. 2012. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." Information, Communication & Society 15.5: 662-679. http://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878
 
-# discussion
+# 2017 discussion
 
 - Wallach
     + "uncomfortable": why?
