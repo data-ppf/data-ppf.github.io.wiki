@@ -28,23 +28,29 @@
 - [Lab 0](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab0.ipynb): installation of platform
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb): introduction to the notebook, data provenance
 - [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb): Exploratory Data Analysis
-- [Lab 3, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb): Quetelet 
-- [Lab 3, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab%2003%20part%202.ipynb): EDA continued  
-- [Lab 4, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/lab4%20-%202018.ipynb): Life expectancy 
-  * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
-- [Lab 4, Part 2 Simulating Galton](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4_Galton.ipynb)
-- [Lab 5, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab5/Lab%2B5%2BYuletide.ipynb): Yule, multiple regression and social thought
-- [Lab 5, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab5/lab5%20-%202018.ipynb): PCA
+- Lab 3
+	+ [Lab 3, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb): Quetelet 
+	+ [Lab 3, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab%2003%20part%202.ipynb): EDA continued  
+- Lab 4
+	+ [Lab 4, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/lab4%20-%202018.ipynb): Life expectancy 
+	  * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
+	+ [Lab 4, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4_Galton.ipynb): Simulating Galton]
+- Lab 5
+	+ [Lab 5, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab5/Lab%2B5%2BYuletide.ipynb): Yule, multiple 
+	regression and social thought
+	+ [Lab 5, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab5/lab5%20-%202018.ipynb): PCA
 - [Lab 6](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab6.ipynb): Gould + IQ, T-tests, p-value hacking
 - [Lab 7](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab7%2B2018.ipynb): Bayesian Crypto
-- [Lab 8, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab8a-2018.ipynb): Eliza and Expert Systems
-- [Lab 8, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab8b-2018.ipynb): The birth, death, and rebirth of the Perceptron
+- Lab 8
+	+ [Lab 8, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab8a-2018.ipynb): Eliza and Expert Systems
+	+ [Lab 8, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab8b-2018.ipynb): The birth, death, and rebirth of the Perceptron
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) not in 2018: MCMC vs models, perceptron and supervised-v-unsupervised learning
-- Lab 10, Apr 6
-    + [Lab 10a](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised;
+- Lab 10
+    + [Lab 10, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised;
     + [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_trees.pdf) on "interpretability" and the history of forests and trees
-    + [Lab 10b](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10b.ipynb): forests and trees
+    + [Lab 10, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10b.ipynb): forests and trees
 - [Lab 11](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab%2011%20database%20and%20recommendation.ipynb) Databases and recommendation engines
-- [Lab 12, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12a.ipynb): Privacy
-- [Lab 12, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12b-FAT.ipynb): Fairness, accountability, and transparency
+- Lab 12
+	+ [Lab 12, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12a.ipynb): Privacy
+	+ [Lab 12, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12b-FAT.ipynb): Fairness, accountability, and transparency
 - [[Lab 13]], readings on autonomy and identity
