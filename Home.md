@@ -33,7 +33,7 @@
 	+ [Lab 3, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab%2003%20part%202.ipynb): EDA continued  
 - Lab 4
 	+ [Lab 4, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/lab4%20-%202018.ipynb): Life expectancy 
-	  * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/life.expectancy.countries.csv)
+	  * Life expectancy [data](https://github.com/data-ppf/data-ppf.github.io/blob/master/homeworks/HW1/life.expectancy.countries.csv)
 	+ [Lab 4, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab4/Lab4_Galton.ipynb): Simulating Galton
 - Lab 5
 	+ [Lab 5, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab5/Lab%2B5%2BYuletide.ipynb): Yule, multiple 
