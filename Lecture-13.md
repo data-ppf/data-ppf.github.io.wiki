@@ -1,4 +1,32 @@
-# theme
+# 2018
+
+
+
+Lecture 12 covered Data Science and data engineer as a Trading Zone
+(cf., https://github.com/data-ppf/data-ppf.github.io/wiki/Lecture-12 )
+
+Lecture 13 transitions to ethics, a point many of you raised
+all term but in particular on Monday.
+
+In an unusual assignment, instead of assigning many pieces,
+we're just assigning one: sections 6.1-6.6 of a book which
+came out this year with an excellent chapter on ethics.
+(cf., https://data-ppf.slack.com/files/U3SJU2P6W/FA3GN580Y/salganik-ch6_7.pdf )
+
+Since it's a textbook it has lots of great references;
+the optional assignment is please to track down references
+of interest to you. It's a real pleasure to read. Enjoy!!
+
+Some of Prof. Wiggins's own thinking on the subject is here:
+
+http://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-and-facebook-could-learn-tukey
+
+
+
+
+# 2017
+
+## theme
 
 For Tuesday, we're moving from 
   - a chronology of how we make sense of our world through data,
@@ -6,7 +34,7 @@ For Tuesday, we're moving from
 to 
   - consequences of those assumptions and methods.
 
-# readings
+## readings
 
 Specifically we'll read 
 
