@@ -40,17 +40,17 @@
 	regression and social thought
 	+ [Lab 5, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab5/lab5%20-%202018.ipynb): PCA
 - [Lab 6](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab6.ipynb): Gould + IQ, T-tests, p-value hacking
-- [Lab 7](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab7%2B2018.ipynb): Bayesian Crypto
+- [Lab 7](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab7%2B2018.ipynb): Bayesian Cryptography
 - Lab 8
 	+ [Lab 8, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab8a-2018.ipynb): Eliza and Expert Systems
 	+ [Lab 8, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab8b-2018.ipynb): The birth, death, and rebirth of the Perceptron
 - [Lab 9](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab9.ipynb) not in 2018: MCMC vs models, perceptron and supervised-v-unsupervised learning
 - Lab 10
-    + [Lab 10, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a.ipynb), (notebook authored by Su Hang) Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised;
+    + [Lab 10, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a.ipynb)  Machine learning: predictive/supervised, prescriptive/reinforcement, descriptive/unsupervised (notebook authored by Su Hang)
     + [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_trees.pdf) on "interpretability" and the history of forests and trees
     + [Lab 10, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10b.ipynb): forests and trees
 - [Lab 11](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/lab%2011%20database%20and%20recommendation.ipynb) Databases and recommendation engines
 - Lab 12
 	+ [Lab 12, part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12a.ipynb): Privacy
 	+ [Lab 12, part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12b-FAT.ipynb): Fairness, accountability, and transparency
-- [[Lab 13]], readings on autonomy and identity
+- [[Lab 13]] readings on autonomy and identity
