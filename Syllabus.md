@@ -63,50 +63,50 @@ Tentative and subject to change
 
 
 
-# week 1
+## week 1
 
-## Lecture
+### Lecture
 
-## Lab
+### Lab
 
 - Install Anaconda
 - Download the labs
 
-# week 2
+## week 2
 
-## Lecture
+### Lecture
 
-## Lab:  Intro to Python & Data Provenance
+### Lab:  Intro to Python & Data Provenance
 
 - A quick and painless introduction to Python
 - Group Activity: Data Provenance
 
-# week 3
+## week 3
 
-## Lecture
+### Lecture
 
-## Lab
+### Lab
 
 - EDA with found data
 - Data exploration with graphics
 
 
-# week 4
+## week 4
 
-## Lecture
+### Lecture
 
-## Lab
+### Lab
 
 - Exploratory Data Analysis: fun with pandas
 - Doing snazzy stuff with groupby
 - Box, Scatter, and other basic visualizations
 
 
-# week 5
+## week 5
 
-## Lecture
+### Lecture
 
-## Lab
+### Lab
 
 - describing and predicting: survival curves, smoothing, inventing error, and regression
 - death curves since Halley
@@ -114,11 +114,11 @@ Tentative and subject to change
 - Least Squares and Regression
 
 
-# week 6
+## week 6
 
-## Lecture
+### Lecture
 
-## Lab
+### Lab
 - simulating galton
 - regression
 - galton's plot
@@ -127,11 +127,11 @@ Tentative and subject to change
 
 
 
-# week 7
+## week 7
 
-## Lecture
+### Lecture
 
-## Lab
+### Lab
 
 - Yule: causes of changes in pauperism in England, 1899
 - Least Squares and REgression
