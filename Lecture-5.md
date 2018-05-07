@@ -1,12 +1,34 @@
-Feb 12, 2018
+# readings 2018-02-12
 
-# readings
-
-## 1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
+1) Desrosieres, Alain. "Correlation and the Realism of Causes," in The
 Politics of Large Numbers: A History of Statistical Reasoning.
 Cambridge, Mass.: Harvard University Press, 1998, ch 4.
 
-### outline of Desrosières ch 4
+2) Galton, Francis. “Typical Laws of Heredity,” Royal Institution of Great
+Britain. Notices of the Proceedings at the Meetings of the Members 8
+(February 16, 1877): 282ff.
+
+3) Stephen J. Gould, Mismeasure of Man, ch. 3
+
+OPTIONAL
+
+4) Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
+(1908), 1-25. (https://www.jstor.org/stable/2331554)
+
+5) Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann.
+Rev. Genet. 35 (2001): 83-101.
+
+
+
+# 2017
+
+## readings
+
+### 1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
+Politics of Large Numbers: A History of Statistical Reasoning.
+Cambridge, Mass.: Harvard University Press, 1998, ch 4.
+
+#### outline of Desrosières ch 4
 1. (2pp) Intro
 2. (7pp) Pearson
 3. (9pp) Galton
@@ -22,34 +44,34 @@ Cambridge, Mass.: Harvard University Press, 1998, ch 4.
 8. (2pp) Spearman on "General Intelligence"
 
 
-## 2) Galton, Francis. “Typical Laws of Heredity,” Royal Institution of Great
+### 2) Galton, Francis. “Typical Laws of Heredity,” Royal Institution of Great
 Britain. Notices of the Proceedings at the Meetings of the Members 8
 (February 16, 1877): 282ff.
 
-## 3) Stephen J. Gould, Mismeasure of Man, ch. 3
+### 3) Stephen J. Gould, Mismeasure of Man, ch. 3
 
 OPTIONAL
 
-## 4) Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
+### 4) Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
 (1908), 1-25. (https://www.jstor.org/stable/2331554)
 
-## 5) Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann.
+### 5) Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann.
 Rev. Genet. 35 (2001): 83-101.
 
 
 
-# discussion
+## discussion
 
-## broca: bad data practice
+### broca: bad data practice
   - logical fallacies vs bad stats/bad math
      + e.g., circularity
   -preview: "ranking" as illposed
 
-## bad blood / obscured+censored origins of statistics of statistics
+### bad blood / obscured+censored origins of statistics of statistics
   - "regression"
   - "co-relation"
 
-## from Quetelet to Galton
+### from Quetelet to Galton
 - the normal curve (and relations to "the bell curve")
    - as error
    - as ranking
@@ -62,14 +84,14 @@ Rev. Genet. 35 (2001): 83-101.
    - preview: pearson the mathematizer
 
 
-# not discussed:
+## not discussed:
 
-## Quetelet
+### Quetelet
 
 - science envy
 - "policy" and "social physics"
 
-## Desrosières
+### Desrosières
 
 - reality of society
 - what we talk about when we talk about averages
@@ -82,7 +104,7 @@ Rev. Genet. 35 (2001): 83-101.
 - statistics as measurements of morality
   + crime rates
 
-## Levels of analysis in Desrosières
+### Levels of analysis in Desrosières
 
 - philosophy of science/epistemology
 - mathematical technique
