@@ -1,4 +1,4 @@
-# readings
+# readings for 2018-03-05
 
 As promised, this week we go somewhat back in time,
 from this week’s “bratty” mathfights of 1955-1956 in the academy
@@ -58,7 +58,7 @@ Abbate brings this across the atlantic and after the war. observe:
   - note: behind the fence knowledge, leaking to industry not academia
   - side note: role of Monte Carlo
 
-# discussion
+# discussion 2017
 
 ## Inside fence: inside information, shared freely within fence
 
