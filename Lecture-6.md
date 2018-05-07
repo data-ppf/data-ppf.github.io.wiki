@@ -1,6 +1,6 @@
 Feb 19, 2018
 
-# readings
+# readings 2018-02-19
 
 1. pp 272-277 **ONLY** of:
 Spearman, Charles. "" General Intelligence," objectively determined and measured." The American Journal of Psychology 15, no. 2 (1904): 201-292,
