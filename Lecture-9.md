@@ -1,4 +1,4 @@
-# readings
+# readings (2018-03-19)
 
 We’ll be following the second major thread born at Bletchley park;
 in addition to the thread from Bletchley to Bayesianism,
@@ -39,7 +39,7 @@ Features comments from [Strachey](https://en.wikipedia.org/wiki/Christopher_Stra
 
 
 
-# discussion
+# 2017 discussion
 
 Turing (1950)
 
