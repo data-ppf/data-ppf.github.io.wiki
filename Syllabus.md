@@ -62,3 +62,77 @@ b) more humanistic background track (60%)
 Tentative and subject to change
 
 
+
+# week 1
+
+## Lecture
+
+## Lab
+
+- Install Anaconda
+- Download the labs
+
+# week 2
+
+## Lecture
+
+## Lab:  Intro to Python & Data Provenance
+
+- A quick and painless introduction to Python
+- Group Activity: Data Provenance
+
+# week 3
+
+## Lecture
+
+## Lab
+
+- EDA with found data
+- Data exploration with graphics
+
+
+# week 4
+
+## Lecture
+
+## Lab
+
+- Exploratory Data Analysis: fun with pandas
+- Doing snazzy stuff with groupby
+- Box, Scatter, and other basic visualizations
+
+
+# week 5
+
+## Lecture
+
+## Lab
+
+- describing and predicting: survival curves, smoothing, inventing error, and regression
+- death curves since Halley
+- Survivor curves and making smoothing "real" at the dawn of the 20th Century
+- Least Squares and Regression
+
+
+# week 6
+
+## Lecture
+
+## Lab
+- simulating galton
+- regression
+- galton's plot
+- selective pressure
+- median selection
+
+
+
+# week 7
+
+## Lecture
+
+## Lab
+
+- Yule: causes of changes in pauperism in England, 1899
+- Least Squares and REgression
+- multiariable regression
