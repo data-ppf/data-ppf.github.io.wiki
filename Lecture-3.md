@@ -35,7 +35,7 @@ Desrosières, Alain. The politics of large numbers: A history of statistical rea
 https://data-ppf.slack.com/files/U3SJU2P6W/F8YHB5KAM/desrosieres_the_politics_of_large_numbers_ch01.pdf
 
 
-## discussion:
+# 2017 discussion:
 
 - [vulcans](http://www.nytimes.com/2013/08/18/business/expecting-the-unexpected-from-jeff-bezos.html), [martians](http://articles.latimes.com/2012/nov/13/nation/la-na-obama-analytics-20121113/2), and domain expertise
 - election of 2016: marketing and polling
