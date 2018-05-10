@@ -140,3 +140,50 @@ Tentative and subject to change
 - Yule: causes of changes in pauperism in England, 1899
 - Least Squares and REgression
 - multiariable regression
+
+
+## week 8
+
+### lab 
+
+- AI without ML
+  - Chatbots
+  - Expert Systems: the example of Mycin
+- The birth, death, and rebirth of the Perceptron
+
+## week 9
+
+### lab
+
+- machine learning
+  - Supervised Learning
+  - Unsupoervised Learning
+  - reinforcement learning
+
+## week 10
+
+### lab
+
+- Decision trees
+- Random Forest
+
+## week 11
+
+### lab
+
+- Databases and recommendation engines
+- Netflix prize
+  - Pivots
+  - Groupby
+
+
+## week 12
+
+
+### lab
+- personally identifiable information
+- privacy and anonymity
+- Lab 12b: Fairness, accountability, transparency
+
+
+
