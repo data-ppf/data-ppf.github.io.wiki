@@ -63,7 +63,7 @@ Tentative and subject to change
 
 
 
-## week 1
+## Week 1
 
 ### Lecture
 
@@ -76,7 +76,7 @@ Tentative and subject to change
 - Install Anaconda
 - Download the labs
 
-## week 2
+## Week 2
 
 ### Lecture
 
@@ -85,7 +85,7 @@ Tentative and subject to change
 - A quick and painless introduction to Python
 - Group Activity: Data Provenance
 
-## week 3
+## Week 3
 
 ### Lecture
 
@@ -95,7 +95,7 @@ Tentative and subject to change
 - Data exploration with graphics
 
 
-## week 4
+## Week 4
 
 ### Lecture
 
@@ -106,7 +106,7 @@ Tentative and subject to change
 - Box, Scatter, and other basic visualizations
 
 
-## week 5
+## Week 5
 
 ### Lecture
 
@@ -118,7 +118,7 @@ Tentative and subject to change
 - Least Squares and Regression
 
 
-## week 6
+## Week 6
 
 ### Lecture
 
@@ -131,7 +131,7 @@ Tentative and subject to change
 
 
 
-## week 7
+## Week 7
 
 ### Lecture
 
@@ -142,34 +142,34 @@ Tentative and subject to change
 - multiariable regression
 
 
-## week 8
+## Week 8
 
-### lab 
+### Lab 
 
 - AI without ML
   - Chatbots
   - Expert Systems: the example of Mycin
 - The birth, death, and rebirth of the Perceptron
 
-## week 9
+## Week 9
 
-### lab
+### Lab
 
 - machine learning
   - Supervised Learning
   - Unsupoervised Learning
   - reinforcement learning
 
-## week 10
+## Week 10
 
-### lab
+### Lab
 
 - Decision trees
 - Random Forest
 
-## week 11
+## Week 11
 
-### lab
+### Lab
 
 - Databases and recommendation engines
 - Netflix prize
@@ -177,10 +177,10 @@ Tentative and subject to change
   - Groupby
 
 
-## week 12
+## Week 12
 
 
-### lab
+### Lab
 - personally identifiable information
 - privacy and anonymity
 - Lab 12b: Fairness, accountability, transparency
