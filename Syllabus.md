@@ -63,7 +63,7 @@ Tentative and subject to change
 
 
 
-## Week 1
+## week 1
 
 ### Lecture
 
@@ -76,16 +76,23 @@ Tentative and subject to change
 - Install Anaconda
 - Download the labs
 
-## Week 2
+## week 2
 
 ### Lecture
+
+Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics." *First Monday* 19, no. 7 (2014).
+
+Igo, Sarah Elizabeth. *The Averaged American: Surveys, citizens, and the making of a mass public.* Harvard University Press, 2007. (Introduction)
+
+Desrosières, Alain. *The politics of large numbers: A history of statistical reasoning.* Harvard University Press, 2002. (Ch 1)
+
 
 ### Lab:  Intro to Python & Data Provenance
 
 - A quick and painless introduction to Python
 - Group Activity: Data Provenance
 
-## Week 3
+## week 3
 
 ### Lecture
 
@@ -95,7 +102,7 @@ Tentative and subject to change
 - Data exploration with graphics
 
 
-## Week 4
+## week 4
 
 ### Lecture
 
@@ -106,7 +113,7 @@ Tentative and subject to change
 - Box, Scatter, and other basic visualizations
 
 
-## Week 5
+## week 5
 
 ### Lecture
 
@@ -118,7 +125,7 @@ Tentative and subject to change
 - Least Squares and Regression
 
 
-## Week 6
+## week 6
 
 ### Lecture
 
@@ -131,7 +138,7 @@ Tentative and subject to change
 
 
 
-## Week 7
+## week 7
 
 ### Lecture
 
@@ -140,50 +147,3 @@ Tentative and subject to change
 - Yule: causes of changes in pauperism in England, 1899
 - Least Squares and REgression
 - multiariable regression
-
-
-## Week 8
-
-### Lab 
-
-- AI without ML
-  - Chatbots
-  - Expert Systems: the example of Mycin
-- The birth, death, and rebirth of the Perceptron
-
-## Week 9
-
-### Lab
-
-- machine learning
-  - Supervised Learning
-  - Unsupoervised Learning
-  - reinforcement learning
-
-## Week 10
-
-### Lab
-
-- Decision trees
-- Random Forest
-
-## Week 11
-
-### Lab
-
-- Databases and recommendation engines
-- Netflix prize
-  - Pivots
-  - Groupby
-
-
-## Week 12
-
-
-### Lab
-- personally identifiable information
-- privacy and anonymity
-- Lab 12b: Fairness, accountability, transparency
-
-
-
