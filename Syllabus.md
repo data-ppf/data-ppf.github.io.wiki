@@ -258,7 +258,7 @@ Mitchell, Tom Michael. The discipline of machine learning. Vol. 9. Carnegie Mell
 
 Galison, Peter. "Computer simulations and the trading zone." *The disunity of science: Boundaries, contexts, and power* (Stanford, 1996): 118-157; read only 118-121, 151-157.
 
-Cleveland, William S. "Data science: an action plan for expanding the technical areas of the field of statistics." *International statistical review* 69, no. 1 (2001): 21-26.
+Cleveland, William S. "Data science: an action plan for expanding the technical areas of the field of statistics." *International statistical review* 69, no. 1 (2001): 21-26. (http://www.jstor.org/stable/1403527)
 
 Jones, Matthew L. "Querying the Archive: Data Mining from Apriori to PageRank." *Science in the Archives: Pasts, Presents, Futures* (Chicago, 2017): 311.
 
@@ -277,10 +277,28 @@ Luhn, Hans Peter. "A business intelligence system." *IBM Journal of Research and
 
 ### Lecture
 
+Salganik, M. J. *Bit by Bit: Social Research in the Digital Age*. Princeton University Press, 2017. Chapter 6,  6.1-6.8.
+
+
+optional:
+
+Zook, Matthew, Solon Barocas, danah boyd, Kate Crawford, Emily Keller, Seeta Peña Gangadharan, Alyssa Goodman, et al. “Ten Simple Rules for Responsible Big Data Research” Edited by Fran Lewitter. PLOS Computational Biology 13, no. 3 (March 30, 2017): e1005399. https://doi.org/10.1371/journal.pcbi.1005399. (http://journals.plos.org/ploscompbiol/article/comments?id=10.1371/journal.pcbi.1005399)
+
+http://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-and-facebook-could-learn-tukey
+
 ### Lab
 
 ## week 14
 
 ### Lecture
+
+Richard Serra and Carlota Fay Schoolman, "Television Delivers People" (1973): (http://www.vdb.org/titles/television-delivers-people)
+
+Goldhaber, Michael H.. “The attention economy and the Net.” *First Monday*, 2.4 (1997) (http://firstmonday.org/ojs/index.php/fm/article/view/519/440)
+
+Janeway *Doing Capitalism in the Innovation Economy: Markets, Speculation and the State.*, 2nd. ed., introduction 
+
+Grimmelmann, James. "The Platform is the Message." (2018). 
+
 
 ### Lab
