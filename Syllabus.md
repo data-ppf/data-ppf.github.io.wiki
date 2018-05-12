@@ -80,7 +80,7 @@ Wallach, Hanna. Big data, machine learning, and the social sciences: Fairness, a
 
 boyd, danah, and Kate Crawford. 2012. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." *Information, Communication & Society* 15.5: 662-679. http://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878
 
-
+Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics." *First Monday* 19, no. 7 (2014).
 
 ### Lab:  Intro to Python & Data Provenance
 
@@ -91,11 +91,12 @@ boyd, danah, and Kate Crawford. 2012. "Critical questions for big data: Provocat
 
 ### Lecture
 
-Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics." *First Monday* 19, no. 7 (2014).
 
-Igo, Sarah Elizabeth. *The Averaged American: Surveys, citizens, and the making of a mass public.* Harvard University Press, 2007. (Introduction)
+Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life.* Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 
 
 Desrosières, Alain. *The politics of large numbers: A history of statistical reasoning.* Harvard University Press, 2002. (Ch 1)
+
+Igo, Sarah Elizabeth. *The Averaged American: Surveys, citizens, and the making of a mass public.* Harvard University Press, 2007. (Introduction)
 
 
 ### Lab
@@ -109,13 +110,9 @@ Desrosières, Alain. *The politics of large numbers: A history of statistical re
 ### Lecture
 
 
-Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life.* Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 
-
 Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), ( https://data-ppf.slack.com/files/U3SJU2P6W/F90N4JU56/quetelet_pref_intro.pdf ) 
 
 Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109. 
-
-
 
 
 ### Lab
@@ -189,3 +186,46 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 - Yule: causes of changes in pauperism in England, 1899
 - Least Squares and REgression
 - multiariable regression
+
+
+## week 8
+
+### Lecture
+
+### Lab
+
+## week 9
+
+### Lecture
+
+### Lab
+
+## week 10
+
+### Lecture
+
+### Lab
+
+## week 11
+
+### Lecture
+
+### Lab
+
+## week 12
+
+### Lecture
+
+### Lab
+
+## week 13
+
+### Lecture
+
+### Lab
+
+## week 14
+
+### Lecture
+
+### Lab
