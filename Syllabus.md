@@ -109,7 +109,7 @@ Desrosières, Alain. *The politics of large numbers: A history of statistical re
 ### Lecture
 
 
-Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 
+Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life.* Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 
 
 Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), ( https://data-ppf.slack.com/files/U3SJU2P6W/F90N4JU56/quetelet_pref_intro.pdf ) 
 
@@ -174,6 +174,15 @@ Freedman, David A. "Linear statistical models for causation: A critical review."
 ## week 7
 
 ### Lecture
+
+Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life.* Cambridge: Cambridge University Press, 1989, Sections 3.4, 3.6, 3.7
+
+
+Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". *Journal of The Royal Statistical Society* Series B, 17: 69-78.
+
+Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," *Journal of the Royal Statistical Society.* Series B, 18: 288-294.
+
+Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Journal of the Royal Statistical Society* Series B, 17: 204-207.
 
 ### Lab
 
