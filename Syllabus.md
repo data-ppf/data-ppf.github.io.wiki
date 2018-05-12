@@ -192,19 +192,19 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 
 ### Lecture
 
-- McGrayne, S. B."Bayes goes to War", in *The Theory That Would Not Die: How Bayes’ Rule Cracked the Enigma Code, Hunted Down Russian Submarines, & Emerged Triumphant from Two Centuries of Controversy*. Yale University Press, 2011, ch. 4.
+McGrayne, S. B."Bayes goes to War", in *The Theory That Would Not Die: How Bayes’ Rule Cracked the Enigma Code, Hunted Down Russian Submarines, & Emerged Triumphant from Two Centuries of Controversy*. Yale University Press, 2011, ch. 4 and short Ch. 5
 
-- Zabell, "Statistics at Bletchley Park", in Field, J. V, James A Reeds, and Whitfield Diffie. *Breaking Teleprinter Ciphers at Bletchley Park: An Edition of I. J. Good, D. Michie and G. Timms: General Report on Tunny with Emphasis on Statistical Methods (1945)*. Wiley-Blackwell, 2015, pp lxxv to xci, xcvii-ci 
+Zabell, S. "Statistics at Bletchley Park", in Field, J. V, James A Reeds, and Whitfield Diffie. *Breaking Teleprinter Ciphers at Bletchley Park: An Edition of I. J. Good, D. Michie and G. Timms: General Report on Tunny with Emphasis on Statistical Methods (1945)*. Wiley-Blackwell, 2015, pp lxxv to xci, xcvii-ci 
 
-- Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
+Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
 
 ### Lab
 
 ## week 9
 
-- Turing, Alan M. “Computing Machinery and Intelligence.” *Mind* 59, no. 236 (1950): 433–60.
+Turing, Alan M. “Computing Machinery and Intelligence.” *Mind* 59, no. 236 (1950): 433–60.
 
-- McCarthy, John, M. L. Minski, N. Rochester, and Claude E. Shannon. “Proposal for the 1956 Dartmouth Summer Research Project on Artificial Intelligence,” August 31, 1955. http://www-formal.stanford.edu/jmc/history/dartmouth.pdf.
+McCarthy, John, M. L. Minski, N. Rochester, and Claude E. Shannon. “Proposal for the 1956 Dartmouth Summer Research Project on Artificial Intelligence,” August 31, 1955. http://www-formal.stanford.edu/jmc/history/dartmouth.pdf.
 
 1973: The ‘Lighthill Report’ 
 
@@ -220,17 +220,56 @@ the highly entertaining “movie” version of the Lighthill report: (http://www
 
 ### Lecture
 
+Tukey, John W. "The future of data analysis." *The annals of mathematical statistics* 33, no. 1 (1962). Read: pp2-14 (end at "II. Spotty Data") pp60-64 (start at "VIII. How shall we Proceed?")
+
+Tukey, John W. *Exploratory data analysis.* 2 vol. 1977; read "Preface", pp v-ix Sec 1A and 1B, pp 1-7
+
+Chambers, John M. "Greater or lesser statistics: a choice for future research." *Statistics and Computing* 3, no. 4 (1993): 182-184.
+
+Mallows, Colin. "Tukey's Paper After 40 Years." *Technometrics* 48, no. 3 (2006): only pp. 319-325.: 
+
+OPTIONAL
+Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics."  In *Exploring Data Tables, Trends and Shapes*. Edited by D. Hoaglin, F. Mosteller, and J. Tukey.  1"36. New York: Wiley, 1985.
+
+
 ### Lab
 
 ## week 11
 
 ### Lecture
 
+Simon, Herbert A. "Why should machines learn?." In Machine Learning, Volume I, pp. 25-37. 1983.
+
+Breiman, Leo. "Statistical modeling: The two cultures (with comments and a rejoinder by the author)." Statistical science 16, no. 3 (2001): 199-231.
+
+Jordan, Michael I., and Tom M. Mitchell. "Machine learning: Trends, perspectives, and prospects." Science 349, no. 6245 (2015): 255-260.
+
+Lewis-Kraus, Gideon. "The great AI awakening." The New York Times Magazine (2016): 1-37. available online via http://publicservicesalliance.org/wp-content/uploads/2016/12/The-Great-A.I.-Awakening-The-New-York-Times.pdf
+
+OPTIONAL: 
+Mitchell, Tom Michael. The discipline of machine learning. Vol. 9. Carnegie Mellon University, School of Computer Science, Machine Learning Department, 2006.
+
+
 ### Lab
 
 ## week 12
 
 ### Lecture
+
+Galison, Peter. "Computer simulations and the trading zone." *The disunity of science: Boundaries, contexts, and power* (Stanford, 1996): 118-157; read only 118-121, 151-157.
+
+Cleveland, William S. "Data science: an action plan for expanding the technical areas of the field of statistics." *International statistical review* 69, no. 1 (2001): 21-26.
+
+Jones, Matthew L. "Querying the Archive: Data Mining from Apriori to PageRank." *Science in the Archives: Pasts, Presents, Futures* (Chicago, 2017): 311.
+
+Hammerbacher, Jeff. "Information platforms and the rise of the data scientist." *Beautiful Data* (O'Reilly, 2009): 73-84.
+
+Optional readings
+
+Donoho, David. "50 Years of Data Science." *Journal of Computational and Graphical Statistics* 26, no. 4 (2017): 745-766.
+
+Luhn, Hans Peter. "A business intelligence system." *IBM Journal of Research and Development* 2, no. 4 (1958): 314-319.
+
 
 ### Lab
 
