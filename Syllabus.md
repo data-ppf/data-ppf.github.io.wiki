@@ -67,9 +67,9 @@ Tentative and subject to change
 
 ### Lecture
 
-    Wallach, Hanna. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. Medium. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
+Wallach, Hanna. Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. Medium. Retrieved December 20, 2014, from https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d
 
-    boyd, danah, and Kate Crawford. 2012. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." Information, Communication & Society 15.5: 662-679. http://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878
+boyd, danah, and Kate Crawford. 2012. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." Information, Communication & Society 15.5: 662-679. http://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878
 
 ### Lab
 
@@ -96,6 +96,13 @@ Desrosières, Alain. *The politics of large numbers: A history of statistical re
 
 ### Lecture
 
+
+Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 
+
+Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), ( https://data-ppf.slack.com/files/U3SJU2P6W/F90N4JU56/quetelet_pref_intro.pdf ) 
+
+Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109. 
+
 ### Lab
 
 - EDA with found data
@@ -105,6 +112,21 @@ Desrosières, Alain. *The politics of large numbers: A history of statistical re
 ## week 4
 
 ### Lecture
+
+
+
+Desrosieres, Alain. "Correlation and the Realism of Causes," in *The Politics of Large Numbers: A History of Statistical Reasoning*. Cambridge, Mass.: Harvard University Press, 1998, ch 4.
+
+Galton, Francis. “Typical Laws of Heredity,” *Royal Institution of Great Britain. Notices of the Proceedings at the Meetings of the Members* 8 (February 16, 1877): 282ff.
+
+Stephen J. Gould, *Mismeasure of Man*, ch. 3
+
+OPTIONAL
+
+Student (W. S. Gosset), "The Probable Error of a Mean," *Biometrika*, 6 (1908), 1-25. (https://www.jstor.org/stable/2331554)
+
+Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." *Ann. Rev. Genet.* 35 (2001): 83-101.
+
 
 ### Lab
 
