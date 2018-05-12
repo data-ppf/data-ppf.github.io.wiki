@@ -192,9 +192,25 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 
 ### Lecture
 
+- McGrayne, S. B."Bayes goes to War", in *The Theory That Would Not Die: How Bayes’ Rule Cracked the Enigma Code, Hunted Down Russian Submarines, & Emerged Triumphant from Two Centuries of Controversy*. Yale University Press, 2011, ch. 4.
+
+- Zabell, "Statistics at Bletchley Park", in Field, J. V, James A Reeds, and Whitfield Diffie. *Breaking Teleprinter Ciphers at Bletchley Park: An Edition of I. J. Good, D. Michie and G. Timms: General Report on Tunny with Emphasis on Statistical Methods (1945)*. Wiley-Blackwell, 2015, pp lxxv to xci, xcvii-ci 
+
+- Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
+
 ### Lab
 
 ## week 9
+
+- Turing, Alan M. “Computing Machinery and Intelligence.” *Mind* 59, no. 236 (1950): 433–60.
+
+- McCarthy, John, M. L. Minski, N. Rochester, and Claude E. Shannon. “Proposal for the 1956 Dartmouth Summer Research Project on Artificial Intelligence,” August 31, 1955. http://www-formal.stanford.edu/jmc/history/dartmouth.pdf.
+
+1973: The ‘Lighthill Report’ 
+
+OPTION:
+the highly entertaining “movie” version of the Lighthill report: (http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov)
+
 
 ### Lecture
 
