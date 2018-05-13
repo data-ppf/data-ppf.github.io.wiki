@@ -6,10 +6,9 @@ Matthew L. Jones (A&S) and Chris Wiggins (SEAS)
 
 Aaron Plasek (TA)
 
-
 ## Course description
 
-This course introduces students to critical thinking  and practice regarding the the past, present, and future of data in our lives. Readings and labs cover how students, scholars, and citizens can make sense of data in science, public policy, and our personal lives. 
+This course introduces students to critical thinking and practice regarding the the past, present, and future of data in our lives. Readings and labs cover how students, scholars, and citizens can make sense of data in science, public policy, and our personal lives. 
 
 The intellectual content of the class will comprise 
 
@@ -34,7 +33,6 @@ All students will be required to:
 
 - write one 750 word op-ed on the ethics and practice of using data by midterm (15%)
 
-
 Students will be assigned, based on their background, into one of two tracks. Basically: students with less technical background will do more technical work, including problem sets; students with more technical background will do more humanistic work, including longer writing assignments
 
 a) more technical background track (60%)
@@ -45,8 +43,6 @@ a) more technical background track (60%)
 
 - short final presentation on paper
 
-
-
 b) more humanistic background track (60%)
 
 - write a 10 pp paper on a topic of their choice
@@ -55,15 +51,11 @@ b) more humanistic background track (60%)
 
 - short final presentation on paper
 
-
-
 # Syllabus 
 
 Tentative and subject to change
 
-
-
-## week 1
+## Week 1
 
 ### Lecture
 
@@ -72,7 +64,7 @@ Tentative and subject to change
 - Install Anaconda
 - Download the labs
 
-## week 2
+## Week 2
 
 ### Lecture
 
@@ -87,10 +79,9 @@ Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computation
 - A quick and painless introduction to Python
 - Group Activity: Data Provenance
 
-## week 3
+## Week 3
 
 ### Lecture
-
 
 Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life.* Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 
 
@@ -98,22 +89,18 @@ Desrosières, Alain. *The politics of large numbers: A history of statistical re
 
 Igo, Sarah Elizabeth. *The Averaged American: Surveys, citizens, and the making of a mass public.* Harvard University Press, 2007. (Introduction)
 
-
 ### Lab
 
 - EDA with found data
 - Data exploration with graphics
 
-
-## week 4
+## Week 4
 
 ### Lecture
-
 
 Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), ( https://data-ppf.slack.com/files/U3SJU2P6W/F90N4JU56/quetelet_pref_intro.pdf ) 
 
 Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109. 
-
 
 ### Lab
 
@@ -121,8 +108,7 @@ Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: 
 - Doing snazzy stuff with groupby
 - Box, Scatter, and other basic visualizations
 
-
-## week 5
+## Week 5
 
 ### Lecture
 
@@ -132,12 +118,11 @@ Galton, Francis. “Typical Laws of Heredity,” *Royal Institution of Great Bri
 
 Stephen J. Gould, *The mismeasure of man.* WW Norton & Company, 1996, ch. 3
 
-OPTIONAL
+OPTIONAL:
 
 Student (W. S. Gosset), "The Probable Error of a Mean," *Biometrika*, 6 (1908), 1-25. (https://www.jstor.org/stable/2331554)
 
 Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." *Ann. Rev. Genet.* 35 (2001): 83-101.
-
 
 ### Lab
 
@@ -146,11 +131,9 @@ Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." *Ann. Rev. Ge
 - Survivor curves and making smoothing "real" at the dawn of the 20th Century
 - Least Squares and Regression
 
-
-## week 6
+## Week 6
 
 ### Lecture
-
 
 Spearman, Charles. "General Intelligence," objectively determined and measured." *The American Journal of Psychology* 15, no. 2 (1904): 201-292, read pp. pp 272-277  ( available at https://web.archive.org/web/20140407100036/http://www.psych.umn.edu/faculty/waller/classes/FA2010/Readings/Spearman1904.pdf )
 
@@ -158,22 +141,18 @@ Gould, Stephen Jay. *The mismeasure of man.* WW Norton & Company, 1996. ONLY pp:
 
 Freedman, David A. "Linear statistical models for causation: A critical review." *Encyclopedia of statistics in behavioral science* (2005). ( available at https://www.wiley.com/legacy/wileychi/eosbs/pdfs/bsa598.pdf )
 
-
 ### Lab
-- simulating galton
+- simulating Galton
 - regression
-- galton's plot
+- Galton's plot
 - selective pressure
 - median selection
 
-
-
-## week 7
+## Week 7
 
 ### Lecture
 
 Gigerenzer, Gerd, ed. *The Empire of Chance: How Probability Changed Science and Everyday Life.* Cambridge: Cambridge University Press, 1989, Sections 3.4, 3.6, 3.7
-
 
 Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". *Journal of The Royal Statistical Society* Series B, 17: 69-78.
 
@@ -184,11 +163,10 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 ### Lab
 
 - Yule: causes of changes in pauperism in England, 1899
-- Least Squares and REgression
+- Least Squares and Regression
 - multiariable regression
 
-
-## week 8
+## Week 8
 
 ### Lecture
 
@@ -200,7 +178,7 @@ Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Di
 
 ### Lab
 
-## week 9
+## Week 9
 
 Turing, Alan M. “Computing Machinery and Intelligence.” *Mind* 59, no. 236 (1950): 433–60.
 
@@ -208,15 +186,14 @@ McCarthy, John, M. L. Minski, N. Rochester, and Claude E. Shannon. “Proposal f
 
 1973: The ‘Lighthill Report’ 
 
-OPTION:
+OPTIONAL:
 the highly entertaining “movie” version of the Lighthill report: (http://www.aiai.ed.ac.uk/events/lighthill1973/1973-BBC-Lighthill-Controversy.mov)
-
 
 ### Lecture
 
 ### Lab
 
-## week 10
+## Week 10
 
 ### Lecture
 
@@ -228,13 +205,12 @@ Chambers, John M. "Greater or lesser statistics: a choice for future research." 
 
 Mallows, Colin. "Tukey's Paper After 40 Years." *Technometrics* 48, no. 3 (2006): only pp. 319-325.: 
 
-OPTIONAL
+OPTIONAL:
 Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics."  In *Exploring Data Tables, Trends and Shapes*. Edited by D. Hoaglin, F. Mosteller, and J. Tukey.  1"36. New York: Wiley, 1985.
-
 
 ### Lab
 
-## week 11
+## Week 11
 
 ### Lecture
 
@@ -249,10 +225,9 @@ Lewis-Kraus, Gideon. "The great AI awakening." The New York Times Magazine (2016
 OPTIONAL: 
 Mitchell, Tom Michael. The discipline of machine learning. Vol. 9. Carnegie Mellon University, School of Computer Science, Machine Learning Department, 2006.
 
-
 ### Lab
 
-## week 12
+## Week 12
 
 ### Lecture
 
@@ -264,23 +239,21 @@ Jones, Matthew L. "Querying the Archive: Data Mining from Apriori to PageRank." 
 
 Hammerbacher, Jeff. "Information platforms and the rise of the data scientist." *Beautiful Data* (O'Reilly, 2009): 73-84.
 
-Optional readings
+OPTIONAL:
 
 Donoho, David. "50 Years of Data Science." *Journal of Computational and Graphical Statistics* 26, no. 4 (2017): 745-766.
 
 Luhn, Hans Peter. "A business intelligence system." *IBM Journal of Research and Development* 2, no. 4 (1958): 314-319.
 
-
 ### Lab
 
-## week 13
+## Week 13
 
 ### Lecture
 
 Salganik, M. J. *Bit by Bit: Social Research in the Digital Age*. Princeton University Press, 2017. Chapter 6,  6.1-6.8.
 
-
-optional:
+OPTIONAL:
 
 Zook, Matthew, Solon Barocas, danah boyd, Kate Crawford, Emily Keller, Seeta Peña Gangadharan, Alyssa Goodman, et al. “Ten Simple Rules for Responsible Big Data Research” Edited by Fran Lewitter. PLOS Computational Biology 13, no. 3 (March 30, 2017): e1005399. https://doi.org/10.1371/journal.pcbi.1005399. (http://journals.plos.org/ploscompbiol/article/comments?id=10.1371/journal.pcbi.1005399)
 
@@ -288,7 +261,7 @@ http://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-an
 
 ### Lab
 
-## week 14
+## Week 14
 
 ### Lecture
 
@@ -299,6 +272,5 @@ Goldhaber, Michael H.. “The attention economy and the Net.” *First Monday*, 
 Janeway *Doing Capitalism in the Innovation Economy: Markets, Speculation and the State.*, 2nd. ed., introduction 
 
 Grimmelmann, James. "The Platform is the Message." (2018). 
-
 
 ### Lab
