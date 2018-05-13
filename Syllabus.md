@@ -164,9 +164,12 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 
 - Yule: causes of changes in pauperism in England, 1899
 - Least Squares and Regression
-- multiariable regression
+- mutivariate regression
 
 ## Week 8
+
+- Bayes factors
+- Role of Bayes in codebreaking
 
 ### Lecture
 
@@ -193,6 +196,11 @@ the highly entertaining “movie” version of the Lighthill report: (http://www
 
 ### Lab
 
+- AI without ML (artificial intelligence without machine learning)
+  + Chatbots
+  + Expert Systems: the example of Mycin
+- The birth, death, and rebirth of the Perceptron
+
 ## Week 10
 
 ### Lecture
@@ -209,6 +217,11 @@ OPTIONAL:
 Diaconis, Persi. "Theories of data analysis: from magical thinking through classical statistics."  In *Exploring Data Tables, Trends and Shapes*. Edited by D. Hoaglin, F. Mosteller, and J. Tukey.  1"36. New York: Wiley, 1985.
 
 ### Lab
+ 
+- machine learning:
+  + supervised learning
+  + unsupervised learning 
+  + reinforcement learning
 
 ## Week 11
 
@@ -226,6 +239,11 @@ OPTIONAL:
 Mitchell, Tom Michael. The discipline of machine learning. Vol. 9. Carnegie Mellon University, School of Computer Science, Machine Learning Department, 2006.
 
 ### Lab
+
+- Decision trees
+- Random Forests 
+ 
+ 
 
 ## Week 12
 
@@ -247,6 +265,11 @@ Luhn, Hans Peter. "A business intelligence system." *IBM Journal of Research and
 
 ### Lab
 
+- Databases and recommendation engines
+- The Netflix prize
+  - Pivots and counting
+  - Groupby and "modeling"
+
 ## Week 13
 
 ### Lecture
@@ -261,6 +284,12 @@ http://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-an
 
 ### Lab
 
+- Privacy and Anonymity 
+  - Constructing our own 'Database of Ruin'
+- Personally identifiable information 
+  - k-anonymity
+  - differential privacy 
+
 ## Week 14
 
 ### Lecture
@@ -274,3 +303,7 @@ Janeway *Doing Capitalism in the Innovation Economy: Markets, Speculation and th
 Grimmelmann, James. "The Platform is the Message." (2018). 
 
 ### Lab
+
+- Fairness, 
+- Accountability
+- Transparency
