@@ -168,9 +168,6 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 
 ## Week 8
 
-- Bayes factors
-- Role of Bayes in codebreaking
-
 ### Lecture
 
 McGrayne, S. B."Bayes goes to War", in *The Theory That Would Not Die: How Bayes’ Rule Cracked the Enigma Code, Hunted Down Russian Submarines, & Emerged Triumphant from Two Centuries of Controversy*. Yale University Press, 2011, ch. 4 and short Ch. 5
@@ -180,6 +177,9 @@ Zabell, S. "Statistics at Bletchley Park", in Field, J. V, James A Reeds, and Wh
 Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age", *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press, 2012. 14-16, 21-22, bottom of 26-29, 33-35.
 
 ### Lab
+
+- Bayes factors
+- Role of Bayes in codebreaking
 
 ## Week 9
 
