@@ -8,7 +8,7 @@ Aaron Plasek (TA)
 
 ## Course description
 
-This course introduces students to critical thinking and practice regarding the the past, present, and future of data in our lives. Readings and labs cover how students, scholars, and citizens can make sense of data in science, public policy, and our personal lives. 
+Data and data-empowered algorithms now shape our professional, personal, and political realities. This course introduces students both to critical thinking and practice in understanding how we got here, and the future we now are building together as scholars, scientists, and citizens.
 
 The intellectual content of the class will comprise 
 
