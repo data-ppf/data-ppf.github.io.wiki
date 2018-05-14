@@ -148,7 +148,7 @@ Freedman, David A. "Linear statistical models for causation: A critical review."
 - selective pressure
 - median selection
 
-## Week 7
+## Week 7: Mathematics baptizes data
 
 ### Lecture
 
@@ -166,7 +166,7 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 - Least Squares and Regression
 - mutivariate regression
 
-## Week 8
+## Week 8: Data, the dawn of computation, and war
 
 ### Lecture
 
@@ -181,7 +181,7 @@ Abbate, J. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Di
 - Bayes factors
 - Role of Bayes in codebreaking
 
-## Week 9
+## Week 9: The (first) birth and death of AI
 
 Turing, Alan M. “Computing Machinery and Intelligence.” *Mind* 59, no. 236 (1950): 433–60.
 
@@ -201,7 +201,7 @@ the highly entertaining “movie” version of the Lighthill report: (http://www
   + Expert Systems: the example of Mycin
 - The birth, death, and rebirth of the Perceptron
 
-## Week 10
+## Week 10: Data at The Labs
 
 ### Lecture
 
@@ -223,7 +223,7 @@ Diaconis, Persi. "Theories of data analysis: from magical thinking through class
   + unsupervised learning 
   + reinforcement learning
 
-## Week 11
+## Week 11: Machine Learning and the AI Renaissance
 
 ### Lecture
 
@@ -245,7 +245,7 @@ Mitchell, Tom Michael. The discipline of machine learning. Vol. 9. Carnegie Mell
  
  
 
-## Week 12
+## Week 12: Data Science as a Trading Zone
 
 ### Lecture
 
@@ -270,7 +270,7 @@ Luhn, Hans Peter. "A business intelligence system." *IBM Journal of Research and
   - Pivots and counting
   - Groupby and "modeling"
 
-## Week 13
+## Week 13: Ethics, Privacy, and Anonymity
 
 ### Lecture
 
@@ -290,7 +290,7 @@ http://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-an
   - k-anonymity
   - differential privacy 
 
-## Week 14
+## Week 14: People, Products, and Plaforms
 
 ### Lecture
 
