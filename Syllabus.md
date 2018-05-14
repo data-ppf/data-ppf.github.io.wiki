@@ -55,7 +55,7 @@ b) more humanistic background track (60%)
 
 Tentative and subject to change
 
-## Week 1
+## Week 1: Intro
 
 ### Lecture
 
@@ -64,7 +64,7 @@ Tentative and subject to change
 - Install Anaconda
 - Download the labs
 
-## Week 2
+## Week 2: what is at stake?
 
 ### Lecture
 
@@ -79,7 +79,7 @@ Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computation
 - A quick and painless introduction to Python
 - Group Activity: Data Provenance
 
-## Week 3
+## Week 3: society, community, and counting
 
 ### Lecture
 
@@ -94,7 +94,7 @@ Igo, Sarah Elizabeth. *The Averaged American: Surveys, citizens, and the making 
 - EDA with found data
 - Data exploration with graphics
 
-## Week 4
+## Week 4: Social Physics
 
 ### Lecture
 
@@ -108,7 +108,7 @@ Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: 
 - Doing snazzy stuff with groupby
 - Box, Scatter, and other basic visualizations
 
-## Week 5
+## Week 5: Quantitative racism: the Victorian Program
 
 ### Lecture
 
@@ -131,7 +131,7 @@ Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." *Ann. Rev. Ge
 - Survivor curves and making smoothing "real" at the dawn of the 20th Century
 - Least Squares and Regression
 
-## Week 6
+## Week 6: Intelligence and Policy; descriptive and prescriptive uses of data
 
 ### Lecture
 
