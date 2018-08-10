@@ -164,7 +164,7 @@ Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," *Jou
 
 - Yule: causes of changes in pauperism in England, 1899
 - Least Squares and Regression
-- mutivariate regression
+- multivariate regression
 
 ## Week 8: Data, the dawn of computation, and war
 
