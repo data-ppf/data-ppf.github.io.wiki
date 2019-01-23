@@ -62,7 +62,7 @@ Tentative and subject to change
 
 ### Lab
 
-- Installing and using Codio
+- Connecting to Codio; basic orientation
 - Basic python and jupyter orientation
 - data provenance (look through data sets at https://archive.ics.uci.edu/ml/index.php if you want to get a head start)
 
