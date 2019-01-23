@@ -61,8 +61,9 @@ Tentative and subject to change
 
 ### Lab
 
-- Install Anaconda
-- Download the labs
+- Installing and using Codio
+- Basic python and jupyter orientation
+- data provenance (look through data sets at https://archive.ics.uci.edu/ml/index.php if you want to get a head start)
 
 ## Week 2: what is at stake?
 
