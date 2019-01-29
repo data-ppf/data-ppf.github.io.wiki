@@ -5,7 +5,8 @@
 Matthew L. Jones (A&S) and Chris Wiggins (SEAS) 
 
 Aaron Plasek (TA)
-Youmu (Will) Wei (TA)
+Yumou (Will) Wei (TA)
+Susannah Glickman (Grader)
 
 ## Course description
 
