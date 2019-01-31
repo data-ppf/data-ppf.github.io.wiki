@@ -25,7 +25,6 @@
 - [[Lecture 15]], April 30: what did we learn? (Last day of class)
 
 # Lab Notebooks (Jupyter)
-- [Lab 0](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab0.ipynb): installation of platform
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb): introduction to the notebook, data provenance
 - [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb): 
 Exploratory Data Analysis; [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lab-2-eda-notes-by-prof-matt-jones)
