@@ -27,7 +27,8 @@
 # Lab Notebooks (Jupyter)
 - [Lab 0](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab0.ipynb): installation of platform
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb): introduction to the notebook, data provenance
-- [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb): Exploratory Data Analysis
+- [Lab 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab2.ipynb): 
+Exploratory Data Analysis; [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lab-2-eda-notes-by-prof-matt-jones)
 - Lab 3
 	+ [Lab 3, Part 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab3.ipynb): Quetelet 
 	+ [Lab 3, Part 2](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab%2003%20part%202.ipynb): EDA continued  
