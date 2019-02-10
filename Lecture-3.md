@@ -8,7 +8,7 @@ Jan 29, 2019:
 
 ## readings:
 
-Readings for Monday 1/28/19 !
+
 
 1.  Wallach, H. (2014, December). Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. In NeurIPS Workshop on Fairness, Accountability, and Transparency in Machine Learning. Available via https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d . Dr. Wallach ( http://dirichlet.net/about/ ) is a former CS Professor now working in NYC at Microsoft Research. She’s been a leader both in machine learning research and the emerging discipline of computational social science. This piece is an early example of technologists begining to question data and propose a new research field.
 
