@@ -12,7 +12,7 @@
 - [[Lecture 2]], Jan 22: boyd, Wallach (setting the stakes)
 - [[Lecture 3]], Jan 29: data: it's made of people (Tufecki "Engineering" (2014), Desrosières Ch 1, Igo (19th c.))
 - [[Lecture 4]], Feb 5: societal risk, social physics (Desrosières Ch 3, Quetelet (19th c), Porter Ch 2, Gigerenzer 1.6)
-- [[Lecture 5]], Feb 12: quantitative racism (Desrosières Ch 4, Galton, Gould)
+- [[Lecture 5]], Feb 12: "vulgar statistics" and "'scientific' racism" (Desrosières Ch 4, Galton, Gould Ch 3)
 - [[Lecture 6]], Feb 19: IQ, regression-v-causation (Gould on Spearman; Spearman; Freedman on Yule (19th /20th c))
 - [[Lecture 7]], Feb 26: high church mathematical statistics/hypothesis testing (Fisher, Neyman, Pearson; Gerd (20th c))
 - [[Lecture 8]], Mar 5: WWII as birth of computing w/data: Bayes, Bletchley, "Women at the Dawn"... (WWII)
