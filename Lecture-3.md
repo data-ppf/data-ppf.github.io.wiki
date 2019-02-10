@@ -28,9 +28,12 @@ Tufekci, Zeynep. “Engineering the public: Big data, surveillance and computati
 
 ## discussion
 
+
+# 2018:
+
 Jan 29, 2018
 
-# census, statistics, and "computational politics"
+## census, statistics, and "computational politics"
 
 1. 14 very readable pages from 2014 by Zeynep Tufekci on tech & politics.
 This will wrap up our "setting the stakes" readings
