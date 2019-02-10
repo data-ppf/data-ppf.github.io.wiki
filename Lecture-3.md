@@ -29,6 +29,32 @@ Tufekci, Zeynep. “Engineering the public: Big data, surveillance and computati
 ## discussion
 
 
+### for easy reference, the 6 sections of boyd+Crawford:
+ 
+1. Big Data changes the definition of knowledge
+2. Claims to objectivity and accuracy are misleading
+3. Bigger data are not always better data
+4. Taken out of context, Big Data loses its meaning
+5. Just because it is accessible does not make it ethical
+6. Limited access to Big Data creates new digital divides  
+
+
+### for easy refernece, the 6 sections of Tufekci  
+
+1. rise of big data
+2. shift away from demographics to individualized targeting
+3. opacity and power of computational modeling
+4. use of persuasive behavioral science
+5. digital media enabling dynamic real time experimentation
+6. growth of new power brokers who own the data or social media environments
+
+## for easy reference, the 4 sections of Wallach:
+
+1. Data
+2. Questions
+3. Models
+4. Findings
+
 # 2018:
 
 Jan 29, 2018
