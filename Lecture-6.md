@@ -18,7 +18,7 @@ for more.
 
 2. 
 pp 272-277 ONLY of:
-Spearman, Charles. ""General Intelligence," objectively determined and measured." The American Journal of Psychology 15, no. 2 (1904): 201-292,
+Spearman, Charles. 'General Intelligence,' objectively determined and measured." The American Journal of Psychology 15, no. 2 (1904): 201-292,
 ( available at https://web.archive.org/web/20140407100036/http://www.psych.umn.edu/faculty/waller/classes/FA2010/Readings/Spearman1904.pdf )
 
 3. Freedman, David. From association to causation : some remarks on the history of statistics. Journal de la société française de statistique, Volume 140 (1999) no. 3, pp. 5-32. http://www.numdam.org/item/JSFS_1999__140_3_5_0/ Freedman ( https://en.wikipedia.org/wiki/David_A._Freedman ) was a great statistician as well as expository and historian of statistics. He writes so well! In this piece please focus on the parts about Yule (Sec 4, pp 11-14) but really the whole thing is great and sets you up well for the next several weeks (and life in general!!!!!!!!!!!!!!!)
@@ -34,24 +34,22 @@ Spearman, Charles. ""General Intelligence," objectively determined and measured.
 1. description, prediction, and prescription
   + PCA as description
   + PCA as aid to prediction: "matrix methods...."
-  + causality problems
+  + causality problems (confounders)
     - cholera
-    - poverty (yule)
+    - poverty (yule)--figure 1 on p. 13; "invariance under proprosed interventions"
     - smoking
-  + "weak" and "strong" predicitve power (same v diff. distribution)
+  + "weak" and "strong" predictive power (same v diff. distribution)
 2. modeling assumptions: causality and shoe leather
-3. scientistm: "physics envy"
+3. scientism: "physics envy"
 ### political precondition
 ### secondary
 - Freedman
 - Gould
 ### primary
 - Spearman: "we must venture to hope that the so long missing genuinely scientific foundation for psychology has at last been supplied"
-- "Instead of continuing ineffectivey
-to protest that high marks in Greek syntax aer no test as to the
-capacity of men to command troops or to administer pro vinces, we
-shall at last actualyl determine the precise accuracy of the various
-means of measuring General Intelligence" (1904, p. 277 ).  "
+- "Instead of continuing ineffectively to protest that high marks in Greek syntax aer no test as to the
+capacity of men to command troops or to administer provinces, we
+shall at last actually determine the precise accuracy of the variousmeans of measuring General Intelligence" (1904, p. 277 ).
 ### political post-condition
 ### principles (rights, harms, fairness)
 ### data for Thursday
