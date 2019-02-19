@@ -39,17 +39,19 @@ Spearman, Charles. 'General Intelligence,' objectively determined and measured."
     - poverty (yule)--figure 1 on p. 13; "invariance under proprosed interventions"
     - smoking
   + "weak" and "strong" predictive power (same v diff. distribution)
+  + reification (in Spearman): Gould, 296
 2. modeling assumptions: causality and shoe leather
 3. scientism: "physics envy"
 ### political precondition
 ### secondary
 - Freedman
 - Gould
+   + on ranking and chain of being in Jensen: 349. 
 ### primary
 - Spearman: "we must venture to hope that the so long missing genuinely scientific foundation for psychology has at last been supplied"
 - "Instead of continuing ineffectively to protest that high marks in Greek syntax aer no test as to the
 capacity of men to command troops or to administer provinces, we
-shall at last actually determine the precise accuracy of the variousmeans of measuring General Intelligence" (1904, p. 277 ).
+shall at last actually determine the precise accuracy of the various means of measuring General Intelligence" (1904, p. 277 ).
 ### political post-condition
 ### principles (rights, harms, fairness)
 ### data for Thursday
