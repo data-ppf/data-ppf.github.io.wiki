@@ -54,27 +54,22 @@ https://en.wikipedia.org/wiki/Karl_Pearson )
 
 ###### F
 
-####### the scientist
-
-- "Eugenics was indeed Fisher's driving motivation"
-- Uncertainty as probability (as opposed to enumeration of cases)
-
-####### the hypothesis test
-
-- "cannot be reduced to a mechanical process"
-- "nuances...not picked up by Fisher's readers"
-- never looks at $p(D|M)$, "statistician's imagination"
+- the scientist
+  - "Eugenics was indeed Fisher's driving motivation"
+  - Uncertainty as probability (as opposed to enumeration of cases)
+- the hypothesis test
+  - "cannot be reduced to a mechanical process"
+  - "nuances...not picked up by Fisher's readers"
+  - never looks at $p(D|M)$, "statistician's imagination"
 
 ###### N+P
 
 
-####### the mathematicians
-
-- N loved rigor
-- "errors of the second kind"
-- RAF fight with KP
-
-####### hybridization
+- the mathematicians
+  - N loved rigor
+  - "errors of the second kind"
+  - RAF fight with KP
+- hybridization
 
 > Fisher’s theory of significance testing, which was historically first, was merged with concepts from the
 Neyman-Pearson theory and taught as ‘statistics’ per se. We call this
