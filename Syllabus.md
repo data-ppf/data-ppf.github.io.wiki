@@ -43,7 +43,7 @@ a) more technical background track (60%)
 
 - complete 3 problem sets
 
-- short final presentation on paper
+
 
 b) more humanistic background track (60%)
 
@@ -51,7 +51,7 @@ b) more humanistic background track (60%)
 
 - complete 5 problem sets, these problem sets will involve both computational work and writing work
 
-- short final presentation on paper
+
 
 # Syllabus 
 
