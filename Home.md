@@ -12,17 +12,17 @@
 - [[Lecture 2]], Jan 22: summary of boyd, Wallach (setting the stakes)
 - [[Lecture 3]], Jan 29: data: it's made of people (Wallach 2014; boyd+Crawford 2012; Tufecki "Engineering" (2014))
 - [[Lecture 4]], Feb 5: risk, social physics, and "man" (Gigerenzer 1.6; Porter Ch 2; Quetelet (19th c))
-- [[Lecture 5]], Feb 12: "vulgar statistics" and "'scientific' racism" (Desrosières Ch 4, Galton, Gould Ch 3)
-- [[Lecture 6]], Feb 19: IQ, regression-v-causation (Gould on Spearman; Spearman; Freedman on Yule (19th /20th c))
-- [[Lecture 7]], Feb 26: high church mathematical statistics/hypothesis testing (Fisher, Neyman, Pearson; Gerd (20th c))
-- [[Lecture 8]], Mar 5: WWII as birth of computing w/data: Bayes, Bletchley, "Women at the Dawn"... (WWII)
-- [[Lecture 9]], Mar 19: birth+death of AI: Turing '50, Dartmouth '55, Lighthill '73 (post-war)
-- [[Lecture 10]], Mar 26: Data at "The Labs": Tukey and EDA; Chambers
-- [[Lecture 11]], April 2: Machine Learning as a Trading Zone, Breiman's "two cultures", AI2.0
-- [[Lecture 12]], April 9: 50 years of Data Science (and data engineering)
-- [[Lecture 13]], April 16: Ethics: defining & enforcing; research & industry
-- [[Lecture 14]], April 23: Persuasion architectures; surveillance capitalism; you are the product
-- [[Lecture 15]], April 30: what did we learn? (Last day of class)
+- [Lecture5](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture05.pdf): intelligence, causality, and policy
+- [Lecture6](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture06.pdf): data gets real: mathematical baptism
+- [Lecture7](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture07.pdf): WWII, dawn of digital computation
+- [Lecture8](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture08.pdf): birth and death of AIq
+- [Lecture9](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture09.pdf): big data, old school (1958-1980)
+- [Lecture10](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture10.pdf): data science, 1962-2017
+- [Lecture11](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture11.pdf): AI2.0
+- [Lecture12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture12.pdf): ethics
+- [Lecture13](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture13.pdf): present problems: attention economy+VC=dumpsterfire
+- [Lecture14](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture14.pdf): future solutions
+
 
 # Lab Notebooks (Jupyter)
 - [Lab 1](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab1.ipynb): introduction to the notebook, data provenance
