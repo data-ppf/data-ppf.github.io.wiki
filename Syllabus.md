@@ -60,6 +60,8 @@ Tentative and subject to change
 
 # Lecture 1 :  intro to course
 
+(See [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf))
+
 
 # Lecture 2 :  setting the stakes
 
@@ -193,21 +195,20 @@ Spearman, Charles. ""General Intelligence," objectively determined and measured.
 
 
 
-readings were posted on slack. 
 
 This week we'll see the baptism of statistics by mathematicians, in the
 form a new field: "mathematical statistics". Intellectual
 decendents of Galton, Yule, and company feature prominently.
 
-# secondary source:
+## secondary source:
 
 31 pages: sections 3.4 3.6 3.7 from "The Empire of Chance"
 
-# primary sources: 
+## primary sources: 
 
 after this please do briefly read the primary sources:
 
-Fisher defining science:
+- Fisher defining science:
 approx 10 "real" pages: "The Design of Experiments", originally 1935, excerpt from a 1971 reprint ( see https://en.wikipedia.org/wiki/The_Design_of_Experiments ). According to the OED this introduced the term "null hypothesis."
 
 Then, copious tea-spilling between Fisher and adversaries:
@@ -216,18 +217,17 @@ https://en.wikipedia.org/wiki/Jerzy_Neyman and
 https://en.wikipedia.org/wiki/Egon_Pearson (son of 
 https://en.wikipedia.org/wiki/Karl_Pearson )
 
-9 real pages: Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". Journal of The Royal Statistical Society (B) 17: 69-78.
+- 9 real pages: Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". Journal of The Royal Statistical Society (B) 17: 69-78.
 
-3 pages: Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," Journal of the Royal Statistical Society, B, 17: 204-207.
+- 3 pages: Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," Journal of the Royal Statistical Society, B, 17: 204-207.
 
-6 real pages: Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294.
+- 6 real pages: Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294.
 
 
 # Lecture 7 :  WWII, dawn of digital computation
 
 
 
-readings were posted on slack. 
 
 context:
 
@@ -236,8 +236,7 @@ from this week’s “bratty” mathfights of 1955-1956 in the academy
 to the actual behind-the-fence birth of computational
 statistics at Bletchley park during WWII. 
 
-1)
-We closed last week with the section ‘Statistics goes to war’ 
+1.  We closed last week with the section ‘Statistics goes to war’ 
 (Sec. 3.7 of “The Empire of Chance” (1990)), 
 so we’ll open this week with
  “Bayes goes to War”, Ch 4 of “The Theory That Would Not Die” (2011), 
@@ -245,19 +244,18 @@ a popular book written by the science writer Sharon Bertsch McGrayne.
 (please also read the 2-page dessert, ch 5)
 While you're reading this, consider 
  
-  1) the scientific and intellectual networks the characters came from:
+  1. the scientific and intellectual networks the characters came from:
 computing with data brought together hardware engineers and mathematicians,
 but no statisticians. The vigorous academic debate we see raging in 
 "mathematical statistics" 1925-1955 is absent from the dawn of computing
 with data
-  2) the role of hardware and physical labor vs. mathematics and philosophy,
+  2. the role of hardware and physical labor vs. mathematics and philosophy,
 different from prior authors
-  3) the focus on a job to be done rather than a scientific inquiry
-  4) the marked break-point in how we deal with data as it becomes a digital
+  3. the focus on a job to be done rather than a scientific inquiry
+  4. the marked break-point in how we deal with data as it becomes a digital
 computation, with specialized hardware
 
-2)
-The second excerpt is “Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age”, Ch 1 of “Recoding Gender: Women’s Changing Participation in Computing” (2012) By Janet Abbate, a professor at Virgina Tech.
+2. The second excerpt is “Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age”, Ch 1 of “Recoding Gender: Women’s Changing Participation in Computing” (2012) By Janet Abbate, a professor at Virgina Tech.
 
 Of this, please focus on
 - pp. 14-16,
@@ -266,19 +264,18 @@ Of this, please focus on
 - pp. 33-35.
 
 While you're reading this, consider 
-  1) the role of physical labor and how it is valued
-  2) the biases about the different skills needed
-  3) the marked break-point in how we deal with data as it becomes a digital
+  1. the role of physical labor and how it is valued
+  2. the biases about the different skills needed
+  3. the marked break-point in how we deal with data as it becomes a digital
 computation, with specialized hardware
 
-3)
-The above two give some view of the role of math, hardware, and physical labor at the dawn of digital computing -- which was computing with data! In light of that please enjoy this breezy excerpt from Ch 6 and 7 of Dermot Turing's biography of Alan Turing. It's not the best biography but it has in a few pages some direct quotes from Turing as well as a number of figures setting the context of what hardware look like when "computers" referred to people (mostly women, as per Abbate's great book).
+3.  The above two give some view of the role of math, hardware, and physical labor at the dawn of digital computing -- which was computing with data! In light of that please enjoy this breezy excerpt from Ch 6 and 7 of Dermot Turing's biography of Alan Turing. It's not the best biography but it has in a few pages some direct quotes from Turing as well as a number of figures setting the context of what hardware look like when "computers" referred to people (mostly women, as per Abbate's great book).
 
 While you're reading this, consider 
-  1) the "scaling up" of computing with data
-  2) the marked break-point in how we deal with data as it becomes a digital
+  1. the "scaling up" of computing with data
+  2. the marked break-point in how we deal with data as it becomes a digital
 computation, with specialized hardware and....
-  3) who has the infrastructure to build and maintain such hardware? Communications
+  3. who has the infrastructure to build and maintain such hardware? Communications
 (e.g., postal service in the UK, AT&T / Bell labs in the US) feature prominently
 in this chapter and in succeeding weeks!
 
@@ -416,7 +413,7 @@ https://www.newyorker.com/tech/annals-of-technology/christopher-stracheys-ninete
 
 
 
-Happy spring break! I hope you enjoyed the first birth and burial of AI this week. Next week (after spring break) it's time to get to know big data from a historical view. In our opening reading Hannah Wallach warned that big data is creepy because it's granular and because it's about *people*. This week's reading takes a historical look.
+It's time to get to know big data from a historical view. In our opening reading Hanna Wallach warned that big data is creepy because it's granular and because it's about *people*. This week's reading takes a historical look.
 
 
 1. Hans Peter Luhn. "A business intelligence system." IBM Journal of research and development 2, no. 4 (1958): 314-319.
@@ -425,8 +422,7 @@ Luhn's brief paper is credited with introducing the phrase Business Intelligence
 
 Think through who was his audience and what was the status quo beforehand?
 
-2. 
-Sarah Igo. The Known Citizen: A History of Privacy in Modern America. Harvard University Press, 2018. Chapter 6: The Record Prison.
+2.  Sarah Igo. The Known Citizen: A History of Privacy in Modern America. Harvard University Press, 2018. Chapter 6: The Record Prison.
 
 Igo traces battles over corporate and state control of data, and public reactions, in 1960s and 1970s.
 
@@ -471,14 +467,6 @@ the members of the Gila River Indian Community Reservation.
 
 
 
-
-First off, my apologies for getting these readings to you
-so late this week. Accordingly, please give yourself
-an extra day to read and reflect; i.e., please submit your
-short (~250 words or so is fine, or even less if you just
-want to state briefly whatever struck you the most) reaction
-to the readings by 11:59 pm NYC time on *Monday* not *Sunday* 
-this week.
 
 The last several weeks were about how communities *other* than
 statisticians thought about data. (In fact, the last time
@@ -726,7 +714,7 @@ So we'll use this framing for our final 4 readings:
   4) To follow these 3, please read sections 2+3 (about "solutions") from the 2018 AI Now Institute report,
 which contains examples relevant to all 3.
 
-1) # Corporate power: corporations compete with each other by 
+1) Corporate power: corporations compete with each other by 
   1.1 using consumer protection as a competitive advantage
   1.2 "de-platforming" other companies to cast light on bad-for-user policies 
   1.3 in the case of press: reporting on bad behavior by other companies
@@ -764,8 +752,6 @@ https://story.californiasunday.com/tech-revolt
 https://ainowinstitute.org/AI_Now_2018_Report.pdf
 
 Hopefully this can give you some hope for the future, or at least a list of some of the weapons at your disposal.
-
-
 
 
 
