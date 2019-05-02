@@ -57,6 +57,7 @@ b) more humanistic background track (60%)
 
 Tentative and subject to change
 
+
 # Lecture 1 :  intro to course
 
 
@@ -89,7 +90,6 @@ Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computation
 
 
  
-( https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus ), 
 
 1) Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance")
 8 very quick-moving and readable pages from a very quick-moving and readable book.
@@ -118,7 +118,6 @@ Desrosières on Galton through Durkheim.
 
 
  
-( https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus ), 
 our reading for Monday 2019-02-12 is:
 
 1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
@@ -163,7 +162,6 @@ A scholarly engagement of Galton, his interests, and the consequences
 
 
  
-( https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus ), 
 our reading for Monday 2019-02-18 is:
 
 1. Gould, Stephen Jay. The mismeasure of man. WW Norton & Company, 1996.
@@ -766,6 +764,9 @@ https://story.californiasunday.com/tech-revolt
 https://ainowinstitute.org/AI_Now_2018_Report.pdf
 
 Hopefully this can give you some hope for the future, or at least a list of some of the weapons at your disposal.
+
+
+
 
 
 
