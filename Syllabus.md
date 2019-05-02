@@ -178,8 +178,7 @@ If of interest, see:
   - https://en.wikipedia.org/wiki/Principal_component_analysis
 for more.
 
-2. 
-pp 272-277 ONLY of:
+2.  pp 272-277 ONLY of:
 Spearman, Charles. ""General Intelligence," objectively determined and measured." The American Journal of Psychology 15, no. 2 (1904): 201-292,
 ( available at https://web.archive.org/web/20140407100036/http://www.psych.umn.edu/faculty/waller/classes/FA2010/Readings/Spearman1904.pdf )
 
@@ -675,7 +674,7 @@ Grimmelmann, James. "The platform is the message." Georgetown Law Technology Rev
 
 PS: Some optional extra readings if you're interested in more on any of the 3 subjects:
 
-Advertising
+## On Advertising
 
 1) 1973 (optional): 
 Richard Serra and Carlotta Schoolman. Television Delivers People. Castelli-Sonnabend Films and Tapes, 1973.
@@ -683,12 +682,13 @@ Richard Serra and Carlotta Schoolman. Television Delivers People. Castelli-Sonna
 - Transcript: https://www.persee.fr/doc/comm_0588-8018_1988_num_48_1_2857
 This is the earliest reference I know of to "you are the product".
 
-Venture
-2) 
-Anna Lee  Saxenian. Regional advantage. Harvard University Press, 1996. Ch1
+## On Venture:
+
+2) Anna Lee  Saxenian. Regional advantage. Harvard University Press, 1996. Ch1
 Great book fro AnnaLee Saxenian ( https://en.wikipedia.org/wiki/AnnaLee_Saxenian ), Dean of the UCB I-school. Predicted (accurately) that Silicon Valley would overtake Boston. This chapter is a brief history of venture capital, WWII -> 1970s.
 
-Consequences for information platforms:
+## Consequences for information platforms:
+
 3) "Ethical Principles, OKRs, and KPIs: what YouTube and Facebook could learn from Tukey" Chris Wiggins, April 2018
 https://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-and-facebook-could-learn-tukey
 
@@ -712,32 +712,37 @@ So we'll use this framing for our final 4 readings:
   4) To follow these 3, please read sections 2+3 (about "solutions") from the 2018 AI Now Institute report,
 which contains examples relevant to all 3.
 
-1) Corporate power: corporations compete with each other by 
+## 1. Corporate power
+Corporate power: corporations compete with each other by 
   1.1 using consumer protection as a competitive advantage
   1.2 "de-platforming" other companies to cast light on bad-for-user policies 
   1.3 in the case of press: reporting on bad behavior by other companies
 
+
 We've seen many examples of press (1.3) over the last few weeks;
 as an example of a brief analysis of the first of these (1.1), please
-read this brief 2017 FT piece from Rana Foroohar:
+read this brief 2017 FT piece from Rana Foroohar (BC'92!):
 
-"Privacy is a competitive advantage" OCTOBER 15, 2017
+- "Privacy is a competitive advantage" OCTOBER 15, 2017
 https://www.ft.com/content/0247b8f2-b012-11e7-beba-5521c713abf4
 
-2) State power: this is a large subject but the most visible and oft-discussed state powers are 
+## 2. State power
+State power: this is a large subject but the most visible and oft-discussed state powers are 
   2.1 regulation and 
   2.2 antitrust.
 
 Renee Diresta does a good job giving a brief overview of current
 discussions of regulation (2.1) specifically with respect to disinformation in this piece:
 
-https://defusingdis.info/2019/01/23/weve-diagnosed-the-disinformation-problem-now-whats-the-prescription/
+- https://defusingdis.info/2019/01/23/weve-diagnosed-the-disinformation-problem-now-whats-the-prescription/
 
 OPTIONAL: For current changes in antitrust please see this piece in your local paper on Lina Kahn (currently at Columbia)
 
 https://www.nytimes.com/2018/09/07/technology/monopoly-antitrust-lina-khan-amazon.html
 
-3) people power: People deny companies 
+## 3. People power
+
+People deny companies 
   3.1 their money
   3.2 their data
   3.3 their talent. 
@@ -750,8 +755,3 @@ https://story.californiasunday.com/tech-revolt
 https://ainowinstitute.org/AI_Now_2018_Report.pdf
 
 Hopefully this can give you some hope for the future, or at least a list of some of the weapons at your disposal.
-
-
-
-
-
