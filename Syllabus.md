@@ -120,7 +120,6 @@ Desrosières on Galton through Durkheim.
 
 
  
-our reading for Monday 2019-02-12 is:
 
 1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
 Politics of Large Numbers: A History of Statistical Reasoning.
@@ -164,7 +163,6 @@ A scholarly engagement of Galton, his interests, and the consequences
 
 
  
-our reading for Monday 2019-02-18 is:
 
 1. Gould, Stephen Jay. The mismeasure of man. WW Norton & Company, 1996.
 ONLY pp: 280-2, 286-288, 291-302, 347-350.
