@@ -8,20 +8,23 @@
 
 (see [[Syllabus]] for overview of course)
 
-- Lecture 1, Jan 22: Course introduction [Slides](https://www.slideshare.net/chrishwiggins/data-past-present-and-future-lecture-1-intro-12219) 
-- [[Lecture 2]], Jan 22: summary of boyd, Wallach (setting the stakes)
-- [[Lecture 3]], Jan 29: data: it's made of people (Wallach 2014; boyd+Crawford 2012; Tufecki "Engineering" (2014))
-- [[Lecture 4]], Feb 5: risk, social physics, and "man" (Gigerenzer 1.6; Porter Ch 2; Quetelet (19th c))
-- [Lecture5](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture05.pdf): intelligence, causality, and policy
-- [Lecture6](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture06.pdf): data gets real: mathematical baptism
-- [Lecture7](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture07.pdf): WWII, dawn of digital computation
-- [Lecture8](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture08.pdf): birth and death of AIq
-- [Lecture9](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture09.pdf): big data, old school (1958-1980)
-- [Lecture10](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture10.pdf): data science, 1962-2017
-- [Lecture11](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture11.pdf): AI2.0
-- [Lecture12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture12.pdf): ethics
-- [Lecture13](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture13.pdf): present problems: attention economy+VC=dumpsterfire
-- [Lecture14](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture14.pdf): future solutions
+- [Lecture 1, 2019-01-22](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf):  intro to course
+- [Lecture 2, 2019-01-29](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture02_2019-01-29_stakes.pdf):  setting the stakes
+- [Lecture 3, 2019-02-05](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture03_2019-02-05_society.pdf):  risk and social physics
+- [Lecture 4, 2019-02-12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture04_2019-02-12_individuals.pdf):  statecraft and quantitative racism
+- [Lecture 5, 2019-02-19](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture05_2019-02-19_policy.pdf):  intelligence, causality, and policy
+- [Lecture 6, 2019-02-26](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture06_2019-02-26_math.pdf):  data gets real: mathematical baptism
+- [Lecture 7, 2019-03-05](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture07_2019-03-05_wwii.pdf):  WWII, dawn of digital computation
+- [Lecture 8, 2019-03-12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture08_2019-03-12_AI.pdf):  birth and death of AI
+- [Lecture 9, 2019-03-26](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture09_2019-03-26_bigdata.pdf):  big data, old school (1958-1980)
+- [Lecture 10, 2019-04-02](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture10_2019-04-02_datascience.pdf):  data science, 1962-2017
+- [Lecture 11, 2019-04-09](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture11_2019-04-09_ML.pdf):  AI2.0
+- [Lecture 12, 2019-04-16](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture12_2019-04-16_ethics.pdf):  ethics
+- [Lecture 13, 2019-04-23](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture13_2019-04-23_problems.pdf):  present problems: attention economy+VC=dumpsterfire
+- [Lecture 14, 2019-04-30](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture14_2019-04-30_solutions.pdf):  future solutions 
+
+
+
 
 
 # Lab Notebooks (Jupyter)
