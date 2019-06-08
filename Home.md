@@ -46,7 +46,7 @@
 - Lab 9, 2019-03-28: [databases and recommendation systems](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab09-20190328-recsys.ipynb) featuring the Netflix Prize story
 - Lab 10, 2019-04-04: [trees](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10b-20190404-trees.ipynb), along with [in-lab lecture on trees](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lab10_trees.pdf)
 - Lab 11, 2019-04-11:
-  - [interactive: 3 types of machine learning](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a-20190411-3ML.ipynb) (unsupervised, supervised, and reinforcement learning)
+  - [interactive: 3 types of machine learning](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a-20190411-3ML.ipynb) (unsupervised, supervised, and reinforcement learning) along with [in-lab lecture](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lab10aRL.pdf) 
   - [Text data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11a-20190411-NLP.ipynb)
   - [Fairness, accountability, transparency, part I](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11b-20190411-fairnessI.ipynb) disparate impact, disparate treatment, and COMPAS
 - Lab 12, 2019-04-18: normative and technical approaches to defining and defending privacy
