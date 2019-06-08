@@ -28,16 +28,17 @@
 
 
 # Lab Notebooks (Jupyter)
+
 - Lab 1, 2019-01-24: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab01-20191024-UCI.ipynb) in Python, interrogating the UCI dataset
 - Lab 2, 2019-01-31: [EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab02-20190131-UCI_EDA.ipynb) with the UCI dataset
 - Lab 3, 2019-02-07: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab03-20190207-Quetelet_GPA.ipynb) and GPAs
 - Lab 4, 2019-02-14: [Galton](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab04-20190214-Galton.ipynb)
 - Lab 5, 2019-02-21: statistics and society
-  - [Yule](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05a-20190221-Yule.ipynb) and [spurious correlations](http://www.tylervigen.com/spurious-correlations)
+  - [Yule](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05a-20190221-Yule.ipynb) and spurious correlations
   - [Spearman's g-factor, PCA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05b-20190221-PCA_iris.ipynb)
   - [Simpson's paradox](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05c-20190221-Simpsons.ipynb)
   - [PCA with social data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05d-20190221-PCA_text.ipynb)
-- Lab 6, 2019-02-28: [p-hacking](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab06-20190228-p_hacking.ipynb) and R. A. Fisher's Statistical Methods for Research Workers, fearing [538's](http://fivethirtyeight.com)  p-hacking [tool](https://projects.fivethirtyeight.com/p-hacking/)
+- Lab 6, 2019-02-28: [p-hacking](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab06-20190228-p_hacking.ipynb) and R. A. Fisher's Statistical Methods for Research Workers, fearing 538's p-hacking 
 - Lab 7, 2019-03-07: [codebreaking at Bletchley](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab07-20190307-Bletchley.ipynb): the first data science
 - Lab 8, 2019-03-14: AI 1.0
   - [Expert systems](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab08a-20190314-experts.ipynb)
@@ -48,7 +49,7 @@
   - [interactive: 3 types of machine learning](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10a-20190411-3ML.ipynb) (unsupervised, supervised, and reinforcement learning)
   - [Text data](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11a-20190411-NLP.ipynb)
   - [Fairness, accountability, transparency, part I](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11b-20190411-fairnessI.ipynb) disparate impact, disparate treatment, and COMPAS
-- Lab 12, 2019-04-18: [privacy](https://hbr.org/2012/08/dont-build-a-database-of-ruin): normative and technical approaches to defining and defending privacy
+- Lab 12, 2019-04-18: normative and technical approaches to defining and defending privacy
   - [our own database of ruin](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12a-20190418-ruin.md): constructing and de-identifying
   - [Fairness, accountability, transparency, part II](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12b-20190418-fairnessII.ipynb) featuring ToS/EULAs
 - Lab 13, 2019-04-25: [problems](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab13-20190425-problems.md), along with [in-lab lecture on NSA history](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lab13_NSA.pdf)
