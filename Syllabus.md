@@ -206,7 +206,7 @@ decendents of Galton, Yule, and company feature prominently.
 after this please do briefly read the primary sources:
 
 - Fisher defining science:
-approx 10 "real" pages: "The Design of Experiments", originally 1935, excerpt from a 1971 reprint ( see https://en.wikipedia.org/wiki/The_Design_of_Experiments ). According to the OED this introduced the term "null hypothesis."
+pp 1-26 of "The Design of Experiments", originally 1935, excerpt from a 1971 reprint ( see https://en.wikipedia.org/wiki/The_Design_of_Experiments ). According to the OED this introduced the term "null hypothesis." 
 
 Then, copious tea-spilling between Fisher and adversaries:
 ( https://en.wikipedia.org/wiki/Ronald_Fisher ) vs
