@@ -4,9 +4,7 @@
 
 Matthew L. Jones (A&S) and Chris Wiggins (SEAS) 
 
-Aaron Plasek (TA)
-Yumou (Will) Wei (TA)
-Susannah Glickman (Grader)
+TA/graders: TBD
 
 ## Course description
 
@@ -29,13 +27,13 @@ While introducing students to recent trends in the computational exploration of 
 
 All students will be required to:
 
-- participate in all discussions and laboratory hours (20%)
+- participate in laboratory hours including posting to Slack as assigned (20%)
 
 - respond to readings each week on Slack (5%)
 
 - write one 750 word op-ed on the ethics and practice of using data by midterm (15%)
 
-Students will be assigned, based on their background, into one of two tracks. Basically: students with less technical background will do more technical work, including problem sets; students with more technical background will do more humanistic work, including longer writing assignments
+Students will be assigned, based on their major, into one of two tracks. Students with less technical majors will do more technical work, including problem sets; students with more technical background will do more humanistic work, including longer writing assignments. Students for which there is ambiguity are encouraged to clarify with instructors and TAs before the 1st assignment is due.
 
 a) more technical background track (60%)
 
@@ -68,7 +66,7 @@ Tentative and subject to change
 
 
 
-1.  Hanna Wallach (2014, December). Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. In NeurIPS Workshop on Fairness, Accountability, and Transparency in Machine Learning. Available via https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d .Dr. Wallach ( http://dirichlet.net/about/ ) is a former CS Professor now working in NYC at Microsoft Research. She's been a leader both in machine learning research and the emerging discipline of computational social science. This piece is an early example of technologists begining to question data and propose a new research field.
+1.  Hanna Wallach (2014, December). Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. In NeurIPS Workshop on Fairness, Accountability, and Transparency in Machine Learning. Available via https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d .Dr. Wallach ( http://dirichlet.net/about/ ) is a former CS Professor now working in NYC at Microsoft Research. She's been a leader both in machine learning research and the emerging discipline of computational social science. This piece is an early example of technologists beginning to question data and propose a new research field.
 
 2. danah boyd and Kate Crawford. "Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon." Information, communication & society 15, no. 5 (2012): 662-679. Available via https://www.tandfonline.com/doi/abs/10.1080/1369118X.2012.678878 .
 
@@ -195,7 +193,7 @@ Spearman, Charles. ""General Intelligence," objectively determined and measured.
 
 This week we'll see the baptism of statistics by mathematicians, in the
 form a new field: "mathematical statistics". Intellectual
-decendents of Galton, Yule, and company feature prominently.
+descendants of Galton, Yule, and company feature prominently.
 
 ## secondary source:
 
@@ -229,7 +227,7 @@ https://en.wikipedia.org/wiki/Karl_Pearson )
 context:
 
 As promised, this week we go somewhat back in time,
-from this week’s “bratty” mathfights of 1955-1956 in the academy
+from this week’s “bratty” math-fights of 1955-1956 in the academy
 to the actual behind-the-fence birth of computational
 statistics at Bletchley park during WWII. 
 
