@@ -22,18 +22,15 @@ The intellectual content of the class will comprise
 
 While introducing students to recent trends in the computational exploration of data, the course will survey the key concepts of "small data" statistics. 
 
-
 ## Requirements
 
 All students will be required to:
 
-- participate in laboratory hours including posting to Slack as assigned (20%)
-
+- participate in laboratory hours including posting to Slack as assigned during class (20%)
 - respond to readings each week on Slack (5%)
-
 - write one 750 word op-ed on the ethics and practice of using data by midterm (15%)
 
-Students will be assigned, based on their major, into one of two tracks. Students with less technical majors will do more technical work, including problem sets; students with more technical background will do more humanistic work, including longer writing assignments. Students for which there is ambiguity are encouraged to clarify with instructors and TAs before the 1st assignment is due.
+Students will be assigned, typically based on their major, into one of two tracks. Students with less technical majors will do more technical work, including problem sets; students with more technical background will do more humanistic work, including longer writing assignments. Students for which there is ambiguity are encouraged to clarify with instructors and TAs before the 1st assignment is due.
 
 a) more technical background track (60%)
 
@@ -41,30 +38,21 @@ a) more technical background track (60%)
 
 - complete 3 problem sets
 
-
-
 b) more humanistic background track (60%)
 
 - write a 10 pp paper on a topic of their choice
 
 - complete 5 problem sets, these problem sets will involve both computational work and writing work
 
-
-
 # Syllabus 
 
 Tentative and subject to change
-
 
 # Lecture 1 :  intro to course
 
 (See [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf))
 
-
 # Lecture 2 :  setting the stakes
-
-
-
 
 1.  Hanna Wallach (2014, December). Big data, machine learning, and the social sciences: Fairness, accountability, and transparency. In NeurIPS Workshop on Fairness, Accountability, and Transparency in Machine Learning. Available via https://medium.com/@hannawallach/big-data-machine-learning-and-the-social-sciences-927a8e20460d .Dr. Wallach ( http://dirichlet.net/about/ ) is a former CS Professor now working in NYC at Microsoft Research. She's been a leader both in machine learning research and the emerging discipline of computational social science. This piece is an early example of technologists beginning to question data and propose a new research field.
 
@@ -81,19 +69,12 @@ on our data-driven present.
 
 Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics." First Monday 19, no. 7 (2014).
 
-
-
-
-
 # Lecture 3 :  risk and social physics
-
-
 
  
 
 1) Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance")
 8 very quick-moving and readable pages from a very quick-moving and readable book.
-
 
 2) Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109.
 Porter (one of the authors from the Empire of Chance) with lots of context around Quetelet's role in shaping our thinking about data, people, and policy.
@@ -109,13 +90,7 @@ If you dig harder reading, get to know Desrosières:
 Desrosières, Alain. "Averages and the Realism of Aggregates" in The Politics of Large Numbers: A History of Statistical Reasoning. Cambridge, Mass.: Harvard University Press, 1998, ch 3.
 Desrosières on Galton through Durkheim.
 
-
-
-
-
 # Lecture 4 :  statecraft and quantitative racism
-
-
 
  
 
@@ -152,13 +127,7 @@ The origin of P values and t-tests.
 Rev. Genet. 35 (2001): 83-101.
 A scholarly engagement of Galton, his interests, and the consequences
 
-
-
-
-
 # Lecture 5 :  intelligence, causality, and policy
-
-
 
  
 
@@ -182,14 +151,7 @@ Spearman, Charles. ""General Intelligence," objectively determined and measured.
 
 3. Freedman, David. From association to causation : some remarks on the history of statistics. Journal de la société française de statistique, Volume 140 (1999) no. 3, pp. 5-32. http://www.numdam.org/item/JSFS_1999__140_3_5_0/ Freedman ( https://en.wikipedia.org/wiki/David_A._Freedman ) was a great statistician as well as expository and historian of statistics. He writes so well! In this piece please focus on the parts about Yule (Sec 4, pp 11-14) but really the whole thing is great and sets you up well for the next several weeks (and life in general!!!!!!!!!!!!!!!)
 
-
-
-
-
 # Lecture 6 :  data gets real: mathematical baptism
-
-
-
 
 This week we'll see the baptism of statistics by mathematicians, in the
 form a new field: "mathematical statistics". Intellectual
@@ -218,11 +180,7 @@ https://en.wikipedia.org/wiki/Karl_Pearson )
 
 - 6 real pages: Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294.
 
-
 # Lecture 7 :  WWII, dawn of digital computation
-
-
-
 
 context:
 
@@ -288,11 +246,7 @@ reveal the origin of modern data science --- applied computational statistics, d
 by concerns of a domain of application, including engineering concerns, rather than
 being driven by mathematical rigor or scientific hypotheses.
 
-
 # Lecture 8 :  birth and death of AI
-
-
-
 
 This week's reading is about another present-shaping, history-changing innovation from Alan Turing
 (in addition to computation itself): artificial intelligence.
@@ -401,15 +355,9 @@ https://en.wikipedia.org/wiki/Christopher_Strachey, whose whole life story is am
 Siobhan Roberts's piece in our local magazine
 https://www.newyorker.com/tech/annals-of-technology/christopher-stracheys-nineteen-fifties-love-machine
 
-
-
-
 # Lecture 9 :  big data, old school (1958-1980)
 
-
-
 It's time to get to know big data from a historical view. In our opening reading Hanna Wallach warned that big data is creepy because it's granular and because it's about *people*. This week's reading takes a historical look.
-
 
 1. Hans Peter Luhn. "A business intelligence system." IBM Journal of research and development 2, no. 4 (1958): 314-319.
 
@@ -455,13 +403,7 @@ Another creepy context is *health* data. This one touches directly
 on fair use and fair distribution of benefits by focusing on 
 the members of the Gila River Indian Community Reservation.
 
-
-
-
 # Lecture 10:  data science, 1962-2017
-
-
-
 
 The last several weeks were about how communities *other* than
 statisticians thought about data. (In fact, the last time
@@ -510,8 +452,6 @@ Professor Neff has a long history of understanding technology and scientific com
 
 # Lecture 11:  AI2.0
 
-
-
 for the triumphant rise of AI2.0:
 
 1. Jones, Matthew L. "Querying the Archive: Data Mining from Apriori to PageRank." Science in the Archives: Pasts, Presents, Futures (2017): 311.
@@ -555,7 +495,6 @@ by Radin a few weeks ago. Feel free to skip over the mathy bits.
 
 Cynthia Rudin "Please Stop Explaining Black Box Models for High Stakes Decisions." arXiv preprint arXiv:1811.10154 (2018)
 
-
 OPTIONAL:
 
 In addition to the problems raised by interpretability that
@@ -580,16 +519,11 @@ http://www.argmin.net/2017/12/11/alchemy-addendum/
 
 I think the above speak to Gina Neff's comment about "reflexive" data scientists!
 
-
-
 [1] https://en.wikipedia.org/wiki/Michael_I._Jordan
 
 [2] https://en.wikipedia.org/wiki/Tom_M._Mitchell
 
 # Lecture 12:  ethics
-
-
-
 
 The readings all semester, but particularly this week,
 point to the need to refine ethics and make it not just
@@ -619,9 +553,6 @@ https://www.recode.net/podcasts/2019/4/8/18299736/artificial-intelligence-ai-mer
 
 Just posted on Monday is a conversation with AI Now Institute [3] founders Kate Crawford [4] (whose piece with danah boyd appeared in the 1st week) and Meredith Whittaker [5]. You'll find that the issues in Salganik and this week's readings are at the fore.
 
-
-
-
 [1] https://en.wikipedia.org/wiki/Matthew_J._Salganik
 
 [2] https://en.wikipedia.org/wiki/Latanya_Sweeney
@@ -632,12 +563,7 @@ Just posted on Monday is a conversation with AI Now Institute [3] founders Kate 
 
 [5] https://en.wikipedia.org/wiki/Meredith_Whittaker
 
-
-
 # Lecture 13:  present problems: attention economy+VC=dumpsterfire
-
-
-
 
 Two weeks ago we caught up to the present, including AI + personal data; 
 this week we set a frame for thinking analytically about ethics.
@@ -669,7 +595,6 @@ Grimmelmann, James. "The platform is the message." Georgetown Law Technology Rev
 
 3b) short, with suggestions for solutions: "Yes, Big Platforms Could Change Their Business Models" By Zeynep Tufekci December 17, 2018 ( https://en.wikipedia.org/wiki/Zeynep_Tufekci )
 
-
 PS: Some optional extra readings if you're interested in more on any of the 3 subjects:
 
 ## On Advertising
@@ -692,9 +617,6 @@ https://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-a
 
 # Lecture 14:  future solutions 
 
-
-
-
 Lecture 13 was about problems: specifically about the volatile mixture of the advertising model, the venture model, and data. 
 Lecture 14 is about solutions. 
 
@@ -715,7 +637,6 @@ Corporate power: corporations compete with each other by
   1.1 using consumer protection as a competitive advantage
   1.2 "de-platforming" other companies to cast light on bad-for-user policies 
   1.3 in the case of press: reporting on bad behavior by other companies
-
 
 We've seen many examples of press (1.3) over the last few weeks;
 as an example of a brief analysis of the first of these (1.1), please
