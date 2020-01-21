@@ -29,7 +29,7 @@
 
 # Lab Notebooks (Jupyter)
 
-- Lab 1, 2019-01-24: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab01-20191024-UCI.ipynb) in Python, interrogating the UCI dataset
+- Lab 1, 2019-01-24: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab01-20200123-UCI.ipynb) in Python, interrogating the UCI dataset
 - Lab 2, 2019-01-31: [EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab02-20190131-UCI_EDA.ipynb) with the UCI dataset
 - Lab 3, 2019-02-07: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab03-20190207-Quetelet_GPA.ipynb) and GPAs
 - Lab 4, 2019-02-14: [Galton](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab04-20190214-Galton.ipynb)
