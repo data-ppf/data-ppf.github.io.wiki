@@ -29,9 +29,9 @@
 
 # Lab Notebooks (Jupyter)
 
-- Lab 1, 2019-01-24: [first steps](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) in Python, interrogating the UCI dataset
-- Lab 2, 2019-01-31: [EDA](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) with the UCI dataset
-- Lab 3, 2019-02-07: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) and GPAs
+- Lab 1, 2020-01-23: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab01-20200123-UCI.ipynb) in Python, interrogating the UCI dataset
+- Lab 2, 2020-01-30: [EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab02-20200130-UCI_EDA.ipynb) with the UCI dataset
+- Lab 3, 2020-02-06: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab03-20200206-Quetelet_GPA.ipynb) and GPAs
 - Lab 4, 2019-02-14: [Galton](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
 - Lab 5, 2019-02-21: statistics and society
   - [Yule](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) and spurious correlations
