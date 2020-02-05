@@ -1,3 +1,5 @@
+_students' questions on homeworks, grading, logistics, etc_
+
 1. When are homeworks, etc assigned and due?
 
 - Week 1: Lab 1
