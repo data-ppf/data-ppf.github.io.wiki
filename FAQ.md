@@ -42,9 +42,9 @@ _students' questions on homeworks, grading, logistics, etc_
 
 A logistical point:
 
-- if you have a "technical background" (e.g., CS), use the "nontechnical track" (e.g., 15 page final paper)
+- if you have a "technical background" (e.g., CS), you should do the "nontechnical track" (e.g., 15 page final paper and 3 problem sets)
 
-- if you have a "humanistic background" (e.g., English), use the "technical track" (e.g., 10 page final paper)
+- if you have a "humanistic background" (e.g., English), you should do the "technical track" (e.g., 10 page final paper and 5 problem sets)
 
 from the syllabus:
 
@@ -62,7 +62,6 @@ from the syllabus:
 > write a 10 pp paper on a topic of their choice
 
 > complete 5 problem sets, these problem sets will involve both computational work and writing work
-
 
 
 
