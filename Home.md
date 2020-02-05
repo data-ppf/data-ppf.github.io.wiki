@@ -3,6 +3,7 @@
 - [[Syllabus]]
 - [Slack](https://data-ppf.slack.com)
 - Partial [[timeline]]
+- Student [[FAQ]] (grading, logistics)
 
 # Lecture Notes 
 
