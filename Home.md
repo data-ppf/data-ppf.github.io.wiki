@@ -8,8 +8,8 @@
 
 (see [[Syllabus]] for overview of course)
 
-- [Lecture 1, 2019-01-22](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  intro to course
-- [Lecture 2, 2019-01-29](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  setting the stakes
+- [Lecture 1, 2020-01-21](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture01_2020-01-21_intro.pdf):  intro to course
+- [Lecture 2, 2020-01-28](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture02_2020-01-28_stakes.pdf):  setting the stakes
 - [Lecture 3, 2019-02-05](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  risk and social physics
 - [Lecture 4, 2019-02-12](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  statecraft and quantitative racism
 - [Lecture 5, 2019-02-19](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  intelligence, causality, and policy
