@@ -119,11 +119,9 @@ research of the late 19th c.
 
 OPTIONAL
 
-4) Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
-(1908), 1-25. (https://www.jstor.org/stable/2331554)
-The origin of P values and t-tests.
 
-5) Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann.
+
+4) Gillham, Nicholas. "Sir Francis Galton and the Birth of Eugenics." Ann.
 Rev. Genet. 35 (2001): 83-101.
 A scholarly engagement of Galton, his interests, and the consequences
 
@@ -179,6 +177,12 @@ https://en.wikipedia.org/wiki/Karl_Pearson )
 - 3 pages: Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," Journal of the Royal Statistical Society, B, 17: 204-207.
 
 - 6 real pages: Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294.
+
+## Optional:
+
+- Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
+(1908), 1-25. (https://www.jstor.org/stable/2331554)
+The origin of P values and t-tests.
 
 # Lecture 7 :  WWII, dawn of digital computation
 
