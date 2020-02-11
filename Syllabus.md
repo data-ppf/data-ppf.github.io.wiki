@@ -74,8 +74,9 @@ Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computation
  
 1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
 Politics of Large Numbers: A History of Statistical Reasoning.
-Cambridge, Mass.: Harvard University Press, 1998. 
-- excerpt on 'statistics' vs 'vulgar statistics', pp19-23 (top of 23)
+Cambridge, Mass.: Harvard University Press, 1998: 
+Excerpt on 'statistics' vs 'vulgar statistics', pp19-23 (top of 23)
+
 I have to warn you: Desrosières is not messing around. The book
 is a now-standard in the history of stats, but it's pretty 
 scholarly, i.e., dense. It's is so good though we had to assign it,
