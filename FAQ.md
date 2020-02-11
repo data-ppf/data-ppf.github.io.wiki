@@ -1,6 +1,6 @@
 _students' questions on homeworks, grading, logistics, etc_
 
-1. When are homeworks, etc assigned and due?
+# 1. When are homeworks, etc assigned and due?
 
 - Week 1: Lab 1
 - Week 2: Lab 2
@@ -38,7 +38,7 @@ _students' questions on homeworks, grading, logistics, etc_
 - Week 14 or 15 (TBD):
   -  Final paper due
 
-2. How do I decide which type of homework to do?
+# 2. How do I decide which type of homework to do?
 
 A logistical point:
 
@@ -66,6 +66,8 @@ from the syllabus:
 
 
 
-3. Where are the reading materials posted?
+# 3. Where are the reading materials posted?
 - On [Slack](https://data-ppf.slack.com/), under #readings
 
+# 4. When are observations from the reading due?
+- 11:59 pm NYC time Sunday before their lecture, via #discussion on Slack
