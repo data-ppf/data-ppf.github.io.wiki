@@ -72,23 +72,31 @@ Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computation
 # Lecture 3 :  risk and social physics
 
  
+1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
+Politics of Large Numbers: A History of Statistical Reasoning.
+Cambridge, Mass.: Harvard University Press, 1998. 
+- excerpt on 'statistics' vs 'vulgar statistics', pp19-23 (top of 23)
+I have to warn you: Desrosières is not messing around. The book
+is a now-standard in the history of stats, but it's pretty 
+scholarly, i.e., dense. It's is so good though we had to assign it,
+or at least the "Vulgar Statistics" and the Galton part of it (next week).
 
-1) Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance")
+2) Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance")
 8 very quick-moving and readable pages from a very quick-moving and readable book.
 
-2) Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109.
+3) Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109.
 Porter (one of the authors from the Empire of Chance) with lots of context around Quetelet's role in shaping our thinking about data, people, and policy.
 
-3) Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), 
+4) Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), 
 (full book available via https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf )
 A "game changer", one would now call it. Enjoy!
 
 OPTIONAL
 
-If you dig harder reading, get to know Desrosières:
+If you dig harder reading, get to know Desrosières even better:
 
 Desrosières, Alain. "Averages and the Realism of Aggregates" in The Politics of Large Numbers: A History of Statistical Reasoning. Cambridge, Mass.: Harvard University Press, 1998, ch 3.
-Desrosières on Galton through Durkheim.
+Desrosières on Quetelet, w/brief Durkheim.
 
 # Lecture 4 :  statecraft and quantitative racism
 
@@ -96,13 +104,9 @@ Desrosières on Galton through Durkheim.
 
 1) Desrosières, Alain. "Correlation and the Realism of Causes," in The
 Politics of Large Numbers: A History of Statistical Reasoning.
-Cambridge, Mass.: Harvard University Press, 1998. 
-- excerpt 1 on 'statistics' vs 'vulgar statistics', pp19-23 (top of 23)
-- excerpt from ch 4 on Galton, pp112-127
-I have to warn you: Desrosières is not messing around. The book
-is a now-standard in the history of stats, but it's pretty 
-scholarly, i.e., dense. Ch 4 is so good though we had to assign it,
-or at least the Galton part of it.
+Cambridge, Mass.: Harvard University Press, 1998:
+excerpt from ch 4 on Galton, pp112-127
+
 
 Great references as well, if you're inspired to dig in, please do enjoy!
 
