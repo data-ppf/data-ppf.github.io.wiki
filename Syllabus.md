@@ -154,6 +154,15 @@ Spearman, Charles. ""General Intelligence," objectively determined and measured.
 
 3. Freedman, David. From association to causation : some remarks on the history of statistics. Journal de la société française de statistique, Volume 140 (1999) no. 3, pp. 5-32. http://www.numdam.org/item/JSFS_1999__140_3_5_0/ Freedman ( https://en.wikipedia.org/wiki/David_A._Freedman ) was a great statistician as well as expository and historian of statistics. He writes so well! In this piece please focus on the parts about Yule (Sec 4, pp 11-14) but really the whole thing is great and sets you up well for the next several weeks (and life in general!!!!!!!!!!!!!!!)
 
+## Optional: Yule's actual paper
+
+Yule, G. (1899). An Investigation into the Causes of Changes in Pauperism in England, Chiefly During the Last Two Intercensal Decades (Part I.). Journal of the Royal Statistical Society, 62(2), 249-295. doi:10.2307/2979889 (or at least read footnote 25:  
+
+> Strictly, for " due to " read " associated with." Changes in proportion of old and in population were much the same in the two grouips in all cases. The assumption could not have been made, I imagine, had the kingdom been taken as
+a whole.
+
+)
+
 # Lecture 6 :  data gets real: mathematical baptism
 
 This week we'll see the baptism of statistics by mathematicians, in the
