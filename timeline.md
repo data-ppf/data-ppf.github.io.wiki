@@ -26,6 +26,8 @@
 - 1796-1874 [Quetelet](https://en.wikipedia.org/wiki/Adolphe_Quetelet)
 
 ## 1800
+- 1805 Legendre on [least squares](https://www.jstor.org/stable/2240811?seq=1#metadata_info_tab_contents) for orbits of comets
+- 1809 Gauss on [least squares](https://www.jstor.org/stable/2240811?seq=1#metadata_info_tab_contents) for "motion of the celestial bodies...around the Sun"
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
 - 1834 founding of the Statistical Society of London -> Royal Statistical Scociety
@@ -45,7 +47,7 @@
 - 1877 Galton's [On typical laws of heredity](http://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1877-roy-soc-typical-laws-heredity_1.htm)
 - 1885 Galton's *Regression towards Mediocrity in Hereditary Science* presented, September 10
 - 1888 Galton's “Co-relations and their Measurement, chiefly from Anthropometric Data.” December 5
-- 1890-1962 [R A Fisher](https://en.wikipedia.org/wiki/Ronald_Fisher)
+- 1890-1962 [Ronald A Fisher](https://en.wikipedia.org/wiki/Ronald_Fisher)
 - 1894-1981 [Jerzy Neyman](https://en.wikipedia.org/wiki/Jerzy_Neyman)
 - 1895-1980 [Egon Pearson](https://en.wikipedia.org/wiki/Egon_Pearson)
 - 1895 Yule's "On the Correlation of Total Pauperism with Proportion of Out-relief"
