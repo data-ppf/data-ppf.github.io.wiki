@@ -76,11 +76,11 @@ from the syllabus:
 
 Write either a:
 
-(1) 15 page double-spaced paper (if you’re on the more technical
-track, for people from less technical backgrounds) or a
+(1) 15 page double-spaced paper (if you’re on the less technical
+track, for people from more technical backgrounds) or a
 
-(2) 10 page double-spaced paper (if you’re on the less technical
-track, for people from more technical backgrounds)
+(2) 10 page double-spaced paper (if you’re on the more technical
+track, for people from less technical backgrounds)
 
 Discuss any question related to the themes of the course (broadly
 construed) and informed by
