@@ -165,38 +165,39 @@ a whole.
 
 # Lecture 6 :  data gets real: mathematical baptism
 
-This week we'll see the baptism of statistics by mathematicians, in the
-form a new field: "mathematical statistics". Intellectual
-descendants of Galton, Yule, and company feature prominently.
+Our reading for Tuesday 2020-02-25 moves from Spearman's mathematical
+definition of intelligence, and Yule's work implicitly applying 
+mathematical models to policy decisions, to an explicitly mathematical
+"baptism" of statistics, applied directly both to decisions and to
+defining what is true, what is proven, and what is "science."
 
-## secondary source:
+1) Box, Joan Fisher. “Guinness, Gosset, Fisher, and Small Samples.” Statistical Science 2, no. 1 (1987): 45–52.
 
-31 pages: sections 3.4 3.6 3.7 from "The Empire of Chance"
+[Joan](http://mathshistory.st-andrews.ac.uk/Extras/Fisher_Life.html) was one of Fisher's 6 children with Eileen Guinness. She married the statistician [George Box](https://en.wikipedia.org/wiki/George_E._P._Box), now most well known for the quip "All models are wrong, but some are useful.", which you should keep in mind while thinking about hypothesis testing. This brief piece gives context into Fisher's writing and his half-century fight with Neyman.
 
-## primary sources: 
+2) "The Controversy", 10 page excerpt from "The Empire of Chance", a secondary text you've already encountered (the book is a collaboration among the distinguished historians 
+John Beatty,
+Lorraine Daston,
+Gerd Gigerenzer,
+Lorenz Kruger,
+Theodore Porter, and
+Zeno Swijtink). This section makes clear the ideas and animus of the fight.
 
-after this please do briefly read the primary sources:
+Next, two documents from the two belligerents, summarizing the bitter mathbattle:
 
-- Fisher defining science:
-pp 1-26 of "The Design of Experiments", originally 1935, excerpt from a 1971 reprint ( see https://en.wikipedia.org/wiki/The_Design_of_Experiments ). According to the OED this introduced the term "null hypothesis." 
+3) [Fisher](https://en.wikipedia.org/wiki/Ronald_Fisher), R. A. "Scientific thought and the refinement of human reasoning." (1960)., also available online [here](https://digital.library.adelaide.edu.au/dspace/bitstream/2440/15278/1/282.pdf). 
 
-Then, copious tea-spilling between Fisher and adversaries:
-( https://en.wikipedia.org/wiki/Ronald_Fisher ) vs
-https://en.wikipedia.org/wiki/Jerzy_Neyman and
-https://en.wikipedia.org/wiki/Egon_Pearson (son of 
-https://en.wikipedia.org/wiki/Karl_Pearson )
+4)  [Neyman](https://en.wikipedia.org/wiki/Jerzy_Neyman), J. (1961). Silver jubilee of my dispute with Fisher, also available
+online [here](https://pdfs.semanticscholar.org/2e0d/d2cd1d9d41c9da636adfd1560ef5945b896f.pdf)   
 
-- 9 real pages: Fisher, R. A. (1955), "Statistical Methods and Scientific Induction". Journal of The Royal Statistical Society (B) 17: 69-78.
+optional: 
 
-- 3 pages: Pearson, E. S. (1955), "Statistical Concepts in Their Relation to Reality," Journal of the Royal Statistical Society, B, 17: 204-207.
+A special treat: a preprint
+"Inference Rituals: Algorithms and the History of Statistics"
+(i.e., please do not distribute)
+from [Chris Phillips](http://christopherjphillips.com/index.php), CMU's history department. Great summary with lots of citations.
 
-- 6 real pages: Neyman, J. (1956), "Note on an Article by Sir Ronald Fisher," Journal of the Royal Statistical Society. Series B (Methodological), 18: 288-294.
 
-## Optional:
-
-- Student (W. S. Gosset), "The Probable Error of a Mean," Biometrika, 6
-(1908), 1-25. (https://www.jstor.org/stable/2331554)
-The origin of P values and t-tests.
 
 # Lecture 7 :  WWII, dawn of digital computation
 
