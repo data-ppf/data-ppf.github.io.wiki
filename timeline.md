@@ -25,9 +25,13 @@
 - 1792-1793 [Condorcet](https://en.wikipedia.org/wiki/Marquis_de_Condorcet)
 - 1796-1874 [Quetelet](https://en.wikipedia.org/wiki/Adolphe_Quetelet)
 
+
+
+
 ## 1800
 - 1805 Legendre on [least squares](https://www.jstor.org/stable/2240811?seq=1#metadata_info_tab_contents) for orbits of comets
 - 1809 Gauss on [least squares](https://www.jstor.org/stable/2240811?seq=1#metadata_info_tab_contents) for "motion of the celestial bodies...around the Sun"
+- 1822-1884 Gregor [Mendel](https://en.wikipedia.org/wiki/Gregor_Mendel)
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
 - 1834 founding of the Statistical Society of London -> Royal Statistical Scociety
@@ -41,6 +45,7 @@
 - 1858-1869 Florence Nightingale's data visualizations 
 - 1859 Darwin's [Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
 - 1863-1945 [Charles Spearman](https://en.wikipedia.org/wiki/Charles_Spearman) (Rank correlation: 1904)
+- 1866 Publication of Mendel's [Experiments on Plant Hybridization](https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization)
 - 1869 Minard's Napoleon graph (Paris, November 20, 1869)
 - 1871-1951 [Udny Yule](https://en.wikipedia.org/wiki/Udny_Yule), Scottish statistician (multivariate regression: 1985)
 - 1876-1937 Student, aka William Sealy Gosset
