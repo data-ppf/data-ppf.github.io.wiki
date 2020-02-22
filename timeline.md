@@ -60,6 +60,8 @@
 
 ## 1900
 
+- 1902-1950 [Abraham Wald](https://en.wikipedia.org/wiki/Abraham_Wald) 
+- 1903-1987 [Andrey Kolmogorov](https://en.wikipedia.org/wiki/Andrey_Kolmogorov)
 - 1911 Pearson's [Grammar of Science](https://en.wikipedia.org/wiki/The_Grammar_of_Science), 3rd edition, discusses correlations
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
 - 1925 first edition of Fisher's [Statistical Methods for Research Workers](https://en.wikipedia.org/wiki/Statistical_Methods_for_Research_Workers)
