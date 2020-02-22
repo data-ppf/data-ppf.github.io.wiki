@@ -15,6 +15,7 @@
 
 
 ## 1700
+- 1701-1761 [Thomas Bayes](https://en.wikipedia.org/wiki/Thomas_Bayes)
 - 1710 Arbuthnot's *An Argument for Divine Providence Taken from the Constant Regularity Observed in the Birth of Both Sexes*
 - 1718 De Moivre's *Doctrine of Chances*
 - 1725 De Moivre's *Treatise of Annuities*
