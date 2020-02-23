@@ -6,37 +6,38 @@ _students' questions on homeworks, grading, logistics, etc_
 - Week 2: Lab 2
 - Week 3: Lab 3
 - Week 4: Lab 4, 
-  - HW 1 assigned (T)
+  + HW 1 assigned (T)
 - Week 5: Lab 5, 
-  -  HW 2 assigned (T)
-  -  HW 1 due (R)
+  + HW 2 assigned (T)
+  + HW 1 due (R)
 - Week 6: Lab 6, 
-  -  HW 1 graded, 
-  -  HW 3 assigned (T)
-  -  HW 2 due (R)
-  -  Op-Ed assigned (R)
-- Week 7: Lab 7, 
-  -  HW 2 graded, TBA
-  -  HW 3 due,  (R)
+  + HW 1 graded, 
+  + Op-Ed assigned (R)
+- Week 7: Lab 7,
+  + HW 2 due (T)
+  + HW 3 assigned (R) 
 - Week 8: Lab 8, 
-  -  Op-Ed Due (R)
-  -  HW 3 graded, TBA
+  + Op-Ed Due (R)
 - Week 9: Lab 9, 
-  -  HW 4 assigned (T), TBA
+  + HW 3 due,  (T)
+  + HW 2 graded
 - Week 10: Lab 10, 
-  -  HW 5 assigned (T)
-  -  HW 4 due (R)
 - Week 11: Lab 11, 
-  -  HW 4 graded, 
-  -  Op-Ed graded, 
-  -  HW 5 due (R) 
-  -  Final Paper assigned
+  + HW 3 graded
+  + HW 4 assigned (R) 
+  + Op-Ed graded, 
+  + Final Paper assigned
 - Week 12: Lab 12, 
-  -  HW 5 graded
+  + HW 5 assigned (R) 
 - Week 13: Lab 13, 
-  -  Google Form Feedback
+  + HW 4 due (T)
+  + Google Form Feedback
 - Week 14 or 15 (TBD):
-  -  Final paper due
+  + HW 5 due (T), Week 14
+  + Final paper due
+
+
+
 
 # 2. How do I decide which type of homework to do?
 
