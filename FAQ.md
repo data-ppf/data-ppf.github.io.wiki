@@ -2,40 +2,39 @@ _students' questions on homeworks, grading, logistics, etc_
 
 # 1. When are homeworks, etc assigned and due?
 
-- Week 1: Lab 1
-- Week 2: Lab 2
-- Week 3: Lab 3
-- Week 4: Lab 4, 
+- Week 1 (2020-01-21): Lab 1
+- Week 2 (2020-01-28): Lab 2
+- Week 3 (2020-02-04): Lab 3
+- Week 4 (2020-02-11): Lab 4, 
   + HW 1 assigned (T)
-- Week 5: Lab 5, 
+- Week 5 (2020-02-18): Lab 5, 
   + HW 2 assigned (T)
   + HW 1 due (R)
-- Week 6: Lab 6, 
+- Week 6 (2020-02-25): Lab 6, 
   + HW 1 graded, 
   + Op-Ed assigned (R)
-- Week 7: Lab 7,
+- Week 7 (2020-03-03): Lab 7,
   + HW 2 due (T)
   + HW 3 assigned (R) 
-- Week 8: Lab 8, 
+- Week 8 (2020-03-10): Lab 8, 
   + Op-Ed Due (R)
-- Week 9: Lab 9, 
+- Week 9 (2020-03-24): Lab 9, 
   + HW 3 due,  (T)
   + HW 2 graded
-- Week 10: Lab 10, 
-- Week 11: Lab 11, 
+- Week 10 (2020-03-31): Lab 10, 
+- Week 11 (2020-04-07): Lab 11, 
   + HW 3 graded
   + HW 4 assigned (R) 
   + Op-Ed graded, 
   + Final Paper assigned
-- Week 12: Lab 12, 
+- Week 12 (2020-04-14): Lab 12, 
   + HW 5 assigned (R) 
-- Week 13: Lab 13, 
+- Week 13 (2020-04-21): Lab 13, 
   + HW 4 due (T)
   + Google Form Feedback
 - Week 14 or 15 (TBD):
   + HW 5 due (T), Week 14
   + Final paper due
-
 
 
 
