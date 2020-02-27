@@ -210,11 +210,19 @@ This week we go somewhat back in time, from this week’s “bratty” mathbattl
    3) the focus on a job to be done (especially "decisions") rather than a scientific inquiry ("truth")
    4) the marked break-point in how we deal with data as it becomes a digital computation, with specialized hardware
 
+> McGrayne, Sharon Bertsch. The theory that would not die: how Bayes' rule cracked the enigma code, hunted down Russian submarines, & emerged triumphant from two centuries of controversy. Yale University Press, 2011.
+
 2) McGrayne doesn't go into much detail as to the technical matters -- what they actually did at Bletchley. For this, please read the first 11 pages of an unclassified report by the NSA.
+
+> Mowry, David P. German Cipher Machines of World War II: Description Based on Print Version Record. National Security Agency, Center for Cryptologic History, 2003.
 
 3) Mar Hicks has a great new book "Programmed Inequality" which you have hopefully heard of. She also has an article specifically about Bletchley and the dawn of computation. In this chapter please focus on pages 19-42.
 
+> Hicks, Marie. "War Machines: Women's Computing Work and the Underpinnings of the Data-Driven State, 1930–1946." (2017)
+
 4) The above give some view of the role of math, hardware, and physical labor at the UK dawn of digital computing -- which was computing with data! However this doesn't shed light on the "special relationship" between UK intelligence and US corporations -- the corporate contractors who participated in the early military-industrial complex. As we will see in the remaining weeks, these companies dominated what would become data science, particularly Bell Labs here in NYC (after the war Bell moved to NJ). In light of that please enjoy this breezy excerpt from Hodge's biography of Alan Turing. 
+
+> Hodges, Andrew. Alan Turing: The Enigma: The Enigma. Random House, 2012.
 
 While you're reading this, consider 
    1) the "scaling up" of computing with data
@@ -226,6 +234,9 @@ Modern day relevance:
 This is the birth of digital computation!! And computation -- including that driving the device on which you're reading these words -- was born of data; that is, the first arena of attack for building digital computers is breaking codes (data) using statistical methods (what we would now call a Bayesian inference problem), along with abundant "shoe leather" work (domain expertise). Completely breaking from the academic tribe setting the tone and values for making sense of the world through data, martial and industrial (as contractors to the military) concerns and skills are the primary movers at this point through present day. I claim that these readings reveal the origin of modern data science --- applied computational statistics, driven by concerns of a domain of application, including engineering concerns, rather than being driven by mathematical rigor or scientific hypotheses.
 
 Optional: Mar Hicks's chapter complements the great direct quotes which drive "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age”, Ch 1 of “Recoding Gender: Women’s Changing Participation in Computing” (2012) By Janet Abbate, a professor at Virgina Tech.
+
+> Abbate, Janet. Recoding gender: Women's changing participation in computing. MIT Press, 2012.
+  
 
 Of this, please focus on
 
@@ -239,7 +250,6 @@ While you're reading this, consider
     2) the biases about the different skills needed
     3) the marked break-point in how we deal with data as it becomes a digital
 computation, with specialized hardware
-
 
 # Lecture 8 :  birth and death of AI
 
