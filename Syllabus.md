@@ -256,10 +256,13 @@ computation, with specialized hardware
 This week's reading is about another present-shaping, history-changing innovation from Alan Turing
 (in addition to computation itself): artificial intelligence.
 
-The readings are organized chronologically rather than from secondary to primary,
-in part because the first -- Turing's 1950 work -- is so well-written and accessible.
+1) Secondary reading:
+Artificial Intelligence by Stephanie Dick
+https://hdsr.mitpress.mit.edu/pub/0aytgrau
 
-1) Alan Turing: "Computing machinery and intelligence"" Mind 59, no. 236 (1950): 433.
+Context, including the primary literature
+
+2) Alan Turing: "Computing machinery and intelligence"" Mind 59, no. 236 (1950): 433.
 ( https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence )
 In these few pages, Turing lays out a plan for what would later be called AI, and
 thinks through the necessary hardware, the computation, the capabilities, and
@@ -278,16 +281,6 @@ questions to ask yourself:
  - What was "the Turing test" initially? How did this relate to Turing's biography?
  - What objections did he expect against AI? Did he address them well?
  - Can you tell that there are multiple ways to achieve AI in this work?
-
-2) Pamela McCorduck (2009). Machines who think: A personal inquiry into the
-history and prospects of artificial intelligence. AK Peters/CRC Press.,
-Chapter 5, "The Dartmouth Conference".
-McCorduck is an unusual secondary source in that she knows personally almost all
-the people she writes about --
-unparalleled access to the minds and interests of the participants.
-
-questions to ask yourself:
- - What were the interests and goals of the participants?
 
 3) McCarthy, John, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.
 "A proposal for the Dartmouth summer research project on artificial intelligence, august 1955." (1955).
@@ -312,7 +305,7 @@ questions to ask yourself:
  - What parts relate to CS as a field?
  - Which goals have we not yet achieved?
 
-4) Professor Sir James Lighthill, FRS. "Artificial intelligence: a paper symposium. In: Science Research Council, 1973." (1974): 317-322.
+4)
 
 The backlash against AI -- sometimes called "the first AI winter" -- accelerated in the early 1970s.
 A well-documented example from the UK is "the Lighthill report".
@@ -327,23 +320,37 @@ please for Tuesday just read the report itself.
 A note: Don't expect it to make sense. It's a rant by someone who had been cramming on AI for 3 months
 before pontificating. He gets plenty wrong.
 
+Let's just read JCM's reaction, written in 1973 (though typeset in 2000; ignore the year):
+
+
 questions to ask yourself:
  - What did Lighthill get right? What did he get wrong?
  - How well do *you* think he argued against AI as a field?
 
 Optional extras for further reading
 
-5) Pamela McCorduck (2009). Machines who think:
-A personal inquiry into the history and prospects of artificial intelligence. AK Peters/CRC Press.,
-Chapter 9, "L’Affaire Dreyfus"
+5) Professor Sir James Lighthill, FRS. "Artificial intelligence: a paper symposium. In: Science Research Council, 1973." (1974): 317-322.
+
+6) The full debate
+Lighthill, J. "BBC TV–June 1973 ‘Debate at the Royal Institution" https://www.youtube.com/watch?v=03p2CADwGF8
+
+7) Pamela McCorduck (2009). Machines who think: A personal inquiry into the
+history and prospects of artificial intelligence. AK Peters/CRC Press.,
+
+a) Chapter 5, "The Dartmouth Conference".
+McCorduck is an unusual secondary source in that she knows personally almost all
+the people she writes about --
+unparalleled access to the minds and interests of the participants.
+
+questions to ask yourself:
+ - What were the interests and goals of the participants?
+
+b) Chapter 9, "L’Affaire Dreyfus"
 
 The backlash wasn't just in the UK, of course.
 A prominent example is the book
 Dreyfus, Hubert L. "What computers can't do." (1972),
 discussed at length by Pamela McCorduck.
-
-6) The full debate
-Lighthill, J. "BBC TV–June 1973 ‘Debate at the Royal Institution" https://www.youtube.com/watch?v=03p2CADwGF8
 
 References:
 
