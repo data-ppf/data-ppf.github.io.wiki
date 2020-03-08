@@ -75,7 +75,8 @@
 - 1948 [First](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2091872/) [randomized controlled trial](https://en.wikipedia.org/wiki/Randomized_controlled_trial)
 - 1950 [Turing Test](https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence)
 - 1952 Claude Shannon's Theseus (machine learning mouse)
-- 1956 Dartmouth Artificial Intelligence meeting
+- 1956 Dartmouth Artificial Intelligence meeting (proposed in 1955)
+- 1961-01-17 President Dwight D. Eisenhower warns U.S. citizens about the "military–industrial complex" in his farewell address.
 - 1962 Tukey's [FoDA](https://projecteuclid.org/euclid.aoms/1177704711)
 - 1964 [ALPAC](https://en.wikipedia.org/wiki/ALPAC) report in US (cf. AI Winter, US)
 - 1965 [Moore's law](https://drive.google.com/file/d/0By83v5TWkGjvQkpBcXJKT1I1TTA/view)
