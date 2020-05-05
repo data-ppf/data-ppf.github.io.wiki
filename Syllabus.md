@@ -677,3 +677,8 @@ If you'd like to know more about this, some optional readings:
 Finally, if you'd like to know more, I encourage you to read the rest of these papers rather than the briefings excerpts we assigned.
 
 We look forward to discussing these with you on Tuesday.
+
+
+# Prior years' syllabi
+
+[2019](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/afdcf321cebe8dd89b2ee2727e3314e8a963b25d)
