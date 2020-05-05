@@ -681,6 +681,6 @@ We look forward to discussing these with you on Tuesday.
 
 # Prior years' syllabi
 
-[2019](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/afdcf321cebe8dd89b2ee2727e3314e8a963b25d)
-[2018](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/ef12dda7fb1b7e6513bc87af28fc942a645e8a4f)
-[2017](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/d33ecbd1ff3ab8146aeb081139e37e8ac5238b77)
+- [2019](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/afdcf321cebe8dd89b2ee2727e3314e8a963b25d)
+- [2018](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/ef12dda7fb1b7e6513bc87af28fc942a645e8a4f)
+- [2017](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/d33ecbd1ff3ab8146aeb081139e37e8ac5238b77)
