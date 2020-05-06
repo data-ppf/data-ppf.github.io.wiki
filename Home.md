@@ -9,21 +9,20 @@
 
 (see [[Syllabus]] for overview of course)
 
-- [Lecture 1, 2020-01-21](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture01_2020-01-21_intro.pdf):  intro to course
-- [Lecture 2, 2020-01-28](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture02_2020-01-28_stakes.pdf):  setting the stakes
-- [Lecture 3, 2020-02-04](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture03_2020-02-04_society.pdf):  risk and social physics
-- [Lecture 4, 2019-02-12](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  statecraft and quantitative racism
-- [Lecture 5, 2019-02-19](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  intelligence, causality, and policy
-- [Lecture 6, 2019-02-26](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  data gets real: mathematical baptism
-- [Lecture 7, 2019-03-05](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  WWII, dawn of digital computation
-- [Lecture 8, 2019-03-12](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  birth and death of AI
-- [Lecture 9, 2019-03-26](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-- [Lecture 10, 2019-04-02](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  data science, 1962-2017
-- [Lecture 11, 2019-04-09](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  AI2.0
-- [Lecture 12, 2019-04-16](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  ethics
-- [Lecture 13, 2019-04-23](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  present problems: attention economy+VC=dumpsterfire
-- [Lecture 14, 2019-04-30](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null):  future solutions 
-
+- [Lecture  1, 2020-01-21](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture01_2020-01-21_intro.pdf):  intro to course
+- [Lecture  2, 2020-01-28](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture02_2020-01-28_stakes.pdf):  setting the stakes
+- [Lecture  3, 2020-02-04](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture03_2020-02-04_society.pdf):  risk and social physics
+- [Lecture  4, 2019-02-12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture04_2020-02-11_individuals.pdf):  statecraft and quantitative racism
+- [Lecture  5, 2019-02-19](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture05_2020-02-18_policy.pdf):  intelligence, causality, and policy
+- [Lecture  6, 2019-02-26](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture06_2020-02-25_math.pdf):  data gets real: mathematical baptism
+- [Lecture  7, 2019-03-05](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture07_2020-03-03_wwii.pdf):  WWII, dawn of digital computation
+- [Lecture  8, 2019-03-12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture08_2020-03-10_AI.pdf):  birth and death of AI
+- [Lecture  9, 2019-03-26](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture09_2020-03-24_bigdata.pdf):  big data, old school
+- [Lecture 10, 2019-04-02](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture10_2020-03-31_datascience.pdf):  data science, 1962-2017
+- [Lecture 11, 2019-04-09](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture11_2020-04-07_ML.pdf):  AI2.0
+- [Lecture 12, 2019-04-16](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture12_2020-04-14_ethics.pdf):  ethics 
+- [Lecture 13, 2019-04-23](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture13_2020-04-21_problems.pdf):  present problems: attention economy+VC=dumpsterfire
+- [Lecture 14, 2019-04-30](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture14_2020-04-28_solutions.pdf):  future solutions 
 
 
 
