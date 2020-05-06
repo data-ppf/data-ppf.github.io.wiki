@@ -41,7 +41,9 @@
 - Lab 7, 2020-03-05: [codebreaking at Bletchley](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab07-2020-Bletchley.ipynb): the first data science
 - Lab 8, 2020-03-12: eliminated owing to class cancellations            
 - Lab 9, 2020-03-28: [early supervised learning](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab09_2020-supervised_learning_from_perceptrons_to_trees.ipynb) from perceptrons to trees
-- Lab 10, 2020-04-04: [connectionism and ensembles](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_2020_Trees_and_Forests-Neurons_and_Networks_Covid_CTF.ipynb), random forests, neurons, and COVID common task frameworks along with [in-lab lecture on trees]()
+- Lab 10, 2020-04-04: [connectionism and ensembles](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_2020_Trees_and_Forests-Neurons_and_Networks_Covid_CTF.ipynb), random forests, neurons, and COVID common task frameworks along with 
+  + [in-lab lecture on trees](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lab10_trees.pdf)
+  + [in-lab lecture on reinforcement learning](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lab10aRL.pdf) and the "3 kinds" of machine learning
 - Lab 11, 2020-04-11: [ethics: justice](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11_2020-AI_ML_Fairness.ipynb) fairness, disparate impact, disparate treatment, and COMPAS
 - Lab 12, 2020-04-18: [ethics: rights](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12_2020-fairness_and_privacy.ipynb) and privacy
 - Lab 13, 2020-04-25: [problems](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab13_2020-transparency_and_thinkfluencing.ipynb), transparency and thinkfluencing
