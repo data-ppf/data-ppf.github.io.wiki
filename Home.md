@@ -27,30 +27,23 @@
 
 
 
-# Lab Notebooks (Jupyter)
+# Lab Notebooks (in Jupyter)
+                
+- Lab 1, 2020-01-23: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab01-2020-UCI.ipynb) in Python, interrogating the UCI dataset
+- Lab 2, 2020-01-30: [EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab02-2020-UCI_EDA.ipynb) with the UCI dataset
+- Lab 3, 2020-02-06: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab03-2020-Quetelet_GPA.ipynb) and GPAs
+- Lab 4, 2020-02-13: [Galton](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab04-2020-Galton.ipynb)
+- Lab 5, 2020-02-20: statistics and society             
+  - [Yule](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05a-2020-Yule.ipynb) and spurious correlations
+  - [Spearman's g-factor, PCA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05b-2020-PCA_iris.ipynb)
+  - [Simpson's paradox](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab05c-2020-Simpsons.ipynb)
+- Lab 6, 2020-02-27: [p-hacking](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab06-2020-p_hacking.ipynb) and R. A. Fisher's Statistical Methods for Research Workers, featuring 538's p-hacking 
+- Lab 7, 2020-03-05: [codebreaking at Bletchley](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab07-2020-Bletchley.ipynb): the first data science
+- Lab 8, 2020-03-12: eliminated owing to class cancellations            
+- Lab 9, 2020-03-28: [early supervised learning](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab09_2020-supervised_learning_from_perceptrons_to_trees.ipynb) from perceptrons to trees
+- Lab 10, 2020-04-04: [connectionism and ensembles](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab10_2020_Trees_and_Forests-Neurons_and_Networks_Covid_CTF.ipynb), random forests, neurons, and COVID common task frameworks along with [in-lab lecture on trees]()
+- Lab 11, 2020-04-11: [ethics: justice](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab11_2020-AI_ML_Fairness.ipynb) fairness, disparate impact, disparate treatment, and COMPAS
+- Lab 12, 2020-04-18: [ethics: rights](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab12_2020-fairness_and_privacy.ipynb) and privacy
+- Lab 13, 2020-04-25: [problems](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab13_2020-transparency_and_thinkfluencing.ipynb), transparency and thinkfluencing
+- Lab 14, 2020-05-02: [solutions](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab14_2020-the_future_Data_in_the_time_of_COVID.ipynb), the future, including data in the time of COVID
 
-- Lab 1, 2020-01-23: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab01-20200123-UCI.ipynb) in Python, interrogating the UCI dataset
-- Lab 2, 2020-01-30: [EDA](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab02-20200130-UCI_EDA.ipynb) with the UCI dataset
-- Lab 3, 2020-02-06: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/blob/master/labs/Lab03-20200206-Quetelet_GPA.ipynb) and GPAs
-- Lab 4, 2019-02-14: [Galton](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-- Lab 5, 2019-02-21: statistics and society
-  - [Yule](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) and spurious correlations
-  - [Spearman's g-factor, PCA](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-  - [Simpson's paradox](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-  - [PCA with social data](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-- Lab 6, 2019-02-28: [p-hacking](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) and R. A. Fisher's Statistical Methods for Research Workers, fearing 538's p-hacking 
-- Lab 7, 2019-03-07: [codebreaking at Bletchley](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null): the first data science
-- Lab 8, 2019-03-14: AI 1.0
-  - [Expert systems](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-  - [Perceptron](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-- Lab 9, 2019-03-28: [databases and recommendation systems](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) featuring the Netflix Prize story
-- Lab 10, 2019-04-04: [trees](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null), along with [in-lab lecture on trees](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-- Lab 11, 2019-04-11:
-  - [interactive: 3 types of machine learning](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) (unsupervised, supervised, and reinforcement learning) along with [in-lab lecture](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) 
-  - [Text data](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-  - [Fairness, accountability, transparency, part I](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) disparate impact, disparate treatment, and COMPAS
-- Lab 12, 2019-04-18: normative and technical approaches to defining and defending privacy
-  - [our own database of ruin](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null): constructing and de-identifying
-  - [Fairness, accountability, transparency, part II](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null) featuring ToS/EULAs
-- Lab 13, 2019-04-25: [problems](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
-- Lab 14, 2019-05-02: [solutions](https://github.com/data-ppf/data-ppf.github.io/wiki/-dev-null)
