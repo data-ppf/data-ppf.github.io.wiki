@@ -9,21 +9,20 @@
 
 (see [[Syllabus]] for overview of course)
 
-- [Lecture  1, 2020-01-21](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture01_2020-01-21_intro.pdf):  intro to course
-- [Lecture  2, 2020-01-28](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture02_2020-01-28_stakes.pdf):  setting the stakes
-- [Lecture  3, 2020-02-04](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture03_2020-02-04_society.pdf):  risk and social physics
-- [Lecture  4, 2019-02-12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture04_2020-02-11_individuals.pdf):  statecraft and quantitative racism
-- [Lecture  5, 2019-02-19](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture05_2020-02-18_policy.pdf):  intelligence, causality, and policy
-- [Lecture  6, 2019-02-26](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture06_2020-02-25_math.pdf):  data gets real: mathematical baptism
-- [Lecture  7, 2019-03-05](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture07_2020-03-03_wwii.pdf):  WWII, dawn of digital computation
-- [Lecture  8, 2019-03-12](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture08_2020-03-10_AI.pdf):  birth and death of AI
-- [Lecture  9, 2019-03-26](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture09_2020-03-24_bigdata.pdf):  big data, old school
-- [Lecture 10, 2019-04-02](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture10_2020-03-31_datascience.pdf):  data science, 1962-2017
-- [Lecture 11, 2019-04-09](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture11_2020-04-07_ML.pdf):  AI2.0
-- [Lecture 12, 2019-04-16](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture12_2020-04-14_ethics.pdf):  ethics 
-- [Lecture 13, 2019-04-23](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture13_2020-04-21_problems.pdf):  present problems: attention economy+VC=dumpsterfire
-- [Lecture 14, 2019-04-30](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture14_2020-04-28_solutions.pdf):  future solutions 
-
+- [Lecture 1, 2020-01-21](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture01_2020-01-21_intro.pdf):  intro to course
+- [Lecture 2, 2020-01-28](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture02_2020-01-28_stakes.pdf):  setting the stakes
+- [Lecture 3, 2020-02-04](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture03_2020-02-04_society.pdf):  risk and social physics
+- [Lecture 4, 2020-02-11](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture04_2020-02-11_individuals.pdf):  statecraft and quantitative racism
+- [Lecture 5, 2020-02-18](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture05_2020-02-18_policy.pdf):  intelligence, causality, and policy
+- [Lecture 6, 2020-02-25](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture06_2020-02-25_math.pdf):  data gets real: mathematical baptism
+- [Lecture 7, 2020-03-03](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture07_2020-03-03_wwii.pdf):  WWII, dawn of digital computation
+- [Lecture 8, 2020-03-10](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture08_2020-03-10_AI.pdf):  birth and death of AI
+- [Lecture 9, 2020-03-24](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture09_2020-03-24_bigdata.pdf):  big data, old school (1958-1980)
+- [Lecture 10, 2020-03-31](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture10_2020-03-31_datascience.pdf):  data science, 1962-2017
+- [Lecture 11, 2020-04-07](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture11_2020-04-07_ML.pdf):  AI2.0
+- [Lecture 12, 2020-04-14](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture12_2020-04-14_ethics.pdf):  ethics
+- [Lecture 13, 2020-04-21](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture13_2020-04-21_problems.pdf):  present problems: attention economy+VC=dumpsterfire
+- [Lecture 14, 2020-04-28](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2020/Lecture14_2020-04-28_solutions.pdf):  future solutions 
 
 
 
