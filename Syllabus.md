@@ -479,7 +479,7 @@ Within this long article please focus on the 1st two sections:
 - Prologue: You Are What You Have Read
 - Part I: Learning Machine
 
-3. As we mentioned in lab, deep pushes to an extreme the tension between performance and interpretability. As one deep expert put to me years ago "I am anti-interpretability! I think it is a distraction!".  This has consequences for real-world problems, particularly for automated decision systems. For that reason, machine learning researcher Cynthia Rudin warns us asks us please to "[Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead](https://www.nature.com/articles/s42256-019-0048-x)."
+3. As we mentioned in lab, deep pushes to an extreme the tension between performance and interpretability. As one deep expert put to me years ago "I am anti-interpretability! I think it is a distraction!".  This has consequences for real-world problems, particularly for automated decision systems. For that reason, machine learning researcher Cynthia Rudin asks us please to "[Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead.](https://www.nature.com/articles/s42256-019-0048-x)"
 
 4. The technical field of fairness gained great attention from a particular journalistic piece about machine learning + bias called "machine bias". This piece will set us up nicely for understanding ethics: https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
 
@@ -612,7 +612,7 @@ We'll start with how corporate powers are responding to the growing narrative dr
 1. The first is a piece by two technologists, specifically computer scientists who recently written a book on how to make algorithms more ethical.  This short piece argues that the solution to our problems should come from technical fixes, rather than from immediate regulations.
   
   + title: Ethical algorithm design should guide technology regulation
-  + authors: Michael Kearns and Aaron RothMonday, 
+  + authors: Michael Kearns and Aaron Roth, 
   + date: January 13, 2020
   + URL: https://www.brookings.edu/research/ethical-algorithm-design-should-guide-technology-regulation/
 
@@ -651,7 +651,7 @@ Finally, let's return to the subject of people power. Of course there are many f
 
 (Since this week is about contests of power, it's in some ways not surprising that this week we have two different pieces that are from the context of law.)
 
-  + title: Employees as Regulat ees as Regulators: The New Private Ordering in High dering in High Technology Companies 
+  + title: Employees as Regulators: The New Private Ordering in High Technology Companies 
   + author: Jennifer S. Fan 
   + date: January 09, 2020
   + URL: https://dc.law.utah.edu/ulr/vol2019/iss5/2/
@@ -677,10 +677,3 @@ If you'd like to know more about this, some optional readings:
 Finally, if you'd like to know more, I encourage you to read the rest of these papers rather than the briefings excerpts we assigned.
 
 We look forward to discussing these with you on Tuesday.
-
-
-# Prior years' syllabi
-
-- [2019](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/afdcf321cebe8dd89b2ee2727e3314e8a963b25d)
-- [2018](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/ef12dda7fb1b7e6513bc87af28fc942a645e8a4f)
-- [2017](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/d33ecbd1ff3ab8146aeb081139e37e8ac5238b77)
