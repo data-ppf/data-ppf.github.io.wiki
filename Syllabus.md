@@ -479,7 +479,7 @@ Within this long article please focus on the 1st two sections:
 - Prologue: You Are What You Have Read
 - Part I: Learning Machine
 
-3. As we mentioned in lab, deep pushes to an extreme the tension between performance and interpretability. As one deep expert put to me years ago "I am anti-interpretability! I think it is a distraction!".  This has consequences for real-world problems, particularly for automated decision systems. For that reason, machine learning researcher Cynthia Warns us asks us please to "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead."
+3. As we mentioned in lab, deep pushes to an extreme the tension between performance and interpretability. As one deep expert put to me years ago "I am anti-interpretability! I think it is a distraction!".  This has consequences for real-world problems, particularly for automated decision systems. For that reason, machine learning researcher Cynthia Rudin warns us asks us please to "[Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead](https://www.nature.com/articles/s42256-019-0048-x)."
 
 4. The technical field of fairness gained great attention from a particular journalistic piece about machine learning + bias called "machine bias". This piece will set us up nicely for understanding ethics: https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
 
