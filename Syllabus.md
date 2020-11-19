@@ -51,7 +51,6 @@ Tentative and subject to change
 (See [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf))
 
 
-
 # Lecture 2 :  setting the stakes
 
 Lecture 1 was an overview of the class, with some setting of stakes;
@@ -677,3 +676,10 @@ If you'd like to know more about this, some optional readings:
 Finally, if you'd like to know more, I encourage you to read the rest of these papers rather than the briefings excerpts we assigned.
 
 We look forward to discussing these with you on Tuesday.
+
+
+# Prior years' syllabi
+
+- [2019](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/afdcf321cebe8dd89b2ee2727e3314e8a963b25d)
+- [2018](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/ef12dda7fb1b7e6513bc87af28fc942a645e8a4f)
+- [2017](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/d33ecbd1ff3ab8146aeb081139e37e8ac5238b77)
