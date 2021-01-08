@@ -28,11 +28,11 @@ All students will be required to:
 - respond to readings each week on Slack (15%)
 - write one 750 word op-ed on the ethics and practice of using data by midterm (15%)
 
-Students will be assigned, typically based on their major, into one of two tracks. Students with less technical majors will do more technical work, including problem sets; students with more technical background will do more humanistic work, including longer writing assignments. Students for which there is ambiguity are encouraged to clarify with instructors and TAs before the 1st assignment is due.
+Students will be assigned, typically based on their major, into one of two tracks. Students with *less* technical majors will do *more* technical work, including problem sets; students with *more* technical background will do *more* humanistic work, including longer writing assignments. Students for which there is ambiguity are encouraged to clarify with instructors and TAs before the 1st assignment is due.
 
 a) more technical background track (60%)
 
-- pursue a semester long project culminating in a 15pp paper and any associated code 
+- write a 15 pp paper on a topic of their choice
 
 - complete 3 problem sets
 
@@ -48,10 +48,14 @@ Tentative and subject to change
 
 # Lecture 1 :  intro to course
 
+2021-01-12
+
 (See [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf))
 
 
 # Lecture 2 :  setting the stakes
+
+2021-01-19
 
 Lecture 1 was an overview of the class, with some setting of stakes;
 for Lecture 2 we'll dive in to some examples of writing which has
@@ -77,6 +81,8 @@ Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computation
 
 # Lecture 3 :  risk and social physics
 
+2021-01-26
+
 Lecture 3 is on risk and "social physics"
 
 This week we start the "historical" view, centered
@@ -100,7 +106,7 @@ If you dig harder reading, get to know Desrosières:
 
 # Lecture 4 :  statecraft and quantitative racism
 
-our reading for Tuesday 2020-02-11 is:
+2021-02-02
 
 1. Desrosières, Alain. "Correlation and the Realism of Causes," in The
 Politics of Large Numbers: A History of Statistical Reasoning.
@@ -136,8 +142,9 @@ A scholarly engagement of Galton, his interests, and the consequences
 
 # Lecture 5 :  intelligence, causality, and policy
 
+2021-02-09 
 
-our reading for Tuesday 2020-02-18 moves from Galton to
+we moves from Galton to
 intelligence, with direct policy implications:
 
 1. Gould, Stephen Jay. The mismeasure of man. WW Norton & Company, 1996. ONLY pp: 280-2, 286-288, 291-302, 347-350. This is Gould's treatment of Spearman, plus a 3-page addendum about a late 20th century revival, but minus two mathy bits (which is why I list the pages in 4 chunks).
@@ -163,11 +170,11 @@ for more.
 
 )
 
-
 # Lecture 6 :  data gets real: mathematical baptism
 
+2020-02-16
 
-our reading for Tuesday 2020-02-25 moves from Spearman's mathematical
+We  moves from Spearman's mathematical
 definition of intelligence, and Yule's work implicitly applying 
 mathematical models to policy decisions, to an explicitly mathematical
 "baptism" of statistics, applied directly both to decisions and to
@@ -201,7 +208,7 @@ from [Chris Phillips](http://christopherjphillips.com/index.php), CMU's history 
 
 # Lecture 7 :  WWII, dawn of digital computation
 
-readings for Tuesday 2020-03-03:
+2021-02-23
 
 context:
 
@@ -252,6 +259,8 @@ While you're reading this, consider
 computation, with specialized hardware
 
 # Lecture 8 :  birth and death of AI
+
+2020-02-09
 
 This week's reading is about another present-shaping, history-changing innovation from Alan Turing
 (in addition to computation itself): artificial intelligence.
@@ -373,6 +382,8 @@ https://www.newyorker.com/tech/annals-of-technology/christopher-stracheys-ninete
 
 # Lecture 9 :  big data, old school (1958-1980)
 
+2021-03-16
+
 The first birth and burial of AI was last week.  Next week it's time to get to know "big data" from a historical view. In our opening reading, Hanna Wallach warned that big data is creepy because it's granular and because it's about *people*. This week's reading takes a historical look.
 
 Our readings are
@@ -445,6 +456,8 @@ Is it a description? A prediction?  A prescription?
 
 # Lecture 10:  data science, 1962-2017
 
+2021-03-23
+
 The last several weeks were about how communities *other* than statisticians thought about data. (In fact, the last time we read from or about statisticians was in February!). We traced the military-crypto-computational effort (March 2), the cognitive-computational birth of AI (March 12), and the government-industrial birth of big data (March 26). This week is about the reaction of industrial statisticians to big data and computation, and traces the origin of 'data science' both as a term and a mindset.
 
 1.  David Donoho "50 years of data science." Journal of Computational and Graphical Statistics 26, no. 4 (2017): 745-766. 
@@ -466,6 +479,7 @@ Professor Neff has a long history of understanding technology and scientific com
 
 # Lecture 11:  AI2.0
 
+2021-03-30
 
 Two weeks ago we learned AI; last week we understood the privatization of big data; this week we understood "Data Science" and its tensions. Next week we encounter AI2.0, i.e., "Machine Learning".
 
@@ -492,6 +506,8 @@ Deep learning has also been critiqued by some heretical machine learning researc
 
 
 # Lecture 12:  ethics
+
+2021-04-06:
 
 With last week's readings we've brought ourselves from data's past to data's present.
 It's time for us in our remaining weeks to think about the data's future,
@@ -532,6 +548,8 @@ We've mentioned Professor Latanya Sweeney [2] several times in class, e.g., when
 [2] https://en.wikipedia.org/wiki/Latanya_Sweeney
 
 # Lecture 13:  present problems: attention economy+VC=dumpsterfire
+
+2021-04-13
 
 Two weeks ago we caught up to the present, including AI + personal data; 
 this week we set a frame for thinking analytically about ethics.
@@ -589,6 +607,8 @@ Great book fro Anna Lee Saxenian ( https://en.wikipedia.org/wiki/AnnaLee_Saxenia
 https://datascience.columbia.edu/ethical-principles-okrs-and-kpis-what-youtube-and-facebook-could-learn-tukey
 
 # Lecture 14:  future solutions 
+
+2021-04-15
 
 This is our last week; as such, these are our last readings. 
 
