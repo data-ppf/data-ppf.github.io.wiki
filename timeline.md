@@ -7,12 +7,13 @@
 - 1620-1674 [Graunt](https://en.wikipedia.org/wiki/John_Graunt)
 - 1629-1695 [Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens)
 - 1642-1727 [Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
+- 1646-1716 [Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz)
+- 1655-1705 [Jacob Bernoulli](https://en.wikipedia.org/wiki/Jacob_Bernoulli) (of the distribution; see also [family](https://en.wikipedia.org/wiki/Bernoulli_family))
 - 1657 Huygens's *De radiociniis in ludo aleae*
 - 1663 Graunt's *Natural and Political Observations Made upon the Bills of Mortality*
 - 1671 De Witt's 1st (unimplemented) mathematical annuity scheme, following Huygens
 - 1687 Newton's [Principia](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
 - 1693 Edmund Halley's mortality table
-- TK: Jakob Bernoulli, Nicholas Bernoulli, De Moivre, Fermat
 
 
 ## 1700
@@ -25,10 +26,10 @@
 - 1766-1834 [Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
 - 1770 first usage of "statistics...the political arrangement of all the modern states of the known world."
 - 1777-1855 [Gauss](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss)
+- 1781-1840 [Poisson](https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson)
 - 1792-1793 [Condorcet](https://en.wikipedia.org/wiki/Marquis_de_Condorcet)
 - 1794 Founding of [École Polytechnique](https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique#History)
 - 1796-1874 [Quetelet](https://en.wikipedia.org/wiki/Adolphe_Quetelet)
-
 
 
 
