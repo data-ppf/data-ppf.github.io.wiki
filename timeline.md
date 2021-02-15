@@ -6,6 +6,7 @@
 - 1623-1662 [Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal)
 - 1620-1674 [Graunt](https://en.wikipedia.org/wiki/John_Graunt)
 - 1629-1695 [Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens)
+- 1642-1727 [Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
 - 1657 Huygens's *De radiociniis in ludo aleae*
 - 1663 Graunt's *Natural and Political Observations Made upon the Bills of Mortality*
 - 1671 De Witt's 1st (unimplemented) mathematical annuity scheme, following Huygens
@@ -19,11 +20,13 @@
 - 1710 Arbuthnot's *An Argument for Divine Providence Taken from the Constant Regularity Observed in the Birth of Both Sexes*
 - 1718 De Moivre's *Doctrine of Chances*
 - 1725 De Moivre's *Treatise of Annuities*
+- 1734 Founding of [University of Göttingen](https://en.wikipedia.org/wiki/University_of_G%C3%B6ttingen)
 - 1749–1827 [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 - 1766-1834 [Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
 - 1770 first usage of "statistics...the political arrangement of all the modern states of the known world."
 - 1777-1855 [Gauss](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss)
 - 1792-1793 [Condorcet](https://en.wikipedia.org/wiki/Marquis_de_Condorcet)
+- 1794 Founding of [École Polytechnique](https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique#History)
 - 1796-1874 [Quetelet](https://en.wikipedia.org/wiki/Adolphe_Quetelet)
 
 
@@ -35,6 +38,7 @@
 - 1822-1884 Gregor [Mendel](https://en.wikipedia.org/wiki/Gregor_Mendel)
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
+- 1831 founding of the [British Association for the Advancement of Science](https://en.wikipedia.org/wiki/British_Science_Association)
 - 1834 founding of the Statistical Society of London -> Royal Statistical Scociety
 - 1835 Quetelet's *Treatise on Man*, book: "Essay on Social Physics: Man and the Development of his Faculties,"
 - 1837 Transactions of the Statistical Society of London
