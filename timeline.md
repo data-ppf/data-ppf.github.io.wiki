@@ -18,12 +18,14 @@
 
 ## 1700
 - 1701-1761 [Thomas Bayes](https://en.wikipedia.org/wiki/Thomas_Bayes)
+- 1707-1783 [Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)
 - 1710 Arbuthnot's *An Argument for Divine Providence Taken from the Constant Regularity Observed in the Birth of Both Sexes*
 - 1718 De Moivre's *Doctrine of Chances*
 - 1725 De Moivre's *Treatise of Annuities*
 - 1734 Founding of [University of Göttingen](https://en.wikipedia.org/wiki/University_of_G%C3%B6ttingen)
 - 1749–1827 [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace)
 - 1766-1834 [Malthus](https://en.wikipedia.org/wiki/Thomas_Robert_Malthus)
+- 1768-1830 [Fourier](https://en.wikipedia.org/wiki/Joseph_Fourier)
 - 1770 first usage of "statistics...the political arrangement of all the modern states of the known world."
 - 1777-1855 [Gauss](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss)
 - 1781-1840 [Poisson](https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson)
@@ -36,6 +38,8 @@
 ## 1800
 - 1805 Legendre on [least squares](https://www.jstor.org/stable/2240811?seq=1#metadata_info_tab_contents) for orbits of comets
 - 1809 Gauss on [least squares](https://www.jstor.org/stable/2240811?seq=1#metadata_info_tab_contents) for "motion of the celestial bodies...around the Sun"
+- 1812 [Poisson Equation](https://en.wikipedia.org/wiki/Poisson%27s_equation)
+- 1822 Fourier's [Analytic Theory of Heat](https://en.wikipedia.org/wiki/Joseph_Fourier#The_Analytic_Theory_of_Heat)
 - 1822-1884 Gregor [Mendel](https://en.wikipedia.org/wiki/Gregor_Mendel)
 - 1822-1911 [Galton](https://en.wikipedia.org/wiki/Francis_Galton)
 - 1824-1880 [Broca](https://en.wikipedia.org/wiki/Paul_Broca)
