@@ -76,7 +76,9 @@
 - 1903-1987 [Andrey Kolmogorov](https://en.wikipedia.org/wiki/Andrey_Kolmogorov)
 - 1911 Pearson's [Grammar of Science](https://en.wikipedia.org/wiki/The_Grammar_of_Science), 3rd edition, discusses correlations
 - 1915-2000 [Tukey](https://en.wikipedia.org/wiki/John_Tukey)
+- 1916-2001 [Shannon](https://en.wikipedia.org/wiki/Claude_Shannon)
 - 1925 first edition of Fisher's [Statistical Methods for Research Workers](https://en.wikipedia.org/wiki/Statistical_Methods_for_Research_Workers)
+- 1927-2011 [John McCarthy](https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist))
 - 1932-1972 [Tuskegee](https://en.wikipedia.org/wiki/Tuskegee_syphilis_experiment), led to research ethics standardizations
 - 1936 [Church and Turing](https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis)
 - 1939-07-25 Polish cryptologists disclose the bombe to French and British
