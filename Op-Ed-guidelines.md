@@ -1,28 +1,19 @@
-We encourage you to discuss the final paper with your TA, and we encourage you to do it sooner rather than later. It will be due Thursday, April 21, 2022 at 11:59pm NYC time.
 
 
-Here are the guidelines:
+We ask you to consider any issues/problems/challenges/ethical questions concerning data’s use and misuse, its effects, or misunderstandings surrounding quantification, data and statistics.  Your op-ed is due on Thursday, March 17th, by 11:59 pm NYC time.  Op-eds submitted after the deadline will be penalized 5% per day.  Please email your op-ed as a .docx document to your assigned TA by the deadline. 
 
-Write
+Your op-ed needs to make a strong argument and defend it—you are not to write a long New Yorker piece that will amble to a conclusion (maybe). Because an op-ed is short, every word counts. Be incisive and concise, insightful and interesting, persuasive and thoughtful. Imagine you’re writing it for an “educated general” audience: such possible venues could include The New York Times, Slate, etc.
 
-- 15 page double-spaced paper (if you're coming more from a tech background and doing 3 HWs) OR a 
-- 10 page double-spaced paper (if you're on more from a humanities background and doing 5 HWs ) 
+It must be no more than 750 words. Papers longer than this will be penalized at the grader’s discretion.
 
-discussing any question related to the themes of the course, broadly construed, 
-  and informed by our class discussions and/or materials from prior weeks as is appropriate.
-The paper could be a development of your op-ed in a more academic direction, 
-  or a development of one of your reading responses into a more formal research paper, 
-  or a new idea or intervention you wish to examine based on your own expertise, 
-  interests, and course concerns.
-Every paper should blend the more technical and the more humanistic sides of the course 
-  so it should not take the form of a technical report.
-The paper should have a *clearly developed argument of your own,* 
-  and not only summarize other people's arguments.
-Feel free to draw on the readings we assigned, 
-  those listed as optional, 
-  and other similar readings you find via your own research.
-Write assuming a more sophisticated audience than for your op-ed, 
-  but don't assume readers will be familiar with technical jargon--explain it.
-*Your paper must include at least 3 scholarly references.*  
-You should include references in a citation system you find most comfortable 
-  (MLA, Chicago, APA, etc.).
+You are strongly encouraged to visit TA’s office hours to discuss possible op-ed topics and arguments.
+
+See below for the rubric:
+
+- Thesis: The introduction contains a clearly identifiable thesis, the argument tying the piece together. It should explain the importance of the topic.  (And your op-ed in general should at least briefly address possible counter-arguments) 
+
+- Structure: Each “body” paragraph is organized around a claim with transitions between each paragraph. 
+
+- Evidence and Citations: Each paragraph offers appropriate evidence in support of the general claim. This evidence is adequately discussed and cited. MLA format. Should contain some connection to our class readings. While one doesn’t usually provide citations in this genre, for the purposes of this assignment for our class, you must cite your sources. Please use MLA citations with endnotes or footnotes. 
+
+- Grammar, Editing, Formatting: The paper is easy to read, contains few errors, and is properly formatted. 750 words. Imagine you’re writing it for an “educated general” audience: such possible venues could include The New York Times, Slate, etc. 
