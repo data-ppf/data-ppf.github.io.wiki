@@ -42,6 +42,14 @@ b) more humanistic background track (60%)
 
 - complete 5 problem sets, these problem sets will involve both computational work and writing work
 
+Tentative schedule for homeworks:
+
+- hw1: jan 28->feb 11
+- hw2: feb 11->feb 25
+- hw3: feb 25->mar 18
+- hw4: mar 18->apr 01
+- hw5: apr 01->apr 15
+
 # Syllabus 
 
 Tentative and subject to change
