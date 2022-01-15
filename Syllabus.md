@@ -32,13 +32,13 @@ Students will be assigned, typically based on their major, into one of two track
 
 a) more technical background track (60%)
 
-- write a 15 pp paper on a topic of their choice
+- write a 15 pp [paper](https://github.com/data-ppf/data-ppf.github.io/wiki/Final-paper-guidelines) on a topic of their choice
 
 - complete 3 problem sets
 
 b) more humanistic background track (60%)
 
-- write a 10 pp paper on a topic of their choice
+- write a 10 pp [paper](https://github.com/data-ppf/data-ppf.github.io/wiki/Final-paper-guidelines) on a topic of their choice
 
 - complete 5 problem sets, these problem sets will involve both computational work and writing work
 
