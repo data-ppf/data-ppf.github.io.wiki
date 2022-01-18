@@ -25,8 +25,8 @@ While introducing students to recent trends in the computational exploration of 
 All students will be required to:
 
 - participate in laboratory hours including posting to Slack as assigned during class (10%)
-- respond to readings each week on Slack (15%)
-- write one 750 word [op-ed](https://github.com/data-ppf/data-ppf.github.io/wiki/Op-Ed-guidelines) on the ethics and practice of using data by midterm (15%)
+- respond to readings each week on Slack (10%)
+- write one 750 word [op-ed](https://github.com/data-ppf/data-ppf.github.io/wiki/Op-Ed-guidelines) on the ethics and practice of using data by midterm (20%)
 
 Students will be assigned, typically based on their major, into one of two tracks. Students with *less* technical majors will do *more* technical work, including problem sets; students with *more* technical background will do *more* humanistic work, including longer writing assignments. Students for which there is ambiguity are encouraged to clarify with instructors and TAs before the 1st assignment is due.
 
