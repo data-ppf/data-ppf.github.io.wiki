@@ -46,8 +46,8 @@ Tentative schedule for homeworks:
 
 - hw1: assigned feb 04, due 11:59 pm NYC time on feb 18
 - hw2: assigned feb 18, due 11:59 pm NYC time on mar 04
-- hw3: assigned mar 04, due 11:59 pm NYC time on mar 18
-- hw4: assigned mar 18, due 11:59 pm NYC time on apr 01
+- hw3: assigned mar 04, due 11:59 pm NYC time on mar 21
+- hw4: assigned mar 21, due 11:59 pm NYC time on apr 01
 - hw5: assigned apr 01, due 11:59 pm NYC time on apr 15
 
 
