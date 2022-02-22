@@ -26,25 +26,23 @@
 
 
 
-# Lab Notebooks (in Jupyter)
+# Lab Notebooks (in Colab)
                 
-- Lab 1, 2020-01-23: [first steps](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab01-2020-UCI.ipynb) in Python, interrogating the UCI dataset
-- Lab 2, 2020-01-30: [EDA](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab02-2020-UCI_EDA.ipynb) with the UCI dataset
-- Lab 3, 2020-02-06: [Quetelet](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab03-2020-Quetelet_GPA.ipynb) and GPAs
-- Lab 4, 2020-02-13: [Galton](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab04-2020-Galton.ipynb)
-- Lab 5, 2020-02-20: statistics and society             
-  - [Yule](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab05a-2020-Yule.ipynb) and spurious correlations
-  - [Spearman's g-factor, PCA](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab05b-2020-PCA_iris.ipynb)
-  - [Simpson's paradox](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab05c-2020-Simpsons.ipynb)
-- Lab 6, 2020-02-27: [p-hacking](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab06-2020-p_hacking.ipynb) and R. A. Fisher's Statistical Methods for Research Workers, featuring 538's p-hacking 
-- Lab 7, 2020-03-05: [codebreaking at Bletchley](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab07-2020-Bletchley.ipynb): the first data science
-- Lab 8, 2020-03-12: eliminated owing to class cancellations            
-- Lab 9, 2020-03-28: [early supervised learning](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab09_2020-supervised_learning_from_perceptrons_to_trees.ipynb) from perceptrons to trees
-- Lab 10, 2020-04-04: [connectionism and ensembles](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab10_2020_Trees_and_Forests-Neurons_and_Networks_Covid_CTF.ipynb), random forests, neurons, and COVID common task frameworks along with 
+- Lab 1, 2021-01-14: [first steps](https://colab.research.google.com/drive/1ZzOHhTDAbqrwBO1WBnzRKSBYUM4uzHrw?usp=sharing) in Python, interrogating the UCI dataset
+- Lab 2, 2020-01-21: [EDA](https://colab.research.google.com/drive/1fO_qP2gFk_hVyHsbwvZugOZkK5-kC3nI?usp=sharing) with the UCI dataset
+- Lab 3, 2021-01-28: [Quetelet](https://colab.research.google.com/drive/11v0PG4UHJ8fs5Hnu5GAJK3i_zfaH58vz?usp=sharing) and GPAs
+- Lab 4, 2021-02-04: [Galton](https://colab.research.google.com/drive/1C7MGZICTLIcqHk0-ygjFNx92-c3w5O4V?usp=sharing)
+- Lab 5, 2021-02-11: [statistics and society](https://colab.research.google.com/drive/1oENwgUPCDJDbtm5lORvPq6r6YVn6AJ4H?usp=sharing)             
+  - Yule and spurious correlations
+  - Spearman's g-factor, PCA
+  - Simpson's paradox
+- Lab 6, 2021-02-18: [p-hacking](https://colab.research.google.com/drive/1A2gbIVDATi5NE_TcqQqeiGWh0pV91SnW?usp=sharing) and R. A. Fisher's Statistical Methods for Research Workers, featuring 538's p-hacking 
+- Lab 7, 2021-02-25: [codebreaking at Bletchley](https://colab.research.google.com/drive/1PJEfMoFRXTn-4leFi6xrrBKAPZSODe2F?usp=sharing): the first data science
+- Lab 8, 2021-03-11: [perceptrons](https://colab.research.google.com/drive/1xb4hyk0G_kDyqZrXjLU4M6ToTuzf5crr?usp=sharing), AI without ML         
+- Lab 9, 2021-03-18: [early supervised learning](https://colab.research.google.com/drive/1WNckEiZMgB3X5ZNsvx6FIjuayFaySxUY?usp=sharing) from perceptrons to trees
+- Lab 10, 2021-03-25: [connectionism and ensembles](https://colab.research.google.com/drive/14BULW3knUO_TovUnbJXYl2bcli7xqPlQ?usp=sharing), random forests, neurons, and COVID common task frameworks along with 
   + [in-lab lecture on trees](https://github.com/data-ppf/data-ppf.github.io/blob/main/doc/Lab10_trees.pdf)
   + [in-lab lecture on reinforcement learning](https://github.com/data-ppf/data-ppf.github.io/blob/main/doc/Lab10aRL.pdf) and the "3 kinds" of machine learning
-- Lab 11, 2020-04-11: [ethics: justice](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab11_2020-AI_ML_Fairness.ipynb) fairness, disparate impact, disparate treatment, and COMPAS
-- Lab 12, 2020-04-18: [ethics: rights](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab12_2020-fairness_and_privacy.ipynb) and privacy
-- Lab 13, 2020-04-25: [problems](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab13_2020-transparency_and_thinkfluencing.ipynb), transparency and thinkfluencing
-- Lab 14, 2020-05-02: [solutions](https://github.com/data-ppf/data-ppf.github.io/blob/main/labs/Lab14_2020-the_future_Data_in_the_time_of_COVID.ipynb), the future, including data in the time of COVID
+- Lab 11, 2021-04-01: [ethics: justice](https://colab.research.google.com/drive/1IL-LrgMa_7QXsvzsawiTIy94Cn9QKeBR?usp=sharing) fairness, disparate impact, disparate treatment, and COMPAS
+- Lab 12, 2021-04-08: [ethics: rights](https://colab.research.google.com/drive/1z-FMfUowKCvfo1RPX0eZGrKuyxQy0L5N?usp=sharing) and privacy
 
