@@ -34,7 +34,7 @@ a) more technical background track (60%)
 
 - write a 15 pp [paper](https://github.com/data-ppf/data-ppf.github.io/wiki/Final-paper-guidelines) on a topic of their choice
 
-- complete 3 problem sets
+- complete 3 problem sets (i.e., the last 3 problem sets, #3, #4, and #5)
 
 b) more humanistic background track (60%)
 
