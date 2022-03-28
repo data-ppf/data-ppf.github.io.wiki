@@ -78,11 +78,11 @@ of a reality shaped by data-empowered algorithms:
  
 3. 14 very readable pages from 2014 by Zeynep Tufekci on tech & politics.
 This will wrap up our "setting the stakes" readings 
-on our data-driven present.
+on our data-driven present. Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics." First Monday 19, no. 7 (2014). Available via https://firstmonday.org/ojs/index.php/fm/article/view/4901/4097.
 
 - https://en.wikipedia.org/wiki/Zeynep_Tufekci
 
-Tufekci, Zeynep. "Engineering the public: Big data, surveillance and computational politics." First Monday 19, no. 7 (2014).
+
 # Lecture 3 : risk and social physics
 
 This week we start the "historical" view, centered
@@ -473,7 +473,7 @@ Is it a description? A prediction?  A prescription?
 Joanna Radin. "“Digital Natives”: How Medical and Indigenous Histories Matter for Big Data." Osiris 32, no. 1 (2017): 43-64.
 
 Another creepy context is *health* data, which is dominating the current news cycle and will likely continue to do so. This article touches directly on the ethics of justice --- e.g., fair use and fair distribution of benefits --- by focusing on the members of the Gila River Indian Community Reservation.  
-# Lecture 11:  AI2.0
+# Lecture 10:  AI2.0
 
 Two weeks ago we learned AI; last week we understood the privatization of big data; Next week we’ll encounter a democratization of machine learning and data analysis under the name “Data Science”, and its tensions. This week we encounter AI2.0, i.e., “Machine Learning”.
 
@@ -495,7 +495,7 @@ Within this long article please focus on the 1st two sections:
 4. A historical overview of ML written by one of its practitioners is Chapter 29 of Lars Nilsson’s “The Quest for Artificial Intelligence”. In a few pages he covers a lot of ground with different techniques of ML as understood, pre-Deep. He starts with an observation about the rise in sheer abundance of data available, a point we made last week.
 
 5. Machine Learning brought together ideas from statistical decision theory, “pattern recognition” (mostly people coming from Electrical Engineering backgrounds), and computer science. However, building on last week’s lecture on the rise of bid data, it also brought together people from the database, “data mining” and “knowledge discovery” communities. A great piece on that topics is this 2017 “Mining the Archive” from our own Professor Matt Jones.
-# data science, 1962-2017
+# Lecture 11: Data science, 1962-2017
 
 The last several weeks were about ways WWII and its aftermath directly impacted our world in data: artificial intelligence, the rise of big data, and the statistical approach now known as machine learning, which builds on that data. This week is about the broader community -- not just researchers -- and traces the origin of 'data science' both as a term and a mindset.
 
@@ -528,7 +528,7 @@ https://hdsr.mitpress.mit.edu/pub/d9j96ne4/release/2
 - pdf http://pages.stat.wisc.edu/~wahba/binyu.on.datascience.pdf
 - video https://www.youtube.com/watch?v=92OjsYQJC1U
 
-# Lecture :  ethics
+# Lecture 12:  Ethics
 
 With last week's readings we've brought ourselves from data's past to data's present.
 It's time for us in our remaining weeks to think about the data's future,
@@ -562,7 +562,7 @@ We've mentioned Professor Latanya Sweeney [2] several times in class, e.g., when
 [1] https://en.wikipedia.org/wiki/Matthew_J._Salganik
 
 [2] https://en.wikipedia.org/wiki/Latanya_Sweeney
-# Lecture 13:  present problems: attention economy+VC=dumpsterfire
+# Lecture 13:  Present problems: attention economy+VC=dumpsterfire
 
 This is the last week of the class; however we will have 2 lectures
 this week: one on problems, and one on solutions. 
@@ -636,7 +636,7 @@ Richard Serra and Carlotta Schoolman. Television Delivers People. Castelli-Sonna
 - Video: http://www.vdb.org/titles/television-delivers-people
 - Transcript: https://www.persee.fr/doc/comm_0588-8018_1988_num_48_1_2857
 This is the earliest reference I know of to "you are the product".
-# Lecture 14:  future solutions
+# Lecture 14:  Future solutions
 
 This is our last lecture; as such, these are our last readings. Note: many of you will find the readings very helpful for your final papers!
 
