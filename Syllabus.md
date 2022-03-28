@@ -142,7 +142,7 @@ research of the late 19th c.
 # Lecture 5 :  intelligence, causality, and policy
 
 
-our reading for Tuesday 2021-02-09 moves from Galton's pondering
+our reading for Tuesday moves from Galton's pondering
 of proxies for "greatness" to direct attempts to define, quantify,
 and rank intelligence, with direct policy implications:
 
@@ -182,7 +182,7 @@ For more info https://en.wikipedia.org/wiki/Superior:_The_Return_of_Race_Science
 For more info https://en.wikipedia.org/wiki/Khalil_Gibran_Muhammad
 # Lecture 6 :  data gets real: mathematical baptism
 
-our reading for Tuesday 2021-02-16 moves from Spearman's mathematical
+our reading for Tuesday  moves from Spearman's mathematical
 definition of intelligence, and Yule's work implicitly applying 
 mathematical models to policy decisions, to an explicitly mathematical
 "baptism" of statistics, applied directly both to decisions and to
@@ -527,7 +527,8 @@ https://hdsr.mitpress.mit.edu/pub/d9j96ne4/release/2
 - html https://imstat.org/2014/10/01/ims-presidential-address-let-us-own-data-science/
 - pdf http://pages.stat.wisc.edu/~wahba/binyu.on.datascience.pdf
 - video https://www.youtube.com/watch?v=92OjsYQJC1U
-# Lecture 2021-04-06:  ethics
+
+# Lecture :  ethics
 
 With last week's readings we've brought ourselves from data's past to data's present.
 It's time for us in our remaining weeks to think about the data's future,
