@@ -91,29 +91,38 @@ one primary text and two secondary texts. (We'll also
 have one optional text from Florence David which is encouraged!)
 
 ## Readings:
+1) Ch 3 of our book draft: please send feedback! Comments, questions, suggestions welcome!
 
-1) Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 8 very quick-moving and readable pages from a very quick-moving and readable book.
-
-2) Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109. Porter (one of the authors from the Empire of Chance) with lots of context around Quetelet's role in shaping our thinking about data, people, and policy.
+2) Gigerenzer, Gerd, ed. The Empire of Chance: How Probability Changed Science and Everyday Life. Ideas in Context. Cambridge: Cambridge University Press, 1989, Section 1.6 ("Risk and Insurance") 8 very quick-moving and readable pages from a very quick-moving and readable book.
 
 3) Quetelet, Adolphe “Preface” and “Introductory,” A Treatise on Man (1842), (full book available via https://ia801409.us.archive.org/27/items/treatiseonmandev00quet/treatiseonmandev00quet_bw.pdf ) A "game changer", one would now call it. Enjoy!
 
 ## Optional:
 
-We're assigning this not as optional because it's not great -- it is great!!! -- but because it's long.
+We're assigning this not as optional because it's not great -- it is great!!! -- but because there’s no clear “best” part of them which means they’re a bit long in total:
 
-David, F. N. (1980). Adolphe Quetelet: Prophet of the New Statistics (No. CU-SL-80-02-ONR). CALIFORNIA UNIV BERKELEY STATISTICAL LAB. available via https://apps.dtic.mil/dtic/tr/fulltext/u2/a084771.pdf
+4) Porter, Theodore. The Rise of Statistical Thinking, 1820-1900 (Princeton, N.J.: Princeton University Press, 1986), chap. 2 (40-70) + 100-109. Porter (one of the authors from the Empire of Chance) with lots of context around Quetelet's role in shaping our thinking about data, people, and policy.
+
+5) David, F. N. (1980). Adolphe Quetelet: Prophet of the New Statistics (No. CU-SL-80-02-ONR). CALIFORNIA UNIV BERKELEY STATISTICAL LAB. available via https://apps.dtic.mil/dtic/tr/fulltext/u2/a084771.pdf
 
 Florence Nightingale David ( https://en.wikipedia.org/wiki/Florence_Nightingale_David ) is amazing, a great statistician and a great writer. Very funny and sardonic. Please do at least skim this one for secondary and historical look at Quetelet by a statistician. We'll talk more about her later this term.
 # Lecture 4 :  statecraft and quantitative racism
 
 ## Readings:
 
-1. Desrosières, Alain. "Correlation and the Realism of Causes," in The
-Politics of Large Numbers: A History of Statistical Reasoning.
-Cambridge, Mass.: Harvard University Press, 1998. 
+1. Ch3 of book draft “the statistics of the deviant” (25pp)
 
-- excerpt 1 on 'statistics' vs 'vulgar statistics', pp19-23 (top of 23)
+2. Stephen J. Gould, Mismeasure of Man, ch. 3
+Gould brings a sword in this chapter. Great stuff. 
+Opens with a bang, doesn't let up for 40 pages.
+Warning that he deals head on with the racism of quantitative
+research of the late 19th c.
+
+## Optional but highly encouraged:
+
+3. Desrosières, Alain. "Correlation and the Realism of Causes," in The
+Politics of Large Numbers: A History of Statistical Reasoning.
+Cambridge, Mass.: Harvard University Press, 1998.
 
 - excerpt from ch 4 on Galton, pp112-127
 
@@ -124,21 +133,14 @@ or at least the Galton part of it.
 
 Great references as well, if you're inspired to dig in, please do enjoy!
 
-2. Galton, Francis. “Typical Laws of Heredity,” Royal Institution of Great
-Britain. Notices of the Proceedings at the Meetings of the Members 8
-(February 16, 1877): 282ff.
-
-Primary text.
-
-3. Stephen J. Gould, Mismeasure of Man, ch. 3
-Gould brings a sword in this chapter. Great stuff. 
-Opens with a bang, doesn't let up for 40 pages.
-Warning that he deals head on with the racism of quantitative
-research of the late 19th c.
-
-## Optional:
-
 4. Ch 5 of Nancy Stepan. The idea of race in science: Great Britian, 1800–1960. London: Macmillan, 1982. (Excerpt): Galton and racism in more context
+
+5. From Galton:
+“Regression Towards Mediocrity in Hereditary Stature”. The Journal of the Anthropological Institute of Great Britain and Ireland. 15: 246–263. 1886. doi:10.2307/2841583. JSTOR 2841583.
+There are many Galton papers we could assign and if you’re interested
+please do check out some of his other primary references!!!!!!!!!
+
+
 # Lecture 5 :  intelligence, causality, and policy
 
 
@@ -148,7 +150,9 @@ and rank intelligence, with direct policy implications:
 
 ## Readings:
 
-1. Gould, Stephen Jay. The mismeasure of man. WW Norton & Company, 1996. ONLY pp: 280-2, 286-288, 291-302, 347-350. This is Gould's treatment of Spearman, plus a 3-page addendum about a late 20th century revival, but minus two mathy bits (which is why I list the pages in 4 chunks).
+1. Ch 4 of the book
+
+2. Gould, Stephen Jay. The mismeasure of man. WW Norton & Company, 1996. ONLY pp: 280-2, 286-288, 291-302, 347-350. This is Gould's treatment of Spearman, plus a 3-page addendum about a late 20th century revival, but minus two mathy bits (which is why I list the pages in 4 chunks).
 
 Spearman invented PCA in order to come up with a single number representing "general intelligence". If of interest, see:
 
@@ -158,14 +162,13 @@ Spearman invented PCA in order to come up with a single number representing "gen
 
 for more.
 
-2. pp 272-277 ONLY of: Spearman, Charles. ""General Intelligence," objectively determined and measured." The American Journal of Psychology 15, no. 2 (1904): 201-292, ( available at https://web.archive.org/web/20140407100036/http://www.psych.umn.edu/faculty/waller/classes/FA2010/Readings/Spearman1904.pdf )
-
-3. Freedman, David. From association to causation : some remarks on the history of statistics. Journal de la société française de statistique, Volume 140 (1999) no. 3, pp. 5-32. http://www.numdam.org/item/JSFS_1999__140_3_5_0/ Freedman ( https://en.wikipedia.org/wiki/David_A._Freedman ) was a great statistician as well as expository and historian of statistics. He writes so well! In this piece please focus on the parts about Yule (Sec 4, pp 11-14) but really the whole thing is great and sets you up well for the next several weeks (and life in general!!!!!!!!!!!!!!!)
+3. pp 272-277 ONLY of: Spearman, Charles. ""General Intelligence," objectively determined and measured." The American Journal of Psychology 15, no. 2 (1904): 201-292, ( available at https://web.archive.org/web/20140407100036/http://www.psych.umn.edu/faculty/waller/classes/FA2010/Readings/Spearman1904.pdf )
 
 ## Optional: 
 
+4. Freedman, David. From association to causation : some remarks on the history of statistics. Journal de la société française de statistique, Volume 140 (1999) no. 3, pp. 5-32. http://www.numdam.org/item/JSFS_1999__140_3_5_0/ Freedman ( https://en.wikipedia.org/wiki/David_A._Freedman ) was a great statistician as well as expository and historian of statistics. He writes so well! In this piece please focus on the parts about Yule (Sec 4, pp 11-14) but really the whole thing is great and sets you up well for the next several weeks (and life in general!!!!!!!!!!!!!!!)
 
-4.  Yule's actual paper: Yule, G. (1899). An Investigation into the Causes of Changes in Pauperism in England, Chiefly During the Last Two Intercensal Decades (Part I.). Journal of the Royal Statistical Society, 62(2), 249-295. doi:10.2307/2979889 
+5.  Yule's actual paper: Yule, G. (1899). An Investigation into the Causes of Changes in Pauperism in England, Chiefly During the Last Two Intercensal Decades (Part I.). Journal of the Royal Statistical Society, 62(2), 249-295. doi:10.2307/2979889 
 
 (or at least read footnote 25: 
 
@@ -173,11 +176,11 @@ for more.
 
 )
 
-5. Our reading of Gould, from 1996, might give you the impression that reifying IQ was a problem 25 years ago but is all better now. It's not. A scholarly, contemporary, historically-informed look at this among other current problems of data and race is Angela Saini's 2019 work Superior: The Return of Race Science. Optional reading for this lecture is Ch 5.
+6. Our reading of Gould, from 1996, might give you the impression that reifying IQ was a problem 25 years ago but is all better now. It's not. A scholarly, contemporary, historically-informed look at this among other current problems of data and race is Angela Saini's 2019 work Superior: The Return of Race Science. Optional reading for this lecture is Ch 5.
 
 For more info https://en.wikipedia.org/wiki/Superior:_The_Return_of_Race_Science
 
-6. Whereas British statisticians focused on issues of class, Statisticians in post reconstruction America went to work documenting deep divides between the races, providing empirical grounds for the world of Jim Crow. Figures such as Du Bois carefully tore apart their claims to scientific exactitude. For more on this please see Ch 2 of Muhammad, Khalil Gibran. The condemnation of Blackness: Race, crime, and the making of modern urban America, with a new preface. Harvard University Press, 2019.
+7. Whereas British statisticians focused on issues of class, Statisticians in post reconstruction America went to work documenting deep divides between the races, providing empirical grounds for the world of Jim Crow. Figures such as Du Bois carefully tore apart their claims to scientific exactitude. For more on this please see Ch 2 of Muhammad, Khalil Gibran. The condemnation of Blackness: Race, crime, and the making of modern urban America, with a new preface. Harvard University Press, 2019.
 
 For more info https://en.wikipedia.org/wiki/Khalil_Gibran_Muhammad
 # Lecture 6 :  data gets real: mathematical baptism
@@ -190,17 +193,10 @@ defining what is true, what is proven, and what is "science."
 
 ## Readings:
 
-1. Box, Joan Fisher. “Guinness, Gosset, Fisher, and Small Samples.” Statistical Science 2, no. 1 (1987): 45–52.
+1. The Book, Ch 5 “Chapter 5: data’s mathematical baptism”
 
-[Joan](http://mathshistory.st-andrews.ac.uk/Extras/Fisher_Life.html) was one of Fisher's 6 children with Eileen Guinness. She married the statistician [George Box](https://en.wikipedia.org/wiki/George_E._P._Box), now most well known for the quip "All models are wrong, but some are useful.", which you should keep in mind while thinking about hypothesis testing. This brief piece gives context into Fisher's writing and his half-century fight with Neyman.
-
-2. "The Controversy", 10 page excerpt from "The Empire of Chance", a secondary text you've already encountered (the book is a collaboration among the distinguished historians 
-John Beatty,
-Lorraine Daston,
-Gerd Gigerenzer,
-Lorenz Kruger,
-Theodore Porter, and
-Zeno Swijtink). This section makes clear the ideas and animus of the fight.
+2. “Surrogate Science: The Idol of a Universal
+Method for Scientific Inference” (2015) about the mathbattle between Fisher and Neyman. I’m a huge fan of Gerd Gigerenzer ( https://en.wikipedia.org/wiki/Gerd_Gigerenzer ); over the years we have assigned many parts of his book Empire of Chance. This is a review article from not so many years ago; to be clear he’s written many times in many ways on this topic, so there are many such reviews by Gerd we could have chosen, all with slightly differing emphases.
 
 Next, two documents from the two belligerents, summarizing the bitter mathbattle:
 
@@ -211,7 +207,11 @@ online [here](https://pdfs.semanticscholar.org/2e0d/d2cd1d9d41c9da636adfd1560ef5
 
 ## Optional:
 
-A special treat: a preprint
+5. Box, Joan Fisher. “Guinness, Gosset, Fisher, and Small Samples.” Statistical Science 2, no. 1 (1987): 45–52.
+
+[Joan](http://mathshistory.st-andrews.ac.uk/Extras/Fisher_Life.html) was one of Fisher's 6 children with Eileen Guinness. She married the statistician [George Box](https://en.wikipedia.org/wiki/George_E._P._Box), now most well known for the quip "All models are wrong, but some are useful.", which you should keep in mind while thinking about hypothesis testing. This brief piece gives context into Fisher's writing and his half-century fight with Neyman.
+
+6. A special treat: a preprint
 "Inference Rituals: Algorithms and the History of Statistics"
 (i.e., please do not distribute)
 from [Chris Phillips](http://christopherjphillips.com/index.php), CMU's history department. Great summary with lots of citations.
@@ -229,8 +229,9 @@ statistics at Bletchley park during WWII.
 This is the birth of digital computation!! And computation -- including that driving the device on which you're reading these words -- was born of data; that is, the first arena of attack for building digital computers is breaking codes (data) using statistical methods (what we would now call a Bayesian inference problem), along with abundant "shoe leather" work (domain expertise). Completely breaking from the academic tribe setting the tone and values for making sense of the world through data, martial and industrial (as contractors to the military) concerns and skills are the primary movers at this point through present day. I claim that these readings reveal the origin of modern data science --- applied computational statistics, driven by concerns of a domain of application, including engineering concerns, rather than being driven by mathematical rigor or scientific hypotheses.
 
 ## Readings:
+1. Ch 6 of The Book: “data at war”
 
-1. We’ll open this week with “Bayes goes to War”, part of Ch 4 of “The Theory That Would Not Die” (2011), a popular book written by the science writer Sharon Bertsch McGrayne.  (please also read the 2-page dessert, ch 5) While you're reading this, consider 
+2. “Bayes goes to War”, part of Ch 4 of “The Theory That Would Not Die” (2011), a popular book written by the science writer Sharon Bertsch McGrayne.  (please also read the 2-page dessert, ch 5) While you're reading this, consider 
  
   - the scientific and intellectual networks the characters came from: computing was another "trading zone", bringing together  hardware engineers and mathematicians, but no statisticians. The vigorous academic debate we saw raging in "mathematical statistics" 1935-1960 is absent from the dawn of computing with data
   - the role of hardware and physical labor vs. mathematics and philosophy, different from prior authors
@@ -243,7 +244,7 @@ McGrayne covers only briefly two things that are going to be important:
 
 To that end, let's read
 
-2. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age”, Ch 1 of “Recoding Gender: Women’s Changing Participation in Computing” (2012) By Janet Abbate, a professor at Virgina Tech.
+3. "Breaking Codes and Finding Trajectories: Women at the Dawn of the Digital Age”, Ch 1 of “Recoding Gender: Women’s Changing Participation in Computing” (2012) By Janet Abbate, a professor at Virgina Tech.
 
 Of this, please focus on
 
@@ -259,7 +260,12 @@ While you're reading this, consider
 - the marked break-point in how we deal with data as it becomes a digital
 computation, with specialized hardware
 
-3. The above give some view of the role of math, hardware, and physical labor at the UK dawn of digital computing -- which was computing with data! However this doesn't shed light on the "special relationship" between UK intelligence and US corporations -- the corporate contractors who participated in the early military-industrial complex. As we will see in the remaining weeks, these companies dominated what would become data science, particularly Bell Labs here in NYC (after the war Bell moved to NJ). In light of that please enjoy this breezy excerpt from Hodge's biography of Alan Turing. 
+## Modern day relevance:
+This is the birth of digital computation!! And computation -- including that driving the device on which you’re reading these words -- was born of data; that is, the first arena of attack for building digital computers is breaking codes (data) using statistical methods (what we would now call a Bayesian inference problem), along with abundant “shoe leather” work (domain expertise). Completely breaking from the academic tribe setting the tone and values for making sense of the world through data, martial and industrial (as contractors to the military) concerns and skills are the primary movers at this point through present day. I claim that these readings reveal the origin of modern data science --- applied computational statistics, driven by concerns of a domain of application, including engineering concerns, rather than being driven by mathematical rigor or scientific hypotheses.
+
+## Optional:
+
+4. The above give some view of the role of math, hardware, and physical labor at the UK dawn of digital computing -- which was computing with data! However this doesn't shed light on the "special relationship" between UK intelligence and US corporations -- the corporate contractors who participated in the early military-industrial complex. As we will see in the remaining weeks, these companies dominated what would become data science, particularly Bell Labs here in NYC (after the war Bell moved to NJ). In light of that please enjoy this breezy excerpt from Hodge's biography of Alan Turing. 
 
 While you're reading this, consider 
 
@@ -267,12 +273,6 @@ While you're reading this, consider
 - the marked break-point in how we deal with data as it becomes a digital computation, with specialized hardware and....
 - who has the infrastructure to build and maintain such hardware? Communications (e.g., postal service in the UK, AT&T / Bell labs in the US) feature prominently in this chapter and in succeeding weeks!
 
-
-## Optional:
-
-4. McGrayne doesn't go into much detail as to the technical matters -- what they actually did at Bletchley. For this, please read the first 11 pages of an unclassified report by the NSA.
-
-5. Mar Hicks has a great new book "Programmed Inequality" which you have hopefully heard of. She also has an article specifically about Bletchley and the dawn of computation. In this chapter please focus on pages 19-42.
 # Lecture 8 :  birth and death of AI
 
 This week's reading is about another present-shaping, history-changing innovation from Alan Turing
@@ -280,13 +280,15 @@ This week's reading is about another present-shaping, history-changing innovatio
 
 ## Readings:
 
-1. Secondary reading:
+1. Ch 7 of book: “intelligence without data”
+
+2. Secondary reading:
 Artificial Intelligence by Stephanie Dick
 https://hdsr.mitpress.mit.edu/pub/0aytgrau
 
-Context, including the primary literature
+Context, including the primary literature:
 
-2. Alan Turing: "Computing machinery and intelligence"" Mind 59, no. 236 (1950): 433.
+3. Alan Turing: "Computing machinery and intelligence"" Mind 59, no. 236 (1950): 433.
 ( https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence )
 In these few pages, Turing lays out a plan for what would later be called AI, and
 thinks through the necessary hardware, the computation, the capabilities, and
@@ -307,7 +309,7 @@ questions to ask yourself:
  - What objections did he expect against AI? Did he address them well?
  - Can you tell that there are multiple ways to achieve AI in this work?
 
-3. McCarthy, John, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.
+4. McCarthy, John, Marvin Minsky, Nathaniel Rochester, and Claude Shannon.
 "A proposal for the Dartmouth summer research project on artificial intelligence, august 1955." (1955).
 This is the only reading this term that is actually
 a funding proposal, not a scholarly work, but
@@ -331,9 +333,7 @@ questions to ask yourself:
  - What parts relate to CS as a field?
  - Which goals have we not yet achieved?
 
-4.
-
-The backlash against AI -- sometimes called "the first AI winter" -- accelerated in the early 1970s.
+5. The backlash against AI -- sometimes called "the first AI winter" -- accelerated in the early 1970s.
 A well-documented example from the UK is "the Lighthill report".
 There are copious assets from and reactions to this report, and
 it is a great illustration of how incumbents in the scientific establishment, including
@@ -356,24 +356,22 @@ questions to ask yourself:
 
 ## Optional:
 
-extras for further reading
+6. Professor Sir James Lighthill, FRS. "Artificial intelligence: a paper symposium. In: Science Research Council, 1973." (1974): 317-322.
 
-5. Professor Sir James Lighthill, FRS. "Artificial intelligence: a paper symposium. In: Science Research Council, 1973." (1974): 317-322.
-
-6. The full debate
+7. Video of the full debate
 Lighthill, J. "BBC TV–June 1973 ‘Debate at the Royal Institution" https://www.youtube.com/watch?v=03p2CADwGF8
 
-7. Pamela McCorduck (2009). Machines who think: A personal inquiry into the
+8. Pamela McCorduck (2009). Machines who think: A personal inquiry into the
 history and prospects of artificial intelligence. AK Peters/CRC Press.,
 
-  - 7.1 Chapter 5, "The Dartmouth Conference":
+  - 8.1 Chapter 5, "The Dartmouth Conference":
 McCorduck is an unusual secondary source in that she knows personally almost all
 the people she writes about --
 unparalleled access to the minds and interests of the participants.
 
 questions to ask yourself: What were the interests and goals of the participants?
 
-  - 7.2 Chapter 9, "L’Affaire Dreyfus":
+  - 8.2 Chapter 9, "L’Affaire Dreyfus":
 The backlash wasn't just in the UK, of course.
 A prominent example is the book
 Dreyfus, Hubert L. "What computers can't do." (1972),
@@ -412,37 +410,25 @@ dry. So first, let's start with the human side of big data, so to speak:
 
 ## Readings:
 
-1.
-Sarah Igo. The Known Citizen: A History of Privacy in Modern America. Harvard University Press, 2018. Chapter 6: The Record Prison.
+1. Chapter 8: “getting hooked on data”
+
+2. Sarah Igo. The Known Citizen: A History of Privacy in Modern America. Harvard University Press, 2018. Chapter 6: The Record Prison.
 
 Igo traces battles over corporate and state control of data, and public reactions, in 1960s and 1970s. This is a very enjoyable, award-winning book. It draws from many sources including the lawyer-author Arthur Miller, who is the first of the two "optional" readings for students who would like to dive in to more detail.
 
 Think through: who was gathering data about people at the time? What did citizens fear and for what actions were reformers arguing at this time?
 
-2. 
-There's not yet a great history of the rise of data infrastructure going back
-to WWII (though for 1990s-present I have been seeing a lot of citations to the
-excellent M. Jones 1997 piece, which we'll cover later). I chose
-this particular reading because 
--  it is friendly, 
--  it's written by someone very knowledgeable in the field, and 
--  it's got *lots* of characters we met last week and will meet in the future. 
+3. It’s useful to make sure we connect with “present day” a bit. To that end please do read legal scholar Paul Ohm’s very brief HBR piece that will introduce you to the concept of “a database of ruin”, building on themes from Igo: https://hbr.org/2012/08/dont-build-a-database-of-ruin
 
-Keep your eyes peeled for mentions of W. Weaver, DARPA, the Japanese 5th generation project, and AI; as well look for names we'll meet in the future, e.g., T. Winograd, PhD advisor of Larry Page (Google co-founder).
+## Optional:
 
-3. 
-That piece is written post-WWW, so it doesn't feel as weird as pieces when the keeping of digital records and attempts to learn from data were new. For that let's take a look at the brief IBM piece that introduced the world to the term "Business Intelligence", in 1958
+4. The pieces above are written post-WWW, so they don't feel as weird as pieces when the keeping of digital records and attempts to learn from data were new. For that let's take a look at the brief IBM piece that introduced the world to the term "Business Intelligence", in 1958
 
 "A business intelligence system." IBM Journal of research and development 2, no. 4 (1958): 314-319.
 
 Igo's "secondary" reading gives a great view of the cultural context; we next move on to a "primary" reading from IBM's Hans Peter Luhn, shining a light on how and when "big data" became technically possible. Born in Germany, Luhn was an engineer-inventor credited with a new process in textile manufacturing (cf. http://www.lunometer.com/ ). At IBM he evangelized for organizing the world’s information and making it universally accessible and useful. He was ahead of his time. This very brief (5 substantive pages, one page-filling infographic) manifesto from 1958 introduced the term "business intelligence" argues that organizing information and making it useful should be recognized as a critical function of organizations, and that organizations should provide resources -- both in tooling and talent -- to execute this function. 
 
 Think through: who was his audience and what was the status quo beforehand?
-
-4. 
-It's useful to make sure we connect with "present day" a bit. To that end please do read this very brief piece that will introduce you to the concept of "a database of ruin", building on themes from Igo
-
-## Optional: finance and health data
 
 5.  Martha Poon. "Scorecards as devices for consumer credit: the case of Fair, Isaac & Company Incorporated." The sociological review 55 (2007): 284-306.
 
@@ -469,32 +455,41 @@ As you read think about
 Is it a description? A prediction?  A prescription?
   - ethical principles of fairness and beneficence
 
-6. 
-Joanna Radin. "“Digital Natives”: How Medical and Indigenous Histories Matter for Big Data." Osiris 32, no. 1 (2017): 43-64.
+6. Joanna Radin. "“Digital Natives”: How Medical and Indigenous Histories Matter for Big Data." Osiris 32, no. 1 (2017): 43-64.
 
 Another creepy context is *health* data, which is dominating the current news cycle and will likely continue to do so. This article touches directly on the ethics of justice --- e.g., fair use and fair distribution of benefits --- by focusing on the members of the Gila River Indian Community Reservation.  
+
 # Lecture 10:  AI2.0
 
 Two weeks ago we learned AI; last week we understood the privatization of big data; Next week we’ll encounter a democratization of machine learning and data analysis under the name “Data Science”, and its tensions. This week we encounter AI2.0, i.e., “Machine Learning”.
 
 ## Readings:
+1. Ch 9: machines, learning
 
-1. Deep Learning is not that new a field but is already too vast and too quickly moving to cover in technical depth; however, there’s a great nontechnical view from a few years ago which will help:
+2. One milestone for “field-making” is creating a journal. “Machine
+Learning” started in 1986, and in 2011 one of the founding editors
+reflected on the changing meaning of the term.
+
+3. As we mentioned in lab, deep pushes to an extreme the tension between performance and interpretability. As one deep expert put to me years ago “I am anti-interpretability! I think it is a distraction!“.  This has consequences for real-world problems, particularly for automated decision systems. For that reason, machine learning researcher Cynthia Rudin asks us please to “[Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead.](https://www.nature.com/articles/s42256-019-0048-x)” (Fun fact: Joanna Radin, whose work we encountered last week, is actually the cousin of Cynthia Rudin. Cynthia’s mom would’ve been Radin-Rudin if she’d hyphenated.)
+
+4. Next we’ll read a 6 page review paper from 2015 by the two most well known names in machine learning in the academy: Michael I Jordan of Berkeley and Tom Mitchell, who created the world’s first “machine learning” department. This piece is fun to read because if you know their two very differing worldviews you can tell which paragraphs are Jordan’s and which are Mitchell’s. It’s a good view of ML as it was understood in 2015.
+
+## Optional:
+
+5. Deep Learning is not that new a field but is already too vast and too quickly moving to cover in technical depth; however, there’s a great nontechnical view from a few years ago which will help:
   https://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html
 Within this long article please focus on the 1st two sections:
 
 - Prologue: You Are What You Have Read
 - Part I: Learning Machine
 
-2. Next we’ll read a 6 page review paper from 2015 by the two most well known names in machine learning in the academy: Michael I Jordan of Berkeley and Tom Mitchell, who created the world’s first “machine learning” department. This piece is fun to read because if you know their two very differing worldviews you can tell which paragraphs are Jordan’s and which are Mitchell’s. It’s a good view of ML as it was understood in 2015.
+6. The 1983 Workshop organized by Tom Mitchell and others was another
+milestone in the creation of the field. That workshop included a
+provocative talk by Herb Simon, only person ever to win a Turing award
+and a Nobel Prize (in Econ). His talk at the birth of machine learning
+pushes back on the assumptions of the meeting: “Why should machines
+learn?”
 
-3. As we mentioned in lab, deep pushes to an extreme the tension between performance and interpretability. As one deep expert put to me years ago “I am anti-interpretability! I think it is a distraction!“.  This has consequences for real-world problems, particularly for automated decision systems. For that reason, machine learning researcher Cynthia Rudin asks us please to “[Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead.](https://www.nature.com/articles/s42256-019-0048-x)” (Fun fact: Joanna Radin, whose work we encountered last week, is actually the cousin of Cynthia Rudin. Cynthia’s mom would’ve been Radin-Rudin if she’d hyphenated.)
-
-## Optional:
-
-4. A historical overview of ML written by one of its practitioners is Chapter 29 of Lars Nilsson’s “The Quest for Artificial Intelligence”. In a few pages he covers a lot of ground with different techniques of ML as understood, pre-Deep. He starts with an observation about the rise in sheer abundance of data available, a point we made last week.
-
-5. Machine Learning brought together ideas from statistical decision theory, “pattern recognition” (mostly people coming from Electrical Engineering backgrounds), and computer science. However, building on last week’s lecture on the rise of bid data, it also brought together people from the database, “data mining” and “knowledge discovery” communities. A great piece on that topics is this 2017 “Mining the Archive” from our own Professor Matt Jones.
 # Lecture 11: Data science, 1962-2017
 
 The last several weeks were about ways WWII and its aftermath directly impacted our world in data: artificial intelligence, the rise of big data, and the statistical approach now known as machine learning, which builds on that data. This week is about the broader community -- not just researchers -- and traces the origin of 'data science' both as a term and a mindset.
