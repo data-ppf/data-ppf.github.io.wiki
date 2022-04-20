@@ -1,4 +1,10 @@
-We encourage you to discuss the final paper with your TA, and we encourage you to do it sooner rather than later. It will be due Thursday, April 21, 2022 at 11:59pm NYC time.
+We encourage you to discuss the final paper with your TA, and we encourage you to do it sooner rather than later. ~~It will be due Thursday, April 21, 2022 at 11:59pm NYC time.~~ As per [Slack](https://data-ppf.slack.com/archives/C3RU923CZ/p1650467125004549), We've heard from a number of students
+facing a particular confluence of schedule-challenges
+at present, particularly regarding COVID.
+
+With that in mind, please be aware of this extension:
+The paper which was due Thursday is now due one week
+later: Thursday evening, 28 April, 11:59 pm NYC time.
 
 
 Here are the guidelines:
