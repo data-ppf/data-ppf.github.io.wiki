@@ -1,1 +1,1 @@
-please see slack for FAQ on grading
+please see course [Slack](http://data-ppf.slack.com) for FAQ on grading
