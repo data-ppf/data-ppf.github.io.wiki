@@ -57,7 +57,7 @@ Tentative and subject to change
 
 # Lecture 1 :  intro to course
 
-2022-01-19
+2023-01-17
 
 (See [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf))
 
