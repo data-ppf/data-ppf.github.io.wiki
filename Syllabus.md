@@ -42,7 +42,7 @@ b) more humanistic background track (60%)
 
 - complete 5 problem sets, these problem sets will involve both computational work and writing work
 
-Tentative schedule for homeworks:
+Tentative schedule for homework (2022):
 
 - hw1: assigned feb 04, due 11:59 pm NYC time on feb 18
 - hw2: assigned feb 18, due 11:59 pm NYC time on mar 04
@@ -59,7 +59,7 @@ Tentative and subject to change
 
 2023-01-17
 
-(See [Slides](https://github.com/data-ppf/data-ppf.github.io/blob/master/doc/Lectures/2019/Lecture01_2019-01-22_intro.pdf))
+(See [Slides](https://docs.google.com/presentation/d/1oPi1E-cILaooX5PfqLrhkrs7KhCli1LUZo_ZUa4z2yQ/edit#slide=id.g6ddecce9f5_6_0))
 
 
 # Lecture 2:  setting the stakes
