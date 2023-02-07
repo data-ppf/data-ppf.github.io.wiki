@@ -4,7 +4,7 @@ office hours:
 
 doing HW:
 1. find the Google Colab link for the HW assignment (available on [Slack](http://data-ppf.slack.com))
-2. go to 'File > Make a Copy`. you should get an editable copy of the assignment that is owned by your Google account.
+2. go to `File > Make a Copy`. you should get an editable copy of the assignment that is owned by your Google account.
 3. on the copy, fill out your name and uni, and complete the assignment according to the directions
 4. attend office hours or post on #homework if you have any questions
 
