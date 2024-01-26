@@ -1,8 +1,6 @@
 We encourage you to discuss the final paper with your TA, and we encourage you to do it sooner rather than later.  As per [Slack](https://data-ppf.slack.com/archives/C3RU923CZ/p1650467125004549).
 
-With that in mind, please be aware of this extension:
-The paper which was due Thursday is now due one week
-later: Friday May 5, 11:59 pm NYC time.
+Due date TBA
 
 
 Here are the guidelines:
@@ -33,6 +31,6 @@ discussing any question related to the themes of the course, broadly construed,
 + Write assuming a more sophisticated audience than for your op-ed, 
   but don't assume readers will be familiar with technical jargon--explain it.
 
-+ *Your paper must include at least 3 scholarly references and engagement with at least one major primary source.*  
++ *Your paper must include at least 5 scholarly references and engagement with at least one major primary source.*  
 + You should include references in a citation system you find most comfortable 
   (MLA, Chicago, APA, etc.).
