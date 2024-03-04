@@ -14,6 +14,6 @@ See below for the rubric:
 
 - Structure: Each “body” paragraph is organized around a claim with transitions between each paragraph. 
 
-- Evidence and Citations: Each paragraph offers appropriate evidence in support of the general claim. This evidence is adequately discussed and cited. MLA format. Should contain some connection to our class readings. While one doesn’t usually provide citations in this genre, for the purposes of this assignment for our class, you must cite your sources. Please use MLA citations with endnotes or footnotes. 
+- Evidence and Citations: Each paragraph offers appropriate evidence in support of the general claim. This evidence is adequately discussed and cited. Should contain some connection to our class readings. While one doesn’t usually provide citations in this genre, for the purposes of this assignment for our class, you must cite your sources. Please use a singular citation style (e.g., Chicago, APA, MLA--choose what makes sense for your field) with endnotes or footnotes. The [Purdue Owl](https://owl.purdue.edu) is a great resource for this. 
 
 - Grammar, Editing, Formatting: The paper is easy to read, contains few errors, and is properly formatted. 750 words. Imagine you’re writing it for an “educated general” audience: such possible venues could include The New York Times, Slate, etc. 
