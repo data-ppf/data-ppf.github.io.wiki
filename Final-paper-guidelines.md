@@ -32,5 +32,5 @@ discussing any question related to the themes of the course, broadly construed,
   but don't assume readers will be familiar with technical jargon--explain it.
 
 + *Your paper must include at least 5 scholarly references and engagement with at least one major primary source.*  
-+ You should include references in a citation system you find most comfortable 
++ You should include references in a citation style most relevant to your field 
   (MLA, Chicago, APA, etc.).
