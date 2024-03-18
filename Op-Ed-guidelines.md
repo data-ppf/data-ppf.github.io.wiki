@@ -1,6 +1,6 @@
 
 
-We ask you to consider any issues/problems/challenges/ethical questions concerning data’s use and misuse, its effects, or misunderstandings surrounding quantification, data and statistics.  Op-eds submitted after the deadline will be penalized 5% per day.  Please email your op-ed as a .docx document to your assigned TA by the deadline. 
+We ask you to consider any issues/problems/challenges/ethical questions concerning data’s use and misuse, its effects, or misunderstandings surrounding quantification, data and statistics.  Op-eds submitted after the deadline will be penalized 5% per day.  Please email your op-ed as a .docx document to gradescope by the assigned due date (9 am Eastern, March 18). 
 
 Your op-ed needs to make a strong argument and defend it—you are not to write a long New Yorker piece that will amble to a conclusion (maybe). Because an op-ed is short, every word counts. Be incisive and concise, insightful and interesting, persuasive and thoughtful. Imagine you’re writing it for an “educated general” audience: such possible venues could include The New York Times, Slate, etc.
 
