@@ -1,6 +1,6 @@
 We encourage you to discuss the final paper with your TA, and we encourage you to do it sooner rather than later.  As per [Slack](https://data-ppf.slack.com/archives/C3RU923CZ/p1650467125004549).
 
-Due date TBA
+Due date: May 3, 11:59 pm
 
 
 Here are the guidelines:
