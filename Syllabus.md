@@ -1,1 +1,2 @@
-Please find the syllabus [here](https://bit.ly/ppf2024syllabus)
+2024 (requires Columbia email): Please find the syllabus [here](https://bit.ly/ppf2024syllabus)
+2023 (open): Please find the syllabus [here](https://github.com/data-ppf/data-ppf.github.io/wiki/Syllabus/162ae609c5cc998e3eee183131f228fc460e93e6)
