@@ -40,7 +40,7 @@
 - [Lab 10]( https://colab.research.google.com/drive/1Aj3fu1ZkxQ-dHyxRjwoN90Sqowm3xOcB) machine learning 
 - [Lab 11]( https://colab.research.google.com/drive/15rx_r5b0-5llq6VdflKMehlUTjfTbWMA) 
 technical privacies; gerrymandering, see also: 
-[https://www.nytimes.com/interactive/2022/01/27/us/politics/congressional-gerrymandering-redistricting-game-2022.html](2022 NYT game) 
-[http://gametheorytest.com/gerry/game/](another game) 
+  + [2022 NYT game](https://www.nytimes.com/interactive/2022/01/27/us/politics/congressional-gerrymandering-redistricting-game-2022.html) 
+  + [another game](http://gametheorytest.com/gerry/game)
 - [Lab 12]( https://colab.research.google.com/drive/1LwqWPc7uMUMbwXh9o9kAcy7eH7Bp7UpM) ethics fairness ; admissions 
 - [Lab 13]( https://colab.research.google.com/drive/1B1w71-TnOBEoniRYLTbdWErQMhDJpS4u) lecture on power (little lab participation)
