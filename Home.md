@@ -28,21 +28,16 @@
 
 # Lab Notebooks (in Colab)
                 
-- Lab 1, 2021-01-14: [first steps](https://colab.research.google.com/drive/1ZzOHhTDAbqrwBO1WBnzRKSBYUM4uzHrw?usp=sharing) in Python, interrogating the UCI dataset
-- Lab 2, 2020-01-21: [EDA](https://colab.research.google.com/drive/1fO_qP2gFk_hVyHsbwvZugOZkK5-kC3nI?usp=sharing) with the UCI dataset
-- Lab 3, 2021-01-28: [Quetelet](https://colab.research.google.com/drive/11v0PG4UHJ8fs5Hnu5GAJK3i_zfaH58vz?usp=sharing) and GPAs
-- Lab 4, 2021-02-04: [Galton](https://colab.research.google.com/drive/1C7MGZICTLIcqHk0-ygjFNx92-c3w5O4V?usp=sharing)
-- Lab 5, 2021-02-11: [statistics and society](https://colab.research.google.com/drive/1oENwgUPCDJDbtm5lORvPq6r6YVn6AJ4H?usp=sharing)             
-  - Yule and spurious correlations
-  - Spearman's g-factor, PCA
-  - Simpson's paradox
-- Lab 6, 2021-02-18: [p-hacking](https://colab.research.google.com/drive/1A2gbIVDATi5NE_TcqQqeiGWh0pV91SnW?usp=sharing) and R. A. Fisher's Statistical Methods for Research Workers, featuring 538's p-hacking 
-- Lab 7, 2021-02-25: [codebreaking at Bletchley](https://colab.research.google.com/drive/1PJEfMoFRXTn-4leFi6xrrBKAPZSODe2F?usp=sharing): the first data science
-- Lab 8, 2021-03-11: [perceptrons](https://colab.research.google.com/drive/1xb4hyk0G_kDyqZrXjLU4M6ToTuzf5crr?usp=sharing), AI without ML         
-- Lab 9, 2021-03-18: [early supervised learning](https://colab.research.google.com/drive/1WNckEiZMgB3X5ZNsvx6FIjuayFaySxUY?usp=sharing) from perceptrons to trees
-- Lab 10, 2021-03-25: [connectionism and ensembles](https://colab.research.google.com/drive/14BULW3knUO_TovUnbJXYl2bcli7xqPlQ?usp=sharing), random forests, neurons, and COVID common task frameworks along with 
-  + [in-lab lecture on trees](https://github.com/data-ppf/data-ppf.github.io/blob/main/doc/Lab10_trees.pdf)
-  + [in-lab lecture on reinforcement learning](https://github.com/data-ppf/data-ppf.github.io/blob/main/doc/Lab10aRL.pdf) and the "3 kinds" of machine learning
-- Lab 11, 2021-04-01: [ethics: justice](https://colab.research.google.com/drive/1IL-LrgMa_7QXsvzsawiTIy94Cn9QKeBR?usp=sharing) fairness, disparate impact, disparate treatment, and COMPAS
-- Lab 12, 2021-04-08: [ethics: rights](https://colab.research.google.com/drive/1z-FMfUowKCvfo1RPX0eZGrKuyxQy0L5N?usp=sharing) and privacy
-
+- [Lab 1]( https://colab.research.google.com/drive/1ZyIb3_ewVb-zYioLpdGQib5j82s4aq5V) python basics; "getting" data 
+- [Lab 2]( https://colab.research.google.com/drive/1R8XbMwhLGGV4R94aaBImjJgowyguWGFj) EDA with data about people (police stats) 
+- [Lab 3]( https://colab.research.google.com/drive/1B16fY7XJY0pA9m3_yeitKfiSyn_zQ9Ur) 1830s stats; GPAs; BMI; Arbuthnot, 1620-1720's data 
+- [Lab 4]( https://colab.research.google.com/drive/14fBxt6ll-o6ZBQV_bxoUUwgH086ycaUD) Galton, eugenics 
+- [Lab 5]( https://colab.research.google.com/drive/1WQLOOSVQGjagLfFIGQI11lSvcbJgQRKE) Yule, Snow, Spearman, Simpson 
+- [Lab 6]( https://colab.research.google.com/drive/15SB8fiJtgfuPHfRAsEZ-5Gtsi0Wr9Bik) p-hacking 
+- [Lab 7]( https://colab.research.google.com/drive/148-5e66BhSAg7GEKWcHPHY9Pvh_YVjKJ) statistical codebreaking 
+- [Lab 8]( https://colab.research.google.com/drive/1WYjbNRTBS5NgT01JhMKwOwmxW4z7nH7z) Shannon, Eliza, AI1.0; perceptron 
+- [Lab 9]( https://colab.research.google.com/drive/1R5FVguVJqancLdUvYuIZ9frqbvCRROrk) Memex; SQL; reidentification; movies 
+- [Lab 10]( https://colab.research.google.com/drive/1Aj3fu1ZkxQ-dHyxRjwoN90Sqowm3xOcB) machine learning 
+- [Lab 11]( https://colab.research.google.com/drive/15rx_r5b0-5llq6VdflKMehlUTjfTbWMA) technical privacies; gerrymandering, see also: [https://www.nytimes.com/interactive/2022/01/27/us/politics/congressional-gerrymandering-redistricting-game-2022.html](2022 NYT game) [http://gametheorytest.com/gerry/game/](another game) 
+- [Lab 12]( https://colab.research.google.com/drive/1LwqWPc7uMUMbwXh9o9kAcy7eH7Bp7UpM) ethics fairness ; admissions 
+- [Lab 13]( https://colab.research.google.com/drive/1B1w71-TnOBEoniRYLTbdWErQMhDJpS4u) lecture on power (little lab participation)
