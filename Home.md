@@ -42,5 +42,6 @@
 technical privacies; gerrymandering, see also: 
   + [2022 NYT game](https://www.nytimes.com/interactive/2022/01/27/us/politics/congressional-gerrymandering-redistricting-game-2022.html) 
   + [another game](http://gametheorytest.com/gerry/game)
+  + [Bonus Gerrymandering Lab](https://colab.research.google.com/drive/16N5ryiXfukjXCLkr7BeZdCtyh0X5SGKT)
 - [Lab 12]( https://colab.research.google.com/drive/1LwqWPc7uMUMbwXh9o9kAcy7eH7Bp7UpM) ethics fairness ; admissions 
 - [Lab 13]( https://colab.research.google.com/drive/1B1w71-TnOBEoniRYLTbdWErQMhDJpS4u) lecture on power (little lab participation)
